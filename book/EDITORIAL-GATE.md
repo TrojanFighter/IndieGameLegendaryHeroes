@@ -27,6 +27,8 @@ Chapter 必须做到：
 
 本 Gate 规定质量原则；涉及已有 reader prose 的去模板化、重写或结构清理时，按 [Editorial Rewrite & Historical Fidelity Protocol](EDITORIAL-REWRITE-PROTOCOL.md) 执行 **Fact Lock → Narrative Packet → Delete / Person / Rhythm → Fidelity Readback → A/B → Author Acceptance**。不得把“AI 味少了”作为不必核对 Case / Evidence 的理由。
 
+外部 Humanizer-zh、shuorenhua、nuwa 等写作 Skill 只在读者正文审校的授权范围内参考；**审稿默认 `AUDIT_ONLY`，不因发现套话自动改写原稿**。具体模式、来源保真和人工接受规则见 [Editorial Rewrite Protocol：外部 Skill 调用合同](EDITORIAL-REWRITE-PROTOCOL.md#外部文字-skill-调用合同2026-12-09)。HTML 阅读器的视觉反模板方法与本书正文的文风/史实审校严格分开。
+
 ---
 
 ## 0. 事实边界先于文风

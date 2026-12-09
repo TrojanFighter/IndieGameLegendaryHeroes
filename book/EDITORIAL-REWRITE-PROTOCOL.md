@@ -20,6 +20,23 @@
 - 本协议与 [research authority map](../schemas/research-authority-map.md)、[CSA](../schemas/context-situation-action.md)、[TEMPORAL VALIDITY](TEMPORAL-VALIDITY.md) 并行有效；冲突时以更严格的证据边界为准。
 - 修改/批准正文属于作者或明确委托的编辑决策；Agent 可以提供候选、比对与问题清单，不自动将新稿覆盖旧稿。
 
+## 外部文字 Skill 调用合同｜2026-12-09
+
+本节只约束 `book/profiles/`、`book/chapters/`、`book/life-routes/` 中的**读者正文编辑**；不对 Case、Evidence、Claim、研究记录、内部协作或作者正常讨论实施“去 AI 味”。这是一次任务的**编辑权限模式**，不是新证据等级、正式事实源或自动审稿机器。
+
+- **`AUDIT_ONLY`（外部 Skill 审稿默认）**：只指出具体问题句段、上下文、为什么影响读者理解以及可能的改法；不得修改正式正文。可以明确报告“未发现值得修改处”，不按条数完成 KPI。
+- **`BOUNDED_REWRITE`（作者或编辑明确授权）**：只改指定章节/段落/编辑目标，保留原文和版本对照，依本协议执行 Fact Lock、Fidelity Readback 与作者验收。用户明确要求“起草新稿”时可生成候选，但依然不能把候选写成已经接纳的正文。
+- **`SOURCE_LOCKED`（来源文字与原始证据）**：采访原话、同期记录、史料引用、数字来源及其保真译引不受“Humanize”修改；如有疑点，提交给 Lane B 回源或由编辑在正文之外注明。不得把真实性未知的引文顺手“润色成真人语言”。
+- 编辑幅度 `minimal / standard / aggressive` 只影响表达层，不扩大改写区域；没有明确收益的句子应当保留。第三方 Skill 的自评、禁词命中率、检测器分数或“已消除 AI 味”均不构成 `PASS`。
+
+**人物写作不能以“声线蒸馏”为借口重构真人。** 仅可从有出处的同期语料观察词汇、立场、教育/职业背景和不同时间的表述差异；这些观察必须随具体来源与发言日期保存。不得套用历史人物人格模板、借用其未经核实的心声，或因为叙事需要发明对话、目光、反应和私人动机。`nuwa-skill` 的素材独立封存、观察维度和 blind review 可以作为编辑方法，但 **不能把人物 profile 变成模拟真人发言的许可**。
+
+**双向保真验收仍由本协议 §3 负责：** `原始来源 → 修订稿` 与 `修订稿 → 原始来源` 核对人物与贡献归属、时间、数量口径、原话/转述、P1 回忆性质、因果及反例、UNKNOWN/H/Signal 和年代制度条件。特别注意“删掉一条貌似抽象的解释”可能同时删掉作者明确的批评立场。事实倒退不得因“更好读”而放行。
+
+**工具使用建议**：优先借鉴 [shuorenhua](https://github.com/MrGeDiao/shuorenhua/tree/main/skills/shuorenhua) 的 `annotation mode` 与最小编辑；[Humanizer-zh](https://github.com/op7418/Humanizer-zh) 提供中文模式诊断；[humanizer](https://github.com/blader/humanizer) 与 [stop-slop](https://github.com/hardikpandya/stop-slop) 只提供问题线索，不能替代本书的真实来源或作者立场；[nuwa-skill](https://github.com/alchaincyf/nuwa-skill) 仅借鉴分析方法。**它们均不是自动安装、全文批量改写、检测器过分或修改整本书的授权。** `make-ui-not-ai` 等前端技能只作用于 HTML 书稿/网站的视觉与交互呈现，与本协议的叙事写作权责分离。
+
+---
+
 ## 编辑流程（一次只处理一篇或可比较的一组片段）
 
 ### 0. Lock：先封存事实边界，不立即重写
