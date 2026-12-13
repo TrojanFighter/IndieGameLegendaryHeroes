@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前14篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前46篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,8 +106,58 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
+以下 32 篇为 2026-12-13 Fusion 增订新收录，按五大教导专题分组：
+
+**中国本土镜子（4 篇）**
+
+- [双头龙工作室 /《苏丹的游戏》：先翻了翻“冰箱里有什么”，再拿十四个月去熬网状差分](profiles/sultans-game-double-cross.md)
+- [柚子猫工作室 /《戴森球计划》：辞职前先验几个月，上线前现金还是见了底](profiles/dyson-sphere-program-youthcat.md)
+- [柳叶刀工作室 /《边境》：首日卖了十万份的游戏，为什么一年后还是停服了？](profiles/boundary-surgical-scalpels.md)
+- [648 工作室 /《中国式网游》：模拟一座庞大的商业产业，而不必真的养起一家网游公司](profiles/chinese-online-game-648.md)
+
+**破除小团队与单人神话（7 篇）**
+
+- [Sandfall Interactive /《光与影：33号远征队》：不到三十人的核心，和四百三十八人的制作名单](profiles/expedition33-sandfall.md)
+- [Slavic Magic /《庄园领主》：“单人开发”是真的，但整条生产链远不止一个人](profiles/manor-lords-slavic-magic.md)
+- [Lucas Pope：一只没人知道有什么用的百叶窗开关](profiles/lucas-pope-papers-please.md)
+- [Brendan Greene：先在别人的游戏里试出一套规则，再交给商业公司放大](profiles/brendan-greene-pubg.md)
+- [Supergiant Games /《堡垒》：从 EA 走出来的七个人，为什么先借了父亲家的客厅？](profiles/supergiant-bastion.md)
+- [TVGS /《Schedule I》：2025 年的单人爆款，到底把哪些组织外移了？](profiles/schedule-i-tvgs.md)
+- [Maestro Cinetik /《白日升》：把扎实的历史研究，直接编成极小核心的大战略生产资料](profiles/rise-of-the-white-sun-maestro-cinetik.md)
+
+**高频试错、品味与选型（8 篇）**
+
+- [Mega Crit /《杀戮尖塔》：进过亚马逊，不等于把出题权留在公司门口](profiles/slay-the-spire-mega-crit.md)
+- [Peter Whalen /《Dream Quest》：画得让人皱眉的游戏，怎么改写了整个卡牌品类的历史](profiles/dream-quest-peter-whalen.md)
+- [Tynan Sylvester /《环世界》：一句“故事生成器”，怎么帮一个人挡住一万个诱人功能](profiles/rimworld-tynan-sylvester.md)
+- [Zeekerss /《致命公司》：二十一岁一鸣惊人的背后，是第十九次和前十八次](profiles/lethal-company-zeekerss.md)
+- [Jonas Tyroller：跨过三人、单人和双人之后，他为什么劝人别迷信“套路”？](profiles/jonas-tyroller-grizzly.md)
+- [Kenny Sun：能力不是出身标签，而是一条走了十年的楼梯](profiles/kenny-sun-ball-x-pit.md)
+- [semiwork /《R.E.P.O.》：熬完六年不够安全的前作，才学会了“干脆快点失败”](profiles/repo-semiwork.md)
+- [Sector D2 /《僚机计划》：把项目本身当成训练场，靠公开试玩与专业外围攻进成熟品类](profiles/project-wingman-sector-d2.md)
+
+**经典 OPC、工程止损与生存账本（6 篇）**
+
+- [Bay 12 Games /《矮人要塞》：用字符省下画面，用二十年捐赠买出一座世界](profiles/dwarf-fortress-bay12.md)
+- [Chris Sawyer /《过山车大亨》：99% 汇编不是炫技，拒绝画面升级才是真本事](profiles/rollercoaster-tycoon-chris-sawyer.md)
+- [Wube Software /《异星工厂》：把冷场众筹改成月度造血，再学会对技术说“够了”](profiles/factorio-wube.md)
+- [Stellar Jockeys /《Brigador》：把难事全做成以后，为什么首发还是砸了？](profiles/brigador-stellar-jockeys.md)
+- [Acid Wizard Studio /《阴暗森林》：众筹超募 143% 之后，钱为什么不到一年就烧光了？](profiles/darkwood-acid-wizard.md)
+- [Landfall Games：把二十三个废案公开挂在货架上，才知道他们为什么老出爆款](profiles/landfall-games.md)
+
+**长尾运气、资本扩张与二次转型（7 篇）**
+
+- [Innersloth /《Among Us》：团队宣布“已经做完”半年后，游戏突然火遍了全球](profiles/among-us-innersloth.md)
+- [Battlestate Games /《逃离塔科夫》前传：先做一款能养活自己的商业射击游戏，再拿本钱去赌最硬核的原创](profiles/escape-from-tarkov-battlestate.md)
+- [Mobius Digital /《星际拓荒》：靠外部资本把团队扩到追上愿景，代价是什么？](profiles/outer-wilds-mobius.md)
+- [Jeff Vogel / Spiderweb Software：帮你活下来三十年的手艺，换赛道时有多贵？](profiles/spiderweb-jeff-vogel.md)
+- [Croteam：不必把家底全推倒，也能走出做了十年的老路](profiles/croteam-talos-principle.md)
+- [Garry Newman：连做两款全球神作之后，为什么到了 2026 年照样得重新买答案？](profiles/garry-newman-facepunch.md)
+- [Markus Persson /《我的世界》：“一个周末写出来”之后，怎样把未完成品做成研发经费](profiles/minecraft-markus-persson.md)
 
 也可以从 [《第一次来，先从这里读》](START-HERE.md) 按你现在真正遇到的问题选择文章。
+
+增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
 
 ---
 

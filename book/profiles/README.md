@@ -38,6 +38,56 @@
 ## 我已经做了很多项目，过去的失败究竟剩下什么
 
 - [Bills Must Be Paid](bills-must-be-paid.md)：一次看似很快的成功，实际上由此前多年原型、市场实验与失败构成。
+---
+
+## 增订新收录（2026-12-13，按五大教导专题分组）
+
+### 中国本土镜子
+
+- [双头龙工作室 /《苏丹的游戏》](sultans-game-double-cross.md)：先翻了翻“冰箱里有什么”，再拿十四个月去熬网状差分
+- [柚子猫工作室 /《戴森球计划》](dyson-sphere-program-youthcat.md)：辞职前先验几个月，上线前现金还是见了底
+- [柳叶刀工作室 /《边境》](boundary-surgical-scalpels.md)：首日卖了十万份的游戏，为什么一年后还是停服了？
+- [648 工作室 /《中国式网游》](chinese-online-game-648.md)：模拟一座庞大的商业产业，而不必真的养起一家网游公司
+
+### 破除小团队与单人神话
+
+- [Sandfall Interactive /《光与影：33号远征队》](expedition33-sandfall.md)：不到三十人的核心，和四百三十八人的制作名单
+- [Slavic Magic /《庄园领主》](manor-lords-slavic-magic.md)：“单人开发”是真的，但整条生产链远不止一个人
+- [Lucas Pope](lucas-pope-papers-please.md)：一只没人知道有什么用的百叶窗开关
+- [Brendan Greene](brendan-greene-pubg.md)：先在别人的游戏里试出一套规则，再交给商业公司放大
+- [Supergiant Games /《堡垒》](supergiant-bastion.md)：从 EA 走出来的七个人，为什么先借了父亲家的客厅？
+- [TVGS /《Schedule I》](schedule-i-tvgs.md)：2025 年的单人爆款，到底把哪些组织外移了？
+- [Maestro Cinetik /《白日升》](rise-of-the-white-sun-maestro-cinetik.md)：把扎实的历史研究，直接编成极小核心的大战略生产资料
+
+### 高频试错、品味与选型
+
+- [Mega Crit /《杀戮尖塔》](slay-the-spire-mega-crit.md)：进过亚马逊，不等于把出题权留在公司门口
+- [Peter Whalen /《Dream Quest》](dream-quest-peter-whalen.md)：画得让人皱眉的游戏，怎么改写了整个卡牌品类的历史
+- [Tynan Sylvester /《环世界》](rimworld-tynan-sylvester.md)：一句“故事生成器”，怎么帮一个人挡住一万个诱人功能
+- [Zeekerss /《致命公司》](lethal-company-zeekerss.md)：二十一岁一鸣惊人的背后，是第十九次和前十八次
+- [Jonas Tyroller](jonas-tyroller-grizzly.md)：跨过三人、单人和双人之后，他为什么劝人别迷信“套路”？
+- [Kenny Sun](kenny-sun-ball-x-pit.md)：能力不是出身标签，而是一条走了十年的楼梯
+- [semiwork /《R.E.P.O.》](repo-semiwork.md)：熬完六年不够安全的前作，才学会了“干脆快点失败”
+- [Sector D2 /《僚机计划》](project-wingman-sector-d2.md)：把项目本身当成训练场，靠公开试玩与专业外围攻进成熟品类
+
+### 经典 OPC、工程止损与生存账本
+
+- [Bay 12 Games /《矮人要塞》](dwarf-fortress-bay12.md)：用字符省下画面，用二十年捐赠买出一座世界
+- [Chris Sawyer /《过山车大亨》](rollercoaster-tycoon-chris-sawyer.md)：99% 汇编不是炫技，拒绝画面升级才是真本事
+- [Wube Software /《异星工厂》](factorio-wube.md)：把冷场众筹改成月度造血，再学会对技术说“够了”
+- [Stellar Jockeys /《Brigador》](brigador-stellar-jockeys.md)：把难事全做成以后，为什么首发还是砸了？
+- [Acid Wizard Studio /《阴暗森林》](darkwood-acid-wizard.md)：众筹超募 143% 之后，钱为什么不到一年就烧光了？
+- [Landfall Games](landfall-games.md)：把二十三个废案公开挂在货架上，才知道他们为什么老出爆款
+
+### 长尾运气、资本扩张与二次转型
+
+- [Innersloth /《Among Us》](among-us-innersloth.md)：团队宣布“已经做完”半年后，游戏突然火遍了全球
+- [Battlestate Games /《逃离塔科夫》前传](escape-from-tarkov-battlestate.md)：先做一款能养活自己的商业射击游戏，再拿本钱去赌最硬核的原创
+- [Mobius Digital /《星际拓荒》](outer-wilds-mobius.md)：靠外部资本把团队扩到追上愿景，代价是什么？
+- [Jeff Vogel / Spiderweb Software](spiderweb-jeff-vogel.md)：帮你活下来三十年的手艺，换赛道时有多贵？
+- [Croteam](croteam-talos-principle.md)：不必把家底全推倒，也能走出做了十年的老路
+- [Garry Newman](garry-newman-facepunch.md)：连做两款全球神作之后，为什么到了 2026 年照样得重新买答案？
+- [Markus Persson /《我的世界》](minecraft-markus-persson.md)：“一个周末写出来”之后，怎样把未完成品做成研发经费
 
 ---
 
@@ -50,4 +100,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 14 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 46 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
