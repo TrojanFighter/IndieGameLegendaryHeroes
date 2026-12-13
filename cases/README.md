@@ -104,6 +104,14 @@
 | CASE-090 | 东方 Project / ZUN | **OPEN DERIVATIVE ECOSYSTEM**：一人可控铁律+红线清晰的二创指南，生态扩张外包给热爱者；强依赖 Comiket 制度土壤 | RESEARCHING |
 | CASE-091 | DREDGE / Black Salt Games | **MODERN RESTRAINED FOUR-PERSON**：预期首年 10 万、实际首日 10 万半年破百万；Team17 全平台外围+低成本=首日回本 | RESEARCHING |
 | CASE-092 | FEZ / Polytron (Phil Fish) | **HUMAN COST / POST-SUCCESS EXIT**：IGF+百万销量后取消续作退圈；十年后自述真因是续作幻灭非推特争吵 | RESEARCHING |
+| CASE-093 | 以撒的结合 / McMillen & Himsl | **POST-HIT LOW-COST EXPERIMENT**：SMB 利润托底+搭档休假+一周 Jam→3 个月刻意反商业怪作→年内破百万 | RESEARCHING |
+| CASE-094 | Baba Is You / Hempuli | **FAMILIAR LEGACY TOOL**：14 年 Fusion 2 做年度创新解谜；移植极难→MP2 Games 外包 Switch | RESEARCHING |
+| CASE-095 | 饥荒 / Klei → 腾讯多数股权 | **STUDIO COMPOUNDING→ACQUISITION**：地下室三人→多品类复利；内部 Jam 雪藏两年出爆款；WeGame 合作五年后腾讯控股（条款 UNKNOWN，声明保留自主） | RESEARCHING |
+| CASE-096 | Pathologic 2 / Ice-Pick Lodge | **FORCED EPISODIC SPLIT**：众筹只覆盖小部分成本；三线全做=财务自杀→拆单线；tinyBuild 注资+外部制作人推出死锁 | RESEARCHING |
+| CASE-097 | 黑神话：悟空 / 游戏科学 | **AAA-TRANSITION COMPARATOR**（对照稿在 research-notes，不入 profiles）：十年腾讯核心+手游本金+英雄/腾讯资本+13 分钟 PV 招 140 人 | RESEARCHING |
+| CASE-098 | 烟火 / 拾英工作室（月光蟑螂） | **NON-PROGRAMMER SOLO CORE**：编辑出版专业+RPG Maker 一周上手；85% 个人内容+外包外围；拒绝投资方保创作自由 | RESEARCHING |
+| CASE-099 | Brotato / Blobfish | **LIVE-OPS HANDOFF**：连续小品筛出土豆 IP→千万玩家后把跨平台长线委托 Evil Empire，自己回研发 | RESEARCHING |
+| CASE-100 | Slay the Princess / Black Tabby | **COUPLE TWO-PERSON CORE**：夫妻双核 7 月冲刺；Serenity Forge 全平台外围+外部配音；免费 Pristine Cut 一年补完美 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 

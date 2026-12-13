@@ -1,24 +1,24 @@
 {
   "cases": {
     "evidence_strength": {
-      "high": 51,
+      "high": 59,
       "low": 1,
       "medium": 40
     },
     "explanatory_importance": {
-      "critical": 57,
-      "high": 34,
+      "critical": 58,
+      "high": 41,
       "medium": 1
     },
     "narrative_value": {
       "critical": 41,
-      "high": 51
+      "high": 59
     },
     "status": {
-      "RESEARCHING": 91,
+      "RESEARCHING": 99,
       "SKELETON": 1
     },
-    "total": 92
+    "total": 100
   },
   "claims": {
     "evidence_strength": {

@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **92 个编号 Case 档案**，其中 91 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **92 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **100 个编号 Case 档案**，其中 99 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **100 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,9 +102,9 @@
 
 ---
 
-## 92 个编号案例档案
+## 100 个编号案例档案
 
-这些 Case 是研究后台的档案，91 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，99 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -200,6 +200,14 @@
 | [CASE-090](cases/CASE-090-touhou-project-zun.md) | **东方 Project / ZUN** | 一人可控铁律+开放但有红线的二创指南；生态扩张外包；依赖 Comiket 制度土壤 |
 | [CASE-091](cases/CASE-091-dredge-black-salt-games.md) | **DREDGE / Black Salt** | 四人克制团队预期首年 10 万、首日 10 万；Team17 全平台外围；现代可复制形态 |
 | [CASE-092](cases/CASE-092-fez-polytron-phil-fish.md) | **FEZ / Polytron** | IGF+百万销量后取消续作退圈；真因=续作幻灭非推特争吵；成功≠福祉 |
+| [CASE-093](cases/CASE-093-binding-of-isaac-mcmillen-himsl.md) | **以撒的结合 / McMillen & Himsl** | 前作利润托底的三个月反商业实验；一周 Jam→年内破百万；存量名望不可忽略 |
+| [CASE-094](cases/CASE-094-baba-is-you-hempuli.md) | **Baba Is You / Hempuli** | 14 年 Fusion 2 熟悉度换创作效率；MP2 Games 外包 Switch 移植；Jam 前有十年积累 |
+| [CASE-095](cases/CASE-095-dont-starve-klei-tencent.md) | **饥荒 / Klei → 腾讯** | 多品类工作室复利；内部 Jam 雪藏两年；WeGame 五年→腾讯多数股权（条款 UNKNOWN） |
+| [CASE-096](cases/CASE-096-pathologic-2-ice-pick-lodge.md) | **Pathologic 2 / Ice-Pick Lodge** | 众筹只覆盖部分成本；拆三线=财务自杀的替代；tinyBuild 外部制作人推死锁 |
+| [CASE-097](cases/CASE-097-black-myth-wukong-game-science.md) | **黑神话：悟空 / 游戏科学** | AAA-TRANSITION COMPARATOR（不入 profiles）：十年腾讯核心+手游本金+PV 招 140 人 3A 工业体 |
+| [CASE-098](cases/CASE-098-firework-shiying-studio.md) | **烟火 / 拾英工作室** | 非科班不会编程+RPG Maker；85% 个人核心+选择性外包；拒绝投资保自由 |
+| [CASE-099](cases/CASE-099-brotato-blobfish.md) | **Brotato / Blobfish** | 连续小品筛出土豆 IP；千万玩家后长线委托 Evil Empire；单人回研发新作 |
+| [CASE-100](cases/CASE-100-slay-the-princess-black-tabby.md) | **Slay the Princess / Black Tabby** | 夫妻双核 7 月冲刺；恐怖品类+主播窗口撞上偏好；Serenity Forge 外围+50 万份 |
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

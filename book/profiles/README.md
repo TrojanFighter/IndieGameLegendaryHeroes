@@ -137,6 +137,16 @@
 - [ZUN / 东方 Project](touhou-project-zun.md)：一个人守住边界，整个生态替他扩张
 - [Black Salt Games /《DREDGE》](dredge-black-salt-games.md)：首日回本的现代四人组
 - [Phil Fish /《FEZ》](fez-polytron-phil-fish.md)：巅峰处的离场
+### 第二波 E 批冲百收官（CASE-093 ~ CASE-100）
+
+- [Edmund McMillen /《以撒的结合》](binding-of-isaac-mcmillen-himsl.md)：用前作利润买来的三个月自由
+- [Arvi Teikari /《Baba Is You》](baba-is-you-hempuli.md)：十四年熟悉度换来的规则革命
+- [Jamie Cheng /《饥荒》](dont-starve-klei-tencent.md)：地下室三人，Jam 雪藏两年，腾讯多数股权
+- [Nikolay Dybowski /《Pathologic 2》](pathologic-2-ice-pick-lodge.md)：拆分不是投降，是财务自杀的替代方案
+- [月光蟑螂 /《烟火》](firework-shiying-studio.md)：窗外十米坟头，一年做出十万份
+- [Thomas Gervraud /《Brotato》](brotato-blobfish.md)：千万份之后，把长线交给专业的人
+- [Abby & Tony /《Slay the Princess》](slay-the-princess-black-tabby.md)：七个月，两个人，五十万份
+
 
 
 
@@ -154,4 +164,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 85 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 92 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

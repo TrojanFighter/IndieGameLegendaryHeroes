@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -2862,6 +2862,230 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-092-fez-polytron-phil-fish-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-093",
+      "file": "cases/CASE-093-binding-of-isaac-mcmillen-himsl.md",
+      "subject": "The Binding of Isaac / Edmund McMillen & Florian Himsl",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "post-hit-low-cost-experiment",
+        "flash-three-month-side-project",
+        "system-combination-density"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-093-binding-of-isaac-mcmillen-himsl-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-094",
+      "file": "cases/CASE-094-baba-is-you-hempuli.md",
+      "subject": "Baba Is You / Arvi Teikari (Hempuli Oy)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "jam-to-puzzle-peak",
+        "familiar-legacy-tool",
+        "porting-outsourced-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-094-baba-is-you-hempuli-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-095",
+      "file": "cases/CASE-095-dont-starve-klei-tencent.md",
+      "subject": "Don't Starve / Klei Entertainment (Jamie Cheng → Tencent Majority Stake)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "multi-genre-studio-compounding",
+        "internal-jam-to-hit",
+        "majority-stake-acquisition"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-095-dont-starve-klei-tencent-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-096",
+      "file": "cases/CASE-096-pathologic-2-ice-pick-lodge.md",
+      "subject": "Pathologic 2 / Ice-Pick Lodge (Nikolay Dybowski)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "slavic-high-ambition-comparator",
+        "forced-episodic-split",
+        "external-producer-discipline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-096-pathologic-2-ice-pick-lodge-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-097",
+      "file": "cases/CASE-097-black-myth-wukong-game-science.md",
+      "subject": "Black Myth: Wukong / Game Science (《黑神话：悟空》/ 游戏科学)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C005",
+        "C006",
+        "C010",
+        "C011",
+        "C013"
+      ],
+      "tags": [
+        "lineage",
+        "aaa-transition-comparator",
+        "commercial-predecessor-staging",
+        "recruiting-pv-catalyst"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-097-black-myth-wukong-game-science-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-098",
+      "file": "cases/CASE-098-firework-shiying-studio.md",
+      "subject": "《烟火》/ 拾英工作室 (Firework / Shiying Studio · 月光蟑螂)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "non-programmer-solo-core",
+        "cultural-narrative-moat",
+        "selective-outsourcing"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-098-firework-shiying-studio-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-099",
+      "file": "cases/CASE-099-brotato-blobfish.md",
+      "subject": "Brotato / Blobfish (Thomas Gervraud)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-small-games",
+        "godot-solo-core",
+        "live-ops-handoff-to-specialist"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-099-brotato-blobfish-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-100",
+      "file": "cases/CASE-100-slay-the-princess-black-tabby.md",
+      "subject": "Slay the Princess / Black Tabby Games (Abby Howard & Tony Howard-Arias)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "couple-two-person-core",
+        "narrative-cost-compression",
+        "voice-and-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-100-slay-the-princess-black-tabby-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前85篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前92篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 71 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 78 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -203,6 +203,17 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [ZUN / 东方 Project：一个人守住边界，整个生态替他扩张](profiles/touhou-project-zun.md)
 - [Black Salt Games /《DREDGE》：首日回本的现代四人组](profiles/dredge-black-salt-games.md)
 - [Phil Fish /《FEZ》：巅峰处的离场](profiles/fez-polytron-phil-fish.md)
+**第二波 E 批冲百收官（CASE-093 ~ CASE-100，7 篇人物卷 + 1 份对照专稿）**
+
+- [Edmund McMillen /《以撒的结合》：用前作利润买来的三个月自由](profiles/binding-of-isaac-mcmillen-himsl.md)
+- [Arvi Teikari /《Baba Is You》：十四年熟悉度换来的规则革命](profiles/baba-is-you-hempuli.md)
+- [Jamie Cheng /《饥荒》：地下室三人，Jam 雪藏两年，腾讯多数股权](profiles/dont-starve-klei-tencent.md)
+- [Nikolay Dybowski /《Pathologic 2》：拆分不是投降，是财务自杀的替代方案](profiles/pathologic-2-ice-pick-lodge.md)
+- [月光蟑螂 /《烟火》：窗外十米坟头，一年做出十万份](profiles/firework-shiying-studio.md)
+- [Thomas Gervraud /《Brotato》：千万份之后，把长线交给专业的人](profiles/brotato-blobfish.md)
+- [Abby & Tony /《Slay the Princess》：七个月，两个人，五十万份](profiles/slay-the-princess-black-tabby.md)
+- 对照专稿（不入人物卷）：[游戏科学 /《黑神话：悟空》](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
+
 
 
 
@@ -212,6 +223,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 也可以从 [《第一次来，先从这里读》](START-HERE.md) 按你现在真正遇到的问题选择文章。
 
 增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md) 与 [Dave the Diver / MINTROCKET 跨国企业小核对照稿（NON-INDIE）](research-notes/comparator-dave-the-diver-mintrocket-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
+- 对照专稿：[游戏科学 /《黑神话：悟空》——AAA 工业体对照](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
 
 ---
 
