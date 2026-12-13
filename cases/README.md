@@ -81,6 +81,12 @@
 | CASE-067 | VIDEOBALL / Action Button (Tim Rogers) | **HIGH-REVIEW COMMERCIAL FAILURE**：90% 好评与商业失败并存；制作拖长+发行商倒闭+范围膨胀+首秀环境错误+多人密度门槛多因叠加；品味资本不自动兑换市场密度 | RESEARCHING |
 | CASE-068 | Broken Age / Double Fine (Tim Schafer) | **CROWDFUNDING SCOPE PRESSURE**：$400k 目标募得 ~$3.3M 仍不足——超募解锁大作心智模型；拆分发售+旧作收入兜底；毛额≠净预算，成熟工作室样本不可类比微型团队 | RESEARCHING |
 | CASE-069 | Artless Games | **CHINA-INDIE / MINIMAL-ART / SERIAL PUZZLE**：2017 Steam 直发窗口入场，刻意零美术换规则纯度，连续多部解谜作品；收入、全职状态与协作者边界均 UNKNOWN，作者自指幸存者偏差 | RESEARCHING |
+| CASE-070 | Dave the Diver / MINTROCKET (Nexon) | `NON-INDIE COMPARATOR`：像素+小核+创意全占，发薪/担险/发行全在 Nexon；总监亲口否认独立并澄清 TGA 提名非申报——“独立”定义边界裁定器 | RESEARCHING |
+| CASE-071 | Cuphead / Studio MDHR | **STAGED-MORTGAGE / HIGH-CRAFT MOAT**：证伪“开局押房”——微软联系+预告反响之后才抵押房产扩愿景；高人工美学护城河；押房风险不可作模板 | RESEARCHING |
+| CASE-072 | Palworld / Pocketpair | **PRIOR-HIT REINVESTMENT / TRAILER-FIRST**：前作救活留团队与收益，3 个月 PV 先测市场再投约 10 亿日元（创始人估算自述）；再组合原创路线与 IP 风险并存 | RESEARCHING |
+| CASE-073 | Loop Hero / Four Quarters | **JAM DENOMINATOR / MECHANICS-INVERSION**：四人俄核心六年 14 届 Ludum Dare、15 作仅商业化 2 作；倒置循环机制先于世界观；Devolver 外围放大 | RESEARCHING |
+| CASE-074 | Shovel Knight / Yacht Club | **TRANSPARENT CROWDFUNDING LEDGER**：$328,682 毛额为何仍提前五个月断粮——$10k↔$5k 人月成本差与 5 个月零薪+12–18h crunch 的真实代价 | RESEARCHING |
+| CASE-075 | 火山的女儿 / 养蛋人 | **CHINA TWO-PERSON CORE / EMOTIONAL-SIM NICHE**：毕业四年、主玩法推翻 4 版、预期三万份结果 150 万；Gamera+Colorful Palette 分层发行外围；生活来源全 UNKNOWN | RESEARCHING |
 
 ## Creator Life / Decision Audit
 

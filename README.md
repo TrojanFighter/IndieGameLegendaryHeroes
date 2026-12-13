@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **69 个编号 Case 档案**，其中 68 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **69 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **75 个编号 Case 档案**，其中 74 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **75 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,9 +102,9 @@
 
 ---
 
-## 69 个编号案例档案
+## 75 个编号案例档案
 
-这些 Case 是研究后台的档案，68 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，74 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -177,6 +177,12 @@
 | [CASE-067](cases/CASE-067-videoball-action-button.md) | **VIDEOBALL / Action Button (Tim Rogers)** | 高口碑商业失败对照：90% 好评与失败并存；多因叠加（发行商倒闭、首秀环境、密度门槛、窗口错位）；品味资本的顶级反例 |
 | [CASE-068](cases/CASE-068-broken-age-double-fine.md) | **Broken Age / Double Fine (Tim Schafer)** | 超募 800% 仍不够：超募解锁大作心智模型而非安全感；拆分发售+旧作收入兜底；毛额≠净预算 |
 | [CASE-069](cases/CASE-069-artless-games-puzzle-lineage.md) | **Artless Games** | 中国本土连续解谜作者：2017 Steam 直发窗口入场，零美术换规则纯度，多部作品连续出货；收入/全职状态/协作者均 UNKNOWN |
+| [CASE-070](cases/CASE-070-dave-the-diver-mintrocket.md) | **Dave the Diver / MINTROCKET (Nexon)** | `NON-INDIE COMPARATOR`：美学小团队、企业所有制——总监亲口否认独立；“谁发工资谁担险”定义边界 |
+| [CASE-071](cases/CASE-071-cuphead-studio-mdhr.md) | **Cuphead / Studio MDHR** | 先信号后押房的真顺序；高人工美学护城河；平台独占作为扩张条件；家庭资产负债表风险不作模板 |
+| [CASE-072](cases/CASE-072-palworld-pocketpair.md) | **Palworld / Pocketpair** | 前作救活留组织资本；3 个月 PV 先行验证再投约 10 亿日元（自述估算）；再组合路线的成功与 IP 风险 |
+| [CASE-073](cases/CASE-073-loop-hero-four-quarters.md) | **Loop Hero / Four Quarters** | 六年 14 届 Ludum Dare、15 选 2 的分母纪律；倒置循环机制先于世界观；Devolver 外围放大 |
+| [CASE-074](cases/CASE-074-shovel-knight-yacht-club.md) | **Shovel Knight / Yacht Club** | 最透明众筹会计：毛额/净额/综合成本三层记账；5 个月零薪与 7×12–18h 的真实代价 |
+| [CASE-075](cases/CASE-075-volcano-princess-egg-hatcher.md) | **火山的女儿 / 养蛋人** | 中国二人核心+情绪养成品类；四年四版推翻；预期三万实际 150 万；国内外分层发行外围 |
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

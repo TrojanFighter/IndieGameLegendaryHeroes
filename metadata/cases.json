@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -2222,6 +2222,182 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-069-artless-games-puzzle-lineage-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-070",
+      "file": "cases/CASE-070-dave-the-diver-mintrocket.md",
+      "subject": "Dave the Diver / MINTROCKET (Nexon)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C006",
+        "C013"
+      ],
+      "tags": [
+        "non-indie-comparator",
+        "corporate-sub-brand",
+        "small-core",
+        "indie-definition-boundary",
+        "nexon"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-070-dave-the-diver-mintrocket-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-071",
+      "file": "cases/CASE-071-cuphead-studio-mdhr.md",
+      "subject": "Cuphead / Studio MDHR (Chad & Jared Moldenhauer)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "high-craft-moat",
+        "staged-mortgage-risk",
+        "platform-exclusivity",
+        "signal-then-collateral",
+        "scope-expansion"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-071-cuphead-studio-mdhr-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-072",
+      "file": "cases/CASE-072-palworld-pocketpair.md",
+      "subject": "Palworld / Pocketpair (Takuro Mizobe)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "japan-recombination-route",
+        "prior-hit-reinvestment",
+        "trailer-first-validation",
+        "rough-budgeting",
+        "craftopia"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-072-palworld-pocketpair-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-073",
+      "file": "cases/CASE-073-loop-hero-four-quarters.md",
+      "subject": "Loop Hero / Four Quarters",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "slavic-micro-team",
+        "serial-jam-denominator",
+        "publisher-amplification",
+        "mechanics-inversion",
+        "ludum-dare"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-073-loop-hero-four-quarters-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-074",
+      "file": "cases/CASE-074-shovel-knight-yacht-club.md",
+      "subject": "Shovel Knight / Yacht Club Games",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "transparent-crowdfunding-ledger",
+        "veteran-micro-team",
+        "unpaid-runway-crunch",
+        "gross-vs-net-budget",
+        "crunch-cost"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-074-shovel-knight-yacht-club-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-075",
+      "file": "cases/CASE-075-volcano-princess-egg-hatcher.md",
+      "subject": "火山的女儿 / 养蛋人工作室 (Egg Hatcher Studio)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "two-person-core",
+        "emotional-sim-niche",
+        "publisher-periphery",
+        "serial-overturn"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-075-volcano-princess-egg-hatcher-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

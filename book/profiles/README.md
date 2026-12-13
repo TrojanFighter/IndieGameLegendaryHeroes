@@ -109,6 +109,14 @@
 - [Tim Rogers /《VIDEOBALL》](videoball-action-button.md)：一款 90% 好评的商业失败品
 - [Tim Schafer /《Broken Age》](broken-age-double-fine.md)：八倍超募，照样不够花
 - [Artless / Artless Games](artless-games-puzzle-lineage.md)：不画画的人，靠规则活到现在
+### 第二波 B 批大案（CASE-071 ~ CASE-075）
+
+- [Moldenhauer 兄弟 /《茶杯头》](cuphead-studio-mdhr.md)：先看见回响，再走进银行
+- [沟部拓郎 / Pocketpair《幻兽帕鲁》](palworld-pocketpair.md)：先用三个月 PV 问市场，再烧十亿日元
+- [Four Quarters /《循环英雄》](loop-hero-four-quarters.md)：十五个 Jam 原型，只配长大两个
+- [Yacht Club /《铲子骑士》](shovel-knight-yacht-club.md)：三十二万八千块毛额，和五个月的零工资
+- [Zoi 与 Fry /《火山的女儿》](volcano-princess-egg-hatcher.md)：预期三万份，卖出了一百五十万
+
 
 
 
@@ -123,4 +131,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 63 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 68 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

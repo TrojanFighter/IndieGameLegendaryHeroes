@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前63篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前68篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 49 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 54 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -175,12 +175,20 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Tim Rogers /《VIDEOBALL》：一款 90% 好评的商业失败品](profiles/videoball-action-button.md)
 - [Tim Schafer /《Broken Age》：八倍超募，照样不够花](profiles/broken-age-double-fine.md)
 - [Artless / Artless Games：不画画的人，靠规则活到现在](profiles/artless-games-puzzle-lineage.md)
+**第二波 B 批大案（CASE-071 ~ CASE-075，5 篇；CASE-070 为非独立对照不入卷）**
+
+- [Moldenhauer 兄弟 /《茶杯头》：先看见回响，再走进银行](profiles/cuphead-studio-mdhr.md)
+- [沟部拓郎 / Pocketpair《幻兽帕鲁》：先用三个月 PV 问市场，再烧十亿日元](profiles/palworld-pocketpair.md)
+- [Four Quarters /《循环英雄》：十五个 Jam 原型，只配长大两个](profiles/loop-hero-four-quarters.md)
+- [Yacht Club /《铲子骑士》：三十二万八千块毛额，和五个月的零工资](profiles/shovel-knight-yacht-club.md)
+- [Zoi 与 Fry /《火山的女儿》：预期三万份，卖出了一百五十万](profiles/volcano-princess-egg-hatcher.md)
+
 
 
 
 也可以从 [《第一次来，先从这里读》](START-HERE.md) 按你现在真正遇到的问题选择文章。
 
-增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
+增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md) 与 [Dave the Diver / MINTROCKET 跨国企业小核对照稿（NON-INDIE）](research-notes/comparator-dave-the-diver-mintrocket-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
 
 ---
 
