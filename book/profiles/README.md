@@ -40,7 +40,7 @@
 - [Bills Must Be Paid](bills-must-be-paid.md)：一次看似很快的成功，实际上由此前多年原型、市场实验与失败构成。
 ---
 
-## 增订新收录（2026-12-13，按五大教导专题分组）
+## 增订新收录（2026-12-13，按六大教导专题分组）
 
 ### 中国本土镜子
 
@@ -88,6 +88,29 @@
 - [Croteam](croteam-talos-principle.md)：不必把家底全推倒，也能走出做了十年的老路
 - [Garry Newman](garry-newman-facepunch.md)：连做两款全球神作之后，为什么到了 2026 年照样得重新买答案？
 - [Markus Persson /《我的世界》](minecraft-markus-persson.md)：“一个周末写出来”之后，怎样把未完成品做成研发经费
+### 外部资本、平台生态与合伙治理
+
+- [Subset Games /《Into the Breach》](into-the-breach-subset.md)：FTL 的第一桶金，为什么先买的是“不扩人”的权利？
+- [Roblox 创作者群像](roblox-creator-cluster.md)：平台把学徒、实习和创业压进同一套 UGC 梯子
+- [Julián Cordero 与 Sebastián Valbuena /《despelote》](despelote-cordero-valbuena.md)：一年估成七年，靠一条资金阶梯走到 Panic
+- [Tripwire Interactive](tripwire-mod-lineage.md)：从 mod 到大赛、到公司，社区就是生产和验证的阶梯
+- [David OReilly /《Everything》](everything-david-oreilly.md)：让动物翻滚，把写实动画的成本译成作品语言
+- [Jonathan Blow /《The Witness》](the-witness-jonathan-blow.md)：拿六百万美元买“不改题”的奢侈，这笔账普通人学得起吗？
+- [House House /《无题大鹅模拟》](house-house-goose-game.md)：政府资助买时间，发行商买外围，四年做出一只鹅
+- [Playdead / Arnt Jensen 与 Dino Patti](playdead-jensen-patti.md)：互补搭档做出两部神作，合伙治理却走到五千万克朗买断
+- [thatgamecompany / 陈星汉](thatgamecompany-vc-sky.md)：拿 VC 自发行不是没有约束，是把控制面搬进了董事会
+- [Red Hook /《暗黑地牢》](red-hook-darkest-dungeon.md)：大厂老兵、九个月无薪与一笔币种不明的借款
+- [Ivories Studios /《Shake the Baby!》](ivories-studios-ggj-to-steam.md)：Game Jam 原型到 Steam 的一年，是谁在付账？
+### 第二波新增大案（CASE-064 ~ CASE-069）
+
+- [LocalThunk /《小丑牌》](balatro-localthunk.md)：一个人写的牌局，和一条专业的发行流水线
+- [Luca Galante /《吸血鬼幸存者》](vampire-survivors-poncle.md)：一下午的原型，和三个“近零”的杠杆
+- [EXOK / Maddy Thorson](celeste-earthblade-exok.md)：做出《蔚蓝》的人，亲手取消了下一款
+- [Tim Rogers /《VIDEOBALL》](videoball-action-button.md)：一款 90% 好评的商业失败品
+- [Tim Schafer /《Broken Age》](broken-age-double-fine.md)：八倍超募，照样不够花
+- [Artless / Artless Games](artless-games-puzzle-lineage.md)：不画画的人，靠规则活到现在
+
+
 
 ---
 
@@ -100,4 +123,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 46 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 63 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

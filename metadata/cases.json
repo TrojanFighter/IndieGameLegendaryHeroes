@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "last_updated": "2026-10-07",
+  "version": 37,
+  "last_updated": "2026-12-13",
   "cases": [
     {
       "case_id": "CASE-001",
@@ -2040,6 +2040,188 @@
       ],
       "last_verified": "2026-10-07",
       "evidence_ledger": "evidence/CASE-063-ivories-ggj-to-steam-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-064",
+      "file": "cases/CASE-064-balatro-localthunk.md",
+      "subject": "Balatro / LocalThunk",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "modern-solo-core",
+        "publisher-marketing-periphery",
+        "demo-streamer-validation",
+        "friends-first-prototype",
+        "cold-start",
+        "market-access"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-064-balatro-localthunk-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-065",
+      "file": "cases/CASE-065-vampire-survivors-poncle.md",
+      "subject": "Vampire Survivors / Luca Galante (poncle)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "open-source-stack",
+        "asset-pack-leverage",
+        "low-price-disruption",
+        "free-itch-first",
+        "quit-after-signal",
+        "market-access"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-065-vampire-survivors-poncle-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-066",
+      "file": "cases/CASE-066-celeste-earthblade-exok.md",
+      "subject": "Celeste → Earthblade / Maddy Thorson & EXOK",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "jam-to-hit",
+        "post-success-scaling-failure",
+        "ip-governance-fracture",
+        "cancellation",
+        "pico-8",
+        "founder-dispute"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-066-celeste-earthblade-exok-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-067",
+      "file": "cases/CASE-067-videoball-action-button.md",
+      "subject": "VIDEOBALL / Action Button Entertainment (Tim Rogers)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C007",
+        "C010",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "failure-comparator",
+        "high-review-commercial-failure",
+        "network-threshold",
+        "publisher-collapse",
+        "taste-capital-counterexample",
+        "esports"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-067-videoball-action-button-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-068",
+      "file": "cases/CASE-068-broken-age-double-fine.md",
+      "subject": "Broken Age / Double Fine (Tim Schafer)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C009",
+        "C014"
+      ],
+      "tags": [
+        "crowdfunding-scope-pressure",
+        "headline-vs-real-budget",
+        "kickstarter",
+        "scope-inflation",
+        "established-studio",
+        "split-release"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-068-broken-age-double-fine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-069",
+      "file": "cases/CASE-069-artless-games-puzzle-lineage.md",
+      "subject": "Artless Games / minimal-art serial puzzle lineage",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "medium",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "minimal-art-cost",
+        "serial-puzzle-author",
+        "steam-direct-2017",
+        "survivor-bias-acknowledged",
+        "unknown-financials"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-069-artless-games-puzzle-lineage-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

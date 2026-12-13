@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前46篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前63篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 32 篇为 2026-12-13 Fusion 增订新收录，按五大教导专题分组：
+以下 49 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -154,6 +154,29 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Croteam：不必把家底全推倒，也能走出做了十年的老路](profiles/croteam-talos-principle.md)
 - [Garry Newman：连做两款全球神作之后，为什么到了 2026 年照样得重新买答案？](profiles/garry-newman-facepunch.md)
 - [Markus Persson /《我的世界》：“一个周末写出来”之后，怎样把未完成品做成研发经费](profiles/minecraft-markus-persson.md)
+**外部资本、平台生态与合伙治理（11 篇）**
+
+- [Subset Games /《Into the Breach》：FTL 的第一桶金，为什么先买的是“不扩人”的权利？](profiles/into-the-breach-subset.md)
+- [Roblox 创作者群像：平台把学徒、实习和创业压进同一套 UGC 梯子](profiles/roblox-creator-cluster.md)
+- [Julián Cordero 与 Sebastián Valbuena /《despelote》：一年估成七年，靠一条资金阶梯走到 Panic](profiles/despelote-cordero-valbuena.md)
+- [Tripwire Interactive：从 mod 到大赛、到公司，社区就是生产和验证的阶梯](profiles/tripwire-mod-lineage.md)
+- [David OReilly /《Everything》：让动物翻滚，把写实动画的成本译成作品语言](profiles/everything-david-oreilly.md)
+- [Jonathan Blow /《The Witness》：拿六百万美元买“不改题”的奢侈，这笔账普通人学得起吗？](profiles/the-witness-jonathan-blow.md)
+- [House House /《无题大鹅模拟》：政府资助买时间，发行商买外围，四年做出一只鹅](profiles/house-house-goose-game.md)
+- [Playdead / Arnt Jensen 与 Dino Patti：互补搭档做出两部神作，合伙治理却走到五千万克朗买断](profiles/playdead-jensen-patti.md)
+- [thatgamecompany / 陈星汉：拿 VC 自发行不是没有约束，是把控制面搬进了董事会](profiles/thatgamecompany-vc-sky.md)
+- [Red Hook /《暗黑地牢》：大厂老兵、九个月无薪与一笔币种不明的借款](profiles/red-hook-darkest-dungeon.md)
+- [Ivories Studios /《Shake the Baby!》：Game Jam 原型到 Steam 的一年，是谁在付账？](profiles/ivories-studios-ggj-to-steam.md)
+**第二波新增大案（CASE-064 ~ CASE-069，6 篇）**
+
+- [LocalThunk /《小丑牌》：一个人写的牌局，和一条专业的发行流水线](profiles/balatro-localthunk.md)
+- [Luca Galante /《吸血鬼幸存者》：一下午的原型，和三个“近零”的杠杆](profiles/vampire-survivors-poncle.md)
+- [EXOK / Maddy Thorson：做出《蔚蓝》的人，亲手取消了下一款](profiles/celeste-earthblade-exok.md)
+- [Tim Rogers /《VIDEOBALL》：一款 90% 好评的商业失败品](profiles/videoball-action-button.md)
+- [Tim Schafer /《Broken Age》：八倍超募，照样不够花](profiles/broken-age-double-fine.md)
+- [Artless / Artless Games：不画画的人，靠规则活到现在](profiles/artless-games-puzzle-lineage.md)
+
+
 
 也可以从 [《第一次来，先从这里读》](START-HERE.md) 按你现在真正遇到的问题选择文章。
 

@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **63 个编号 Case 档案**，其中 62 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **63 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **69 个编号 Case 档案**，其中 68 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **69 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,9 +102,9 @@
 
 ---
 
-## 63 个编号案例档案
+## 69 个编号案例档案
 
-这些 Case 是研究后台的档案，62 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，68 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -171,6 +171,12 @@
 | [CASE-061](cases/CASE-061-supergiant-bastion-aaa-to-author.md) | **Supergiant / Bastion** | EA 经验并不要求复制 AAA 组织：自筹资金、家中办公、七人互补、IP 保留和玩家验证共同构成作者型小团队 |
 | [CASE-062](cases/CASE-062-red-hook-darkest-dungeon-veteran-household-risk.md) | **Red Hook / Darkest Dungeon** | 资深游戏职业能力与作者题目并存，但房贷、育儿、无薪、借款、众筹与 EA 现金桥梁必须进入真正人生账本 |
 | [CASE-063](cases/CASE-063-ivories-ggj-to-steam.md) | **Ivories Studios / GGJ 2024 → Shake the Baby!** | 由18条普通 Jam 公开投稿的后续追踪发现：2024 GGJ 原型经团队直接叙述、开发者聚会反馈和后续制作，在2025年 Steam 发售；验证产品谱系但无法推断盈利或团队成员职业去向 |
+| [CASE-064](cases/CASE-064-balatro-localthunk.md) | **Balatro / LocalThunk** | 现代单人核心+发行外围的教科书正例：朋友私域验证→Demo 冷启动→主播引爆→Playstack 系统性放大；“单人零营销爆红”为伪命题 |
+| [CASE-065](cases/CASE-065-vampire-survivors-poncle.md) | **Vampire Survivors / Luca Galante (poncle)** | 开源引擎+早年素材包+2.99 美元三重近零成本杠杆；itch 免费版先行、EA 起飞后辞职建队；低价策略绑定极低沉没成本不可外推 |
+| [CASE-066](cases/CASE-066-celeste-earthblade-exok.md) | **Celeste → Earthblade / Maddy Thorson & EXOK** | jam→hit 后的反向样本：名望+留存现金仍挡不住扩队失焦、追赶前作重压与 IP 治理摩擦；作者亲笔取消并退回小原型节奏 |
+| [CASE-067](cases/CASE-067-videoball-action-button.md) | **VIDEOBALL / Action Button (Tim Rogers)** | 高口碑商业失败对照：90% 好评与失败并存；多因叠加（发行商倒闭、首秀环境、密度门槛、窗口错位）；品味资本的顶级反例 |
+| [CASE-068](cases/CASE-068-broken-age-double-fine.md) | **Broken Age / Double Fine (Tim Schafer)** | 超募 800% 仍不够：超募解锁大作心智模型而非安全感；拆分发售+旧作收入兜底；毛额≠净预算 |
+| [CASE-069](cases/CASE-069-artless-games-puzzle-lineage.md) | **Artless Games** | 中国本土连续解谜作者：2017 Steam 直发窗口入场，零美术换规则纯度，多部作品连续出货；收入/全职状态/协作者均 UNKNOWN |
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

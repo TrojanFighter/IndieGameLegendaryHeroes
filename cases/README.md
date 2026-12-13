@@ -75,6 +75,12 @@
 | CASE-061 | Supergiant / Bastion | **AAA CAPABILITY→AUTHORIAL / HOUSEHOLD SPACE SUBSIDY**：EA Command & Conquer 从业者保留工业能力与关系，但不照抄 AAA 岗位/流程；七人专业互补、家庭提供办公场地、自筹低薪与 Warner 发行外围共同构成成功条件 | RESEARCHING |
 | CASE-062 | Red Hook / Darkest Dungeon | **INDUSTRY VETERAN / HOUSEHOLD RISK / STAGED FUNDING**：成熟美术/设计/程序能力下形成原创题目，创始人仍背负育儿、房贷、借款与无薪期；Kickstarter 毛额不能充当项目总成本 | RESEARCHING |
 | CASE-063 | Ivories Studios / GGJ2024 → Shake the Baby! (2025) | **PUBLIC-ATTEMPT COHORT / VERIFIED PRODUCT LINEAGE / PEER FEEDBACK≠PROFIT**：18 个普通 Jam 提交中的团队网络追踪，发现开发者第一人称证明 2024 原型经现场反馈、一年扩展、2025 Steam 发售；已有 2021 前作，销售与个人收入仍未知 | RESEARCHING |
+| CASE-064 | Balatro / LocalThunk | **MODERN SOLO CORE / PUBLISHER MARKETING PERIPHERY**：IT 从业者三周假期起的朋友向原型，经 Steam Demo 冷启动与头部卡牌主播引爆，由 Playstack 系统性发行放大至 500 万份；“单人零营销爆红”为伪命题 | RESEARCHING |
+| CASE-065 | Vampire Survivors / Luca Galante (poncle) | **OPEN-SOURCE STACK / ASSET-PACK / LOW-PRICE**：Phaser+早年买的素材包+2.99 美元三重近零成本；itch 免费版先行，EA 起飞后才辞职建队；低价策略绑定极低沉没成本，不可外推 | RESEARCHING |
+| CASE-066 | Celeste → Earthblade / Maddy Thorson & EXOK | **POST-SUCCESS SCALING FAILURE / IP GOVERNANCE FRACTURE**：PICO-8 jam 到 2018 双爆，成功后扩队四年+追赶前作重压+Celeste IP 分歧，2024-12 作者亲笔宣布取消并退回小原型节奏 | RESEARCHING |
+| CASE-067 | VIDEOBALL / Action Button (Tim Rogers) | **HIGH-REVIEW COMMERCIAL FAILURE**：90% 好评与商业失败并存；制作拖长+发行商倒闭+范围膨胀+首秀环境错误+多人密度门槛多因叠加；品味资本不自动兑换市场密度 | RESEARCHING |
+| CASE-068 | Broken Age / Double Fine (Tim Schafer) | **CROWDFUNDING SCOPE PRESSURE**：$400k 目标募得 ~$3.3M 仍不足——超募解锁大作心智模型；拆分发售+旧作收入兜底；毛额≠净预算，成熟工作室样本不可类比微型团队 | RESEARCHING |
+| CASE-069 | Artless Games | **CHINA-INDIE / MINIMAL-ART / SERIAL PUZZLE**：2017 Steam 直发窗口入场，刻意零美术换规则纯度，连续多部解谜作品；收入、全职状态与协作者边界均 UNKNOWN，作者自指幸存者偏差 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 
