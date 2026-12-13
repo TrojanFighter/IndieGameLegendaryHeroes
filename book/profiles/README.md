@@ -125,6 +125,19 @@
 - [Wren Brier 与 Tim Dawson /《Unpacking》](unpacking-witch-beam.md)：一条 GIF 换来的发行合同
 - [帕斯亚 /《波西亚时光》](portia-sandrock-pathea.md)：两千七百万人民币买来的出海教科书
 - [rose-engine /《SIGNALIS》](signalis-rose-engine.md)：八年里，真正全职的只有两年
+### 第二波 D 批终极加餐（CASE-083 ~ CASE-092）
+
+- [Supergiant /《Hades》](hades-supergiant-ea.md)：把抢先体验拍成连续剧
+- [Jonathan Blow /《时空幻境》](braid-jonathan-blow.md)：二十万美元买来的第一桶金
+- [Andrew Spinks /《Terraria》](terraria-relogic.md)：四个月上架，十三年不熄
+- [Sean Murray /《无人深空》](no-mans-sky-hello-games.md)：沉默两年的救赎
+- [Unknown Worlds /《深海迷航》](subnautica-unknown-worlds-krafton.md)：Earn-out 没到手之前不是钱
+- [ZA/UM /《极乐迪斯科》](disco-elysium-zaum.md)：写出杰作的人，不拥有杰作
+- [张三 /《鬼谷八荒》](tale-of-immortal-guigu.md)：两百一十五次更新，和一场差评海啸
+- [ZUN / 东方 Project](touhou-project-zun.md)：一个人守住边界，整个生态替他扩张
+- [Black Salt Games /《DREDGE》](dredge-black-salt-games.md)：首日回本的现代四人组
+- [Phil Fish /《FEZ》](fez-polytron-phil-fish.md)：巅峰处的离场
+
 
 
 
@@ -141,4 +154,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 75 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 85 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

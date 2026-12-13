@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **82 个编号 Case 档案**，其中 81 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **82 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **92 个编号 Case 档案**，其中 91 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **92 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,9 +102,9 @@
 
 ---
 
-## 82 个编号案例档案
+## 92 个编号案例档案
 
-这些 Case 是研究后台的档案，81 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，91 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -190,6 +190,16 @@
 | [CASE-080](cases/CASE-080-unpacking-witch-beam.md) | **Unpacking / Witch Beam** | Stugan 切片+GIF 可读性直通发行商；澳洲资助+外围分层；非战斗品类样板 |
 | [CASE-081](cases/CASE-081-portia-sandrock-pathea.md) | **波西亚→沙石镇 / 帕斯亚** | 2700 万级中国出海教科书：滚雪球、资产倒逼品类、英文原生定价、腾讯投资 |
 | [CASE-082](cases/CASE-082-signalis-rose-engine.md) | **SIGNALIS / rose-engine** | 八年=六年兼职+两年资助全职；切片换签约；复古美学=作者性+成本学 |
+| [CASE-083](cases/CASE-083-hades-supergiant-ea.md) | **Hades / Supergiant** | EA 写成“试播集”连续剧；一年保密+TGA 官宣即发售+Epic 独占；成熟团队的 EA 最高规格 |
+| [CASE-084](cases/CASE-084-braid-jonathan-blow.md) | **Braid / Jonathan Blow** | $200k 自筹付费美术；发售前负债 $40k；XBLA 策展窗口；The Witness 的第一桶金 |
+| [CASE-085](cases/CASE-085-terraria-relogic.md) | **Terraria / Re-Logic** | 4–6 月快发+泄露提前上架 $9.99；十三年免费大更复利至 5,800 万；FNA+505 外围 |
+| [CASE-086](cases/CASE-086-no-mans-sky-hello-games.md) | **No Man's Sky / Hello Games** | 6–15 人 E3 同台→承诺错位→死亡威胁→两年沉默大更救赎；预购现金流是前提 |
+| [CASE-087](cases/CASE-087-subnautica-unknown-worlds-krafton.md) | **Subnautica / Krafton** | 收购+Earn-out 对赌；解雇创始人+延期引特拉华诉讼（未决中立）；Earn-out≠落袋 |
+| [CASE-088](cases/CASE-088-disco-elysium-zaum.md) | **Disco Elysium / ZA/UM** | 主创少数股权 vs IP 公司；控制权易手即出局；法院仅裁开放财务记录 |
+| [CASE-089](cases/CASE-089-tale-of-immortal-guigu.md) | **鬼谷八荒 / 鬼谷工作室** | 215 次更新爆款×上市合规×超大社区；创意工坊事件好评率 52%；张三致歉反思 |
+| [CASE-090](cases/CASE-090-touhou-project-zun.md) | **东方 Project / ZUN** | 一人可控铁律+开放但有红线的二创指南；生态扩张外包；依赖 Comiket 制度土壤 |
+| [CASE-091](cases/CASE-091-dredge-black-salt-games.md) | **DREDGE / Black Salt** | 四人克制团队预期首年 10 万、首日 10 万；Team17 全平台外围；现代可复制形态 |
+| [CASE-092](cases/CASE-092-fez-polytron-phil-fish.md) | **FEZ / Polytron** | IGF+百万销量后取消续作退圈；真因=续作幻灭非推特争吵；成功≠福祉 |
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -2599,6 +2599,269 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-082-signalis-rose-engine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-083",
+      "file": "cases/CASE-083-hades-supergiant-ea.md",
+      "subject": "Hades / Supergiant Games (Early Access & Epic Store Window)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "narrative-early-access",
+        "platform-exclusivity-launch",
+        "iterative-production"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-083-hades-supergiant-ea-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-084",
+      "file": "cases/CASE-084-braid-jonathan-blow.md",
+      "subject": "Braid / Jonathan Blow (Self-Funded XBLA Debut)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011"
+      ],
+      "tags": [
+        "self-funded-auteur",
+        "paid-art-collaborator",
+        "xbla-historical-window"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-084-braid-jonathan-blow-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-085",
+      "file": "cases/CASE-085-terraria-relogic.md",
+      "subject": "Terraria / Re-Logic (Andrew Spinks)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "fast-ship-sandbox",
+        "decade-long-free-updates",
+        "compact-core-to-58m"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-085-terraria-relogic-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-086",
+      "file": "cases/CASE-086-no-mans-sky-hello-games.md",
+      "subject": "No Man's Sky / Hello Games (Sean Murray)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C006",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "aaa-hype-backlash",
+        "disaster-launch",
+        "silent-long-term-redemption"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-086-no-mans-sky-hello-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-087",
+      "file": "cases/CASE-087-subnautica-unknown-worlds-krafton.md",
+      "subject": "Subnautica / Unknown Worlds → Krafton Acquisition & Earn-out Dispute",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "acquisition-governance",
+        "earnout-control-risk",
+        "post-exit-founder-removal"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-087-subnautica-unknown-worlds-krafton-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-088",
+      "file": "cases/CASE-088-disco-elysium-zaum.md",
+      "subject": "Disco Elysium / ZA/UM (Minority-Shareholder Authors & Control Dispute)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C015"
+      ],
+      "tags": [
+        "minority-equity-loss",
+        "ip-ownership-separation",
+        "post-hit-governance-war"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-088-disco-elysium-zaum-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-089",
+      "file": "cases/CASE-089-tale-of-immortal-guigu.md",
+      "subject": "《鬼谷八荒》/ 鬼谷工作室 (Tale of Immortal / Guigu Studio)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "xianxia-breakout",
+        "community-mod-governance-backlash"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-089-tale-of-immortal-guigu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-090",
+      "file": "cases/CASE-090-touhou-project-zun.md",
+      "subject": "Touhou Project / ZUN (Team Shanghai Alice)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "japan-doujin-solo",
+        "open-derivative-ecosystem",
+        "scope-self-limitation"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-090-touhou-project-zun-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-091",
+      "file": "cases/CASE-091-dredge-black-salt-games.md",
+      "subject": "DREDGE / Black Salt Games",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "modern-restrained-micro-team",
+        "fast-breakeven",
+        "publisher-multiplatform-launch"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-091-dredge-black-salt-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-092",
+      "file": "cases/CASE-092-fez-polytron-phil-fish.md",
+      "subject": "FEZ / Polytron (Phil Fish & Renaud Bédard)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "human-cost-pressure",
+        "protracted-dev",
+        "post-success-exit"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-092-fez-polytron-phil-fish-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

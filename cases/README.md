@@ -94,6 +94,16 @@
 | CASE-080 | Unpacking / Witch Beam | **NON-COMBAT NICHE / GIF-LEGIBILITY**：Stugan 切片+病毒 GIF 直通发行商；Screen Queensland 资助+Humble 外围分层 | RESEARCHING |
 | CASE-081 | 波西亚→沙石镇 / 帕斯亚 | **CHINA GLOBAL PREMIUM / ASSET-REUSE PIVOT**：2700 万投入级公司：前作滚雪球、美术资产倒逼品类、英文原生 $29.99 出海、腾讯投资 | RESEARCHING |
 | CASE-082 | SIGNALIS / rose-engine | **STUDENT-TO-PUBLISHER BRIDGE**：八年=六年在校兼职+两年 Humble 资助全职；2019 切片换签约+Game Pass 首发；复古美学即成本学 | RESEARCHING |
+| CASE-083 | Hades / Supergiant | **NARRATIVE EA / EPIC WINDOW**：EA 从立项第一天写成“试播集”连续剧结构；一年保密换 TGA 官宣即发售+Epic 独占背书（保底 UNKNOWN） | RESEARCHING |
+| CASE-084 | Braid / Jonathan Blow | **SELF-FUNDED AUTEUR**：$200k 自筹（大头付费美术 Hellman）+发售前负债 $40k；XBLA 策展窗口不可复制；The Witness 第一桶金前传 | RESEARCHING |
+| CASE-085 | Terraria / Re-Logic | **FAST-SHIP + DECADE FREE UPDATES**：4–6 月核心+泄露被迫提前上架 $9.99；十三年免费大更复利至 5,800 万份；FNA+505 外围 | RESEARCHING |
+| CASE-086 | No Man's Sky / Hello Games | **AAA HYPE BACKLASH / SILENT REDEMPTION**：6–15 人被推 E3→死亡威胁→两年沉默免费大更逆转；预购现金流是沉默的前提 | RESEARCHING |
+| CASE-087 | Subnautica / Unknown Worlds → Krafton | **EARN-OUT CONTROL RISK**：首付+对赌结构；2025 解雇三创始人+延期引发特拉华诉讼（未决，中立）——Earn-out≠落袋 | RESEARCHING |
+| CASE-088 | Disco Elysium / ZA/UM | **MINORITY-EQUITY IP LOSS**：主创仅持 IP 公司少数股权；控股权易手后被解雇；法院只裁开放财务记录 | RESEARCHING |
+| CASE-089 | 鬼谷八荒 / 鬼谷工作室 | **CHINA MOD GOVERNANCE CRISIS**：215 次更新爆款遇上“上市发行商合规×超大社区×创始人公关”三角碰撞，好评率跌至 52% | RESEARCHING |
+| CASE-090 | 东方 Project / ZUN | **OPEN DERIVATIVE ECOSYSTEM**：一人可控铁律+红线清晰的二创指南，生态扩张外包给热爱者；强依赖 Comiket 制度土壤 | RESEARCHING |
+| CASE-091 | DREDGE / Black Salt Games | **MODERN RESTRAINED FOUR-PERSON**：预期首年 10 万、实际首日 10 万半年破百万；Team17 全平台外围+低成本=首日回本 | RESEARCHING |
+| CASE-092 | FEZ / Polytron (Phil Fish) | **HUMAN COST / POST-SUCCESS EXIT**：IGF+百万销量后取消续作退圈；十年后自述真因是续作幻灭非推特争吵 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 

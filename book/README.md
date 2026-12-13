@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前75篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前85篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 61 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 71 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -191,6 +191,19 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Wren Brier 与 Tim Dawson /《Unpacking》：一条 GIF 换来的发行合同](profiles/unpacking-witch-beam.md)
 - [帕斯亚 /《波西亚时光》：两千七百万人民币买来的出海教科书](profiles/portia-sandrock-pathea.md)
 - [rose-engine /《SIGNALIS》：八年里，真正全职的只有两年](profiles/signalis-rose-engine.md)
+**第二波 D 批终极加餐（CASE-083 ~ CASE-092，10 篇）**
+
+- [Supergiant /《Hades》：把抢先体验拍成连续剧](profiles/hades-supergiant-ea.md)
+- [Jonathan Blow /《时空幻境》：二十万美元买来的第一桶金](profiles/braid-jonathan-blow.md)
+- [Andrew Spinks /《Terraria》：四个月上架，十三年不熄](profiles/terraria-relogic.md)
+- [Sean Murray /《无人深空》：沉默两年的救赎](profiles/no-mans-sky-hello-games.md)
+- [Unknown Worlds /《深海迷航》：Earn-out 没到手之前不是钱](profiles/subnautica-unknown-worlds-krafton.md)
+- [ZA/UM /《极乐迪斯科》：写出杰作的人，不拥有杰作](profiles/disco-elysium-zaum.md)
+- [张三 /《鬼谷八荒》：两百一十五次更新，和一场差评海啸](profiles/tale-of-immortal-guigu.md)
+- [ZUN / 东方 Project：一个人守住边界，整个生态替他扩张](profiles/touhou-project-zun.md)
+- [Black Salt Games /《DREDGE》：首日回本的现代四人组](profiles/dredge-black-salt-games.md)
+- [Phil Fish /《FEZ》：巅峰处的离场](profiles/fez-polytron-phil-fish.md)
+
 
 
 
