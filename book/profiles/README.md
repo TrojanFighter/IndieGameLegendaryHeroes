@@ -160,6 +160,19 @@
 - [Hunter Studio /《失落城堡》](lost-castle-hunter-studio.md)：奖学金跑道与三年沉潜
 - [Mike Klubnika /《Buckshot Roulette》](buckshot-roulette-mike-klubnika.md)：Unity 不收钱，我就换引擎
 
+### 终极巅峰收官（CASE-111 ~ CASE-120）
+
+- [Team9 /《文字游戏》](word-game-team9.md)：五个外行，一款只有中文能玩的游戏
+- [墨鱼玩 /《中国式家长》](chinese-parents-moyuwan.md)：发行商说“有梗但不好玩”，然后呢？
+- [Lucas Pope /《Obra Dinn》](obra-dinn-lucas-pope.md)：一只他自己不敢砍的信天翁
+- [Videocult /《Rain World》](rain-world-videocult-downpour.md)：版权丢了之后，火种藏在社区里
+- [Andrew Shouldice /《TUNIC》](tunic-andrew-shouldice.md)：七年、一摞纸笔记本和最后四个月的说明书
+- [Curry 兄弟 /《Mini Metro》](mini-metro-dinosaur-polo-club.md)：儿子出生那天，他们才学会做游戏
+- [Alex Preston /《Hyper Light Drifter》](hyper-light-drifter-heart-machine.md)：两万七的计划，六十四万的承诺
+- [钛核网络 /《暗影火炬城》](fist-tigames-china-hero.md)：六七次原型试错，四层平台阶梯
+- [Toge /《Coffee Talk》](coffee-talk-toge-productions.md)：输了比赛辞了职，赢了之后建安全网
+- [Kļaviņš 兄弟 /《Golden Idol》](golden-idol-color-gray.md)：一个画了三十年讽刺漫画，一个把公司开到破产
+
 
 
 
@@ -177,4 +190,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 102 篇。配套总导航：[《全书 110 案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 112 篇。配套总导航：[《全书 120 案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

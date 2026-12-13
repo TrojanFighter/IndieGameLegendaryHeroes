@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **110 个编号 Case 档案**，其中 109 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **110 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **120 个编号 Case 档案**，其中 119 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **120 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,7 +102,7 @@
 
 ---
 
-## 110 个编号案例档案
+## 120 个编号案例档案
 
 这些 Case 是研究后台的档案，99 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
@@ -218,8 +218,18 @@
 | [CASE-108](cases/CASE-108-red-candle-games-taiwan.md) | **赤烛游戏 / Red Candle** | 返校爆红→还愿下架外生冲击→转品类《九日》众筹 24h 达标 |
 | [CASE-109](cases/CASE-109-lost-castle-hunter-studio.md) | **失落城堡 / Hunter Studio** | 奖学金跑道；测试版先验 13 万；三年沉潜补平台 3→8 人 |
 | [CASE-110](cases/CASE-110-buckshot-roulette-mike-klubnika.md) | **Buckshot Roulette / Klubnika** | 16 作分母+Unity 事件转 Godot+纸测玩法+itch $1 出圈 |
+| [CASE-111](cases/CASE-111-word-game-team9.md) | **文字游戏 / Team9** | 非科班五人+免编程编辑器；中文拆字护城河；集资超 20 倍 |
+| [CASE-112](cases/CASE-112-chinese-parents-moyuwan.md) | **中国式家长 / 墨鱼玩** | 两人 11 月+程序自学两月；椰岛迭代评测救回；热销第二 |
+| [CASE-113](cases/CASE-113-obra-dinn-lucas-pope.md) | **Obra Dinn / Lucas Pope** | 视觉先行 4.5 年；60 人逻辑网自认信天翁“没胆量砍” |
+| [CASE-114](cases/CASE-114-rain-world-videocult-downpour.md) | **Rain World→Downpour / Videocult** | 发行商关停失权→社区火种→法律夺回→Mod 转正翻红 |
+| [CASE-115](cases/CASE-115-tunic-andrew-shouldice.md) | **TUNIC / Shouldice & Finji** | 七年马拉松；单人神话纠偏；说明书最后 4–6 月突击 |
+| [CASE-116](cases/CASE-116-mini-metro-dinosaur-polo-club.md) | **Mini Metro / Curry 兄弟** | 七年零发售→育儿时间盒倒逼极简；程序化+外围补短板 |
+| [CASE-117](cases/CASE-117-hyper-light-drifter-heart-machine.md) | **Hyper Light Drifter / Preston** | $27k→$645k 超募 23 倍被迫扩版；重病人体代价（不浪漫化） |
+| [CASE-118](cases/CASE-118-fist-tigames-china-hero.md) | **暗影火炬城 / 钛核** | 6–7 原型预选；中国之星→MegaGrants→B 站四层阶梯；拒 EA |
+| [CASE-119](cases/CASE-119-coffee-talk-toge-productions.md) | **Coffee Talk / Toge** | Flash 惨败→立足→建 $10k 东南亚安全网基金 |
+| [CASE-120](cases/CASE-120-golden-idol-color-gray.md) | **Golden Idol / Color Gray** | 漫画师兄弟；1/3 工时盲测；UniCon 惨败→Playstack 星探签约 |
 
-读者层总导航：[《全书 110 案超级故事矩阵与决策对照大表》](book/STORY-MATRIX.md) ｜ [Failure Workshop 失败生产史](failure-workshop/README.md) ｜ [102 篇独立人物传记](book/profiles/README.md) ｜ [跨国/3A 对照专稿](book/research-notes/)
+读者层总导航：[《全书 120 案超级故事矩阵与决策对照大表》](book/STORY-MATRIX.md) ｜ [Failure Workshop 失败生产史](failure-workshop/README.md) ｜ [112 篇独立人物传记](book/profiles/README.md) ｜ [跨国/3A 对照专稿](book/research-notes/)
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

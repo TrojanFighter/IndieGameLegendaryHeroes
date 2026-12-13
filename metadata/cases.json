@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -3359,6 +3359,279 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-110-buckshot-roulette-mike-klubnika-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-111",
+      "file": "cases/CASE-111-word-game-team9.md",
+      "subject": "《文字游戏》/ Team9 (Word Game · 台湾)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "taiwan-indie",
+        "pure-language-cost-compression",
+        "non-gamedev-team-plus-crowdfunding"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-111-word-game-team9-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-112",
+      "file": "cases/CASE-112-chinese-parents-moyuwan.md",
+      "subject": "《中国式家长》/ 墨鱼玩工作室 (Chinese Parents · Moyuwan)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "two-person-home-dev",
+        "publisher-iterative-evaluation"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-112-chinese-parents-moyuwan-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-113",
+      "file": "cases/CASE-113-obra-dinn-lucas-pope.md",
+      "subject": "Return of the Obra Dinn / Lucas Pope (Post-Hit 4.5-Year Solo Experiment)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "post-hit-solo-optionality",
+        "visual-first-constraint",
+        "complexity-albatross"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-113-obra-dinn-lucas-pope-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-114",
+      "file": "cases/CASE-114-rain-world-videocult-downpour.md",
+      "subject": "Rain World → Downpour / Videocult (Publisher Collapse & Modder-Led Revival)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "publisher-disruption-recovery",
+        "long-tail-revival",
+        "modder-to-official-dlc"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-114-rain-world-videocult-downpour-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-115",
+      "file": "cases/CASE-115-tunic-andrew-shouldice.md",
+      "subject": "TUNIC / Andrew Shouldice & Finji (7-Year Development & Publisher Team)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "seven-year-marathon",
+        "solo-myth-correction",
+        "boutique-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-115-tunic-andrew-shouldice-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-116",
+      "file": "cases/CASE-116-mini-metro-dinosaur-polo-club.md",
+      "subject": "Mini Metro / Dinosaur Polo Club (Peter & Robert Curry)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "constraint-driven-breakthrough",
+        "parenting-time-box",
+        "minimalist-visual-redefinition"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-116-mini-metro-dinosaur-polo-club-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-117",
+      "file": "cases/CASE-117-hyper-light-drifter-heart-machine.md",
+      "subject": "Hyper Light Drifter / Heart Machine (Alex Preston)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "health-human-cost",
+        "extreme-crowdfunding-overscale",
+        "multi-platform-delay"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-117-hyper-light-drifter-heart-machine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-118",
+      "file": "cases/CASE-118-fist-tigames-china-hero.md",
+      "subject": "《暗影火炬城》/ 钛核网络 (F.I.S.T. / TiGames · 中国之星计划)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "platform-incubator-ladder",
+        "multi-prototype-preselection"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-118-fist-tigames-china-hero-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-119",
+      "file": "cases/CASE-119-coffee-talk-toge-productions.md",
+      "subject": "Coffee Talk / Toge Productions (Indonesia · Flash to Ecosystem Builder)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "global-south-indie",
+        "flash-origin-to-publisher",
+        "ecosystem-safety-net-fund"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-119-coffee-talk-toge-productions-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-120",
+      "file": "cases/CASE-120-golden-idol-color-gray.md",
+      "subject": "The Case of the Golden Idol / Color Gray Games (Latvia · Brothers & Playstack)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "baltic-two-brother-core",
+        "still-frame-cost-redefinition",
+        "scouted-publisher-rescue"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-120-golden-idol-color-gray-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

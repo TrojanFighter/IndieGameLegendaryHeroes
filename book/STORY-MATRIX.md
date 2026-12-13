@@ -1,12 +1,12 @@
-# 全书 110 案超级故事矩阵与决策对照大表
+# 全书 120 案超级故事矩阵与决策对照大表
 
 © 2026 洪荒行者。All Rights Reserved.
 
-> 本卷为 `book/` 读者层的总导航与决策对照矩阵：把研究后台 **110 个编号 Case**（109 个 RESEARCHING + 1 个 SKELETON）、102 篇独立人物传记、5 份 Failure Workshop 档案与全部 NON-INDIE / 3A 过渡对照专稿，压成六张可以直接查、可以直接对、可以直接路由的超级大表。所有链接均为仓库内真实相对路径；标记 UNKNOWN 的字段表示公开一手来源未披露，未做编造。
+> 本卷为 `book/` 读者层的总导航与决策对照矩阵：把研究后台 **120 个编号 Case**（119 个 RESEARCHING + 1 个 SKELETON）、112 篇独立人物传记、5 份 Failure Workshop 档案与全部 NON-INDIE / 3A 过渡对照专稿，压成六张可以直接查、可以直接对、可以直接路由的超级大表。所有链接均为仓库内真实相对路径；标记 UNKNOWN 的字段表示公开一手来源未披露，未做编造。
 
 ---
 
-## 矩阵一：全库 110 案全景总表
+## 矩阵一：全库 120 案全景总表
 
 | Case | 作品与主创 | 身份边界 | 地域与窗口 | 核心 vs 外围 | 钱从哪来（Runway） | 最硬可学机制 | 不可照抄红线 | 直达入口 |
 |---|---|---|---|---|---|---|---|---|
@@ -120,6 +120,16 @@
 | CASE-108 | 赤烛游戏 / Red Candle | 独立英雄 | 中国台湾 / 2015– | 6 人核心 | 返校收入+众筹 | 下架冲击→品类转向翻身 | 平台政策属外生变量 | [人物卷](profiles/red-candle-games-taiwan.md) |
 | CASE-109 | 失落城堡 / Hunter Studio | 独立英雄 | 中国 / 2015–19 | 三人小团队渐进扩编 | 奖学金+比赛奖金+实习薪 | 测试版先验证再上线 | 学生跑道需三人合力 | [人物卷](profiles/lost-castle-hunter-studio.md) |
 | CASE-110 | Buckshot Roulette / Klubnika | 独立英雄 | 爱沙尼亚 / 2023 | 单人+itch 外围 | 打工+16 作分母 | 引擎切换+纸测+$1 定价 | Unity 事件是外生催化 | [人物卷](profiles/buckshot-roulette-mike-klubnika.md) |
+| CASE-111 | 文字游戏 / Team9 | 独立英雄 | 中国台湾 / 2014–21 | 非科班五人+免编程编辑器 | 接案收入+集资 20x | 唯一工程师造杠杆工具 | 汉字拆字本地化墙 | [人物卷](profiles/word-game-team9.md) |
+| CASE-112 | 中国式家长 / 墨鱼玩 | 独立英雄 | 中国 / 2017–18 | 两人核心+椰岛外围 | 家中低成本 | 差异化选题+迭代评测签约 | 程序自学两月是品类特例 | [人物卷](profiles/chinese-parents-moyuwan.md) |
+| CASE-113 | Obra Dinn / Lucas Pope | 独立英雄 | 日本→美国 / 2014–18 | 单人+配音外围 | Papers 留存 | 爆款后期权真实存在 | 复杂度信天翁不敢砍 | [人物卷](profiles/obra-dinn-lucas-pope.md) |
+| CASE-114 | Rain World→Downpour / Videocult | 独立英雄 | 美国/瑞典 / 2013–24 | 双人核心+Adult Swim→Akupara | 发行+法律+社区 | 失权期喂社区火种；Mod 作者转正 | 发行商倒闭恢复是少数 | [人物卷](profiles/rain-world-videocult-downpour.md) |
+| CASE-115 | TUNIC / Shouldice & Finji | 独立英雄 | 加拿大 / 2015–22 | 单人名义+Finji 团队外围 | 积蓄+发行外围 | Vine 最小测试；纸笔记错 | 七年+占位符不可学 | [人物卷](profiles/tunic-andrew-shouldice.md) |
+| CASE-116 | Mini Metro / Curry 兄弟 | 独立英雄 | 新西兰 / 2006–16 | 兄弟双人+Churchman+Disasterpeace | 七年沉没→Jam 原型 | 育儿时间盒倒逼长短板盘点 | 七年沉没非必要学费 | [人物卷](profiles/mini-metro-dinosaur-polo-club.md) |
+| CASE-117 | Hyper Light Drifter / Preston | 警示/人体代价 | 美国 / 2013–16 | 初始双人+众筹后扩队 | KS $27k→$645k | （反面）超募是承诺爆炸器 | 重病+病床办公绝不浪漫化 | [人物卷](profiles/hyper-light-drifter-heart-machine.md) |
+| CASE-118 | 暗影火炬城 / 钛核 | 独立英雄 | 中国 / 2018–21 | <20 人+B 站发行外围 | 中国之星+MegaGrants+B 站阶梯 | 6–7 原型预选+完整交付 | 四层平台窗口已变 | [人物卷](profiles/fist-tigames-china-hero.md) |
+| CASE-119 | Coffee Talk / Toge | 独立英雄 | 印尼 / 2009–20 | 工作室+发行外围 | FGL 赞助→发售收入 | 免费原型先验+生态基金反哺 | Flash 经济已死 | [人物卷](profiles/coffee-talk-toge-productions.md) |
+| CASE-120 | Golden Idol / Color Gray | 独立英雄 | 拉脱维亚 / 2021– | 兄弟双人+Playstack | 待业期+发行签约 | 品类空白+1/3 工时盲测 | 星探运气不可求 | [人物卷](profiles/golden-idol-color-gray.md) |
 
 ---
 
@@ -131,10 +141,10 @@
 |---|---|---|---|---|---|---|
 | 个人储蓄 | 0→1 预研 | 零稀释的完全决策权 | 无外部约束，自律即治理 | 储蓄清零+时间沉没 | [CASE-027 戴森球](profiles/dyson-sphere-program-youthcat.md)：辞职前先验几个月；[CASE-109 失落城堡](profiles/lost-castle-hunter-studio.md)：奖学金+比赛奖金+实习薪 | [CASE-054 Limit Theory](profiles/josh-parnell-limit-theory.md)：储蓄+KS 双烧尽 |
 | 家庭与伴侣隐性托底 | 0→1 长开发 | 免房租+情绪缓冲的隐形工资 | 家庭关系负债化 | 关系透支、心理债 | [CASE-004 星露谷](profiles/stardew-valley.md)；[CASE-079 Phasmophobia](profiles/phasmophobia-kinetic-games.md) 父母家 | [CASE-062 Red Hook](profiles/red-hook-darkest-dungeon.md)：背房贷+育儿+九个月无薪；[CASE-071 Cuphead](profiles/cuphead-studio-mdhr.md)：获微软信号后抵押房产 |
-| 兼职与夜班工资 | 0→1 原型期 | 无限期 runway+辞职期权 | 时间被腰斩、进度慢 | 多年拖延未发售 | [CASE-012 Kenshi](profiles/kenshi.md)；[CASE-007 Gunpoint](profiles/gunpoint.md) 业余开发 | [CASE-077 Inscryption](profiles/inscryption-daniel-mullins.md)：兼职只能买到“下一级”不是终点 |
+| 兼职与夜班工资 | 0→1 原型期 | 无限期 runway+辞职期权 | 时间被腰斩、进度慢 | 多年拖延未发售 | [CASE-012 Kenshi](profiles/kenshi.md)；[CASE-007 Gunpoint](profiles/gunpoint.md) 业余开发；[CASE-116 Mini Metro](profiles/mini-metro-dinosaur-polo-club.md) 育儿倒逼时间盒 | [CASE-077 Inscryption](profiles/inscryption-daniel-mullins.md)：兼职只能买到“下一级”不是终点 |
 | 外包服务交叉补贴 | 工作室存续期 | 产能变现换研发预算 | 接单优先级挤压原创 | 沦为纯外包厂 | [CASE-002 Psyonix](profiles/rocket-league.md)：外包养 Rocket League | [CASE-037 Darkwood](profiles/darkwood-acid-wizard.md)：合同桥接撑不住时只能删范围 |
 | 前作商业留存滚雪球 | 1→n 续作 | 从容试错的选择权 | 无 | 前作光环内耗 | [CASE-020 Into the Breach](profiles/into-the-breach-subset.md)；[CASE-081 帕斯亚](profiles/portia-sandrock-pathea.md)；[CASE-093 以撒](profiles/binding-of-isaac-mcmillen-himsl.md) | [CASE-066 Earthblade](profiles/celeste-earthblade-exok.md)：留存在手仍取消 |
-| 公共基金与孵化器 | 0→1 切片期 | 非稀释现金+同行网络 | 申报成本、地域绑定 | 资金断档 | [CASE-052 House House](profiles/house-house-goose-game.md)：Film Victoria+Panic | [CASE-080 Unpacking](profiles/unpacking-witch-beam.md)：Stugan+Screen Queensland，非普适 |
+| 公共基金与孵化器 | 0→1 切片期 | 非稀释现金+同行网络 | 申报成本、地域绑定 | 资金断档 | [CASE-052 House House](profiles/house-house-goose-game.md)：Film Victoria+Panic；[CASE-118 暗影火炬城](profiles/fist-tigames-china-hero.md)：索尼中国之星+Epic MegaGrants 阶梯；[CASE-119 Toge](profiles/coffee-talk-toge-productions.md) $10k 东南亚种子基金 | [CASE-080 Unpacking](profiles/unpacking-witch-beam.md)：Stugan+Screen Queensland，非普适 |
 | 众筹与粉丝订阅 | 验证+首发 | 市场验证+首发现金流 | 支持者期待=隐形对赌 | 交付失败双重清算 | [CASE-001 FTL](profiles/ftl.md)；[CASE-015 Hollow Knight](profiles/hollow-knight-team-cherry.md) | [CASE-068 Broken Age](profiles/broken-age-double-fine.md)：$3.3M 仍不够；[CASE-096 Pathologic 2](profiles/pathologic-2-ice-pick-lodge.md) 只覆盖零头 |
 | 官网直售与抢先体验 | 验证→长线 | 无抽成现金流+迭代许可证 | 自担全部获客 | 无销量即零收入 | [CASE-014 Minecraft](profiles/minecraft-markus-persson.md) 付费 alpha；[CASE-035 Factorio](profiles/factorio-wube.md) | [CASE-022 Tarkov](profiles/escape-from-tarkov-battlestate.md)：直售需存量受众前置 |
 | 发行商预付及外围 | 1→放大 | 现金+营销+QA+移植全包 | 分成+终审+排期让渡 | 发行倒闭连坐 | [CASE-073 Loop Hero](profiles/loop-hero-four-quarters.md) Devolver；[CASE-080 Unpacking](profiles/unpacking-witch-beam.md) Humble；[CASE-104 A Short Hike](profiles/a-short-hike-adam-robinson-yu.md) 3–4 月 Humble 完工基金 | [CASE-067 VIDEOBALL](profiles/videoball-action-button.md)：发行商倒闭拖死游戏 |
@@ -149,7 +159,7 @@
 
 | 合作对象与代表案 | 采购的核心能力 | 核心团队保留什么 | 隐性风险与反例提示 |
 |---|---|---|---|
-| Playstack × [CASE-064 Balatro](profiles/balatro-localthunk.md) | 市场营销+渠道 | 创作/IP | 发行商 KPI 与品控冲突 |
+| Playstack × [CASE-064 Balatro](profiles/balatro-localthunk.md)、[CASE-120 Golden Idol](profiles/golden-idol-color-gray.md) | 市场营销+渠道 | 创作/IP | 发行商 KPI 与品控冲突 |
 | Panic × [CASE-052 House House](profiles/house-house-goose-game.md) | 发行融资+全案发行 | 创作/IP | 小品发行商档期有限 |
 | Devolver Digital × [CASE-073 Loop Hero](profiles/loop-hero-four-quarters.md)、[CASE-077 Inscryption](profiles/inscryption-daniel-mullins.md)、[CASE-106 Hotline Miami](profiles/hotline-miami-dennaton.md) | 全球发行+QA+主机移植+预告片 | 创作/IP | 喜剧化品牌调性绑定 |
 | Humble Games × [CASE-080 Unpacking](profiles/unpacking-witch-beam.md)、[CASE-082 SIGNALIS](profiles/signalis-rose-engine.md) | 多平台发行+全球营销+资助 | 创作 | 资助节奏决定全职起点 |
@@ -167,6 +177,11 @@
 | Coffee Stain × [CASE-105 Valheim](profiles/valheim-iron-gate.md) | EA 发行放大+外围 | 五人研发核心 | 爆红后 QA 缺口要自己扛 |
 | 原发行商倒闭 × [CASE-067 VIDEOBALL](profiles/videoball-action-button.md) | 反面教材 | — | 发行商倒闭=连坐死亡 |
 | 自建发行反噬 × [CASE-057 thatgamecompany](profiles/thatgamecompany-vc-sky.md) | 反面教材 | — | 自发行吃掉全部注意力 |
+| Finji × [CASE-115 TUNIC](profiles/tunic-andrew-shouldice.md) | 精品发行+制作外围 | 创作核心 | “背后有一整支团队”是常态 |
+| 椰岛 × [CASE-112 中国式家长](profiles/chinese-parents-moyuwan.md) | 迭代评测+发行 | 创作 | 评测反馈≠死刑是稀缺态度 |
+| Akupara × [CASE-114 Rain World](profiles/rain-world-videocult-downpour.md) | 版权夺回协助+Mod 转正 | IP 回归 | 救场型发行商极少 |
+| B 站 × [CASE-118 暗影火炬城](profiles/fist-tigames-china-hero.md) | 全球独家发行 | 研发 | 条款 UNKNOWN |
+| Adult Swim 关停 × [CASE-114](profiles/rain-world-videocult-downpour.md) | 反面教材 | — | 发行商关停=版权+平台权限双失 |
 
 ---
 
@@ -206,10 +221,14 @@
 | [CASE-108 赤烛](profiles/red-candle-games-taiwan.md) | EXTERNAL SHOCK | 成功后 | 平台下架外生冲击 | 品类转向+众筹直达既有社群 |
 | [CASE-103 Team Meat](profiles/super-meat-boy-team-meat.md) | FUNDING+HUMAN | 开发期 | 两年烧光积蓄+自研引擎赌注 | 幸存者账本；先小作验合伙 |
 | [CASE-110 Buckshot Roulette](profiles/buckshot-roulette-mike-klubnika.md) | HUMAN COST | 成功后 | 出圈后数百万目光压力 | 500 下载的自由与爆红的负担并存 |
+| [CASE-117 Hyper Light Drifter](profiles/hyper-light-drifter-heart-machine.md) | FUNDING+HUMAN | 开发期 | $27k→$645k 超募被迫扩版+重病 | 病床办公绝不浪漫化 |
+| [CASE-114 Rain World](profiles/rain-world-videocult-downpour.md) | EXTERNAL+PUBLISHING | 成功后 | 发行商关停→版权平台双失多年 | 律师+新发行+社区火种才夺回 |
+| [CASE-113 Obra Dinn](profiles/obra-dinn-lucas-pope.md) | SCOPE | 开发中 | 4.5 年+60 人逻辑网信天翁 | 作者自认“没胆量砍” |
+| [CASE-116 Mini Metro](profiles/mini-metro-dinosaur-polo-club.md) | SCOPE+HUMAN | 开发前 | 七年零发售大项目沉没 | 时间盒先于野心 |
 
 ---
 
-## 矩阵五：中国与东亚创作者 22 案横截面专题矩阵
+## 矩阵五：中国、东亚与全球南方创作者 26 案横截面专题矩阵
 
 | 样本 | 所有制与身份 | 核心破局动作 | 2026 中国开发者可借哪半句 | 绝不能照抄哪半句 |
 |---|---|---|---|---|
@@ -235,6 +254,10 @@
 | [失落城堡 / Hunter Studio](profiles/lost-castle-hunter-studio.md) | 学生白手·独立 | 奖学金跑道+先验证后上线 | 测试版先卖再正式发 | 三人合力+极低开销才成立 |
 | [赤烛游戏 / Red Candle](profiles/red-candle-games-taiwan.md) | 台湾六人·独立 | 下架冲击后品类转向 | 外生冲击可控的是转向速度 | 平台政策风险不可控 |
 | [Cave Story / Pixel](profiles/cave-story-pixel.md) | 日本·同人原点 | 上班族五年freeware | 业余长跑能磨出世界级 | 2004 freeware 土壤不可回 |
+| [文字游戏 / Team9](profiles/word-game-team9.md) | 台湾五人·独立 | 纯中文拆字+集资 | 非科班用编辑器杠杆 | 汉字本地化是出海墙 |
+| [中国式家长 / 墨鱼玩](profiles/chinese-parents-moyuwan.md) | 北京两人·独立 | 豆瓣选题+椰岛迭代 | 差异化避开正面战场 | 自学两月是品类特例 |
+| [暗影火炬城 / 钛核](profiles/fist-tigames-china-hero.md) | 上海 <20 人·独立 | 原型预选+平台阶梯 | 阶梯式融资可拆解 | 中国之星窗口已变 |
+| [Coffee Talk / Toge](profiles/coffee-talk-toge-productions.md) | 印尼·全球南方 | 免费原型+生态基金 | 安全网是建出来的 | Flash 经济已死 |
 
 ---
 
@@ -247,24 +270,24 @@
 | 在校零履历 | [Undertale](profiles/undertale-toby-fox.md) / [Lethal Company](profiles/lethal-company-zeekerss.md) / [Buckshot Roulette](profiles/buckshot-roulette-mike-klubnika.md) | [Limit Theory](profiles/josh-parnell-limit-theory.md) / [FW-003](../failure-workshop/FW-003-futuregrind-milkbag-scope-drift.md) | 两周到两月交出一件可发 itch/Steam 免费页的完整小作 |
 | 大厂高薪老兵犹豫辞职 | [Slay the Spire](profiles/slay-the-spire-mega-crit.md) / [Gunpoint](profiles/gunpoint.md) / [A Short Hike](profiles/a-short-hike-adam-robinson-yu.md) | [FW-005](../failure-workshop/FW-005-gdc2020-premature-spend-and-human-cost.md) / [Brigador](profiles/brigador-stellar-jockeys.md) | 核清业余开发与 IP 条款，先养平行作者线程 |
 | 背房贷育儿中年创作者 | [First Tree](profiles/david-wehle-first-tree.md) / [Stardew](profiles/stardew-valley.md) / [Baba](profiles/baba-is-you-hempuli.md) | [Red Hook](profiles/red-hook-darkest-dungeon.md) / [FW-005](../failure-workshop/FW-005-gdc2020-premature-spend-and-human-cost.md) | 按净储蓄÷真实月耗画死 6–9 个月上限并跟家人摊账 |
-| 偏科不会写代码或画画的单人作者 | [烟火](profiles/firework-shiying-studio.md) / [Baba](profiles/baba-is-you-hempuli.md) / [Dream Quest](profiles/dream-quest-peter-whalen.md) | [Brigador](profiles/brigador-stellar-jockeys.md) / [Limit Theory](profiles/josh-parnell-limit-theory.md) | 选一周能上手的工具（RPG Maker/Godot）做最小完整闭环 |
+| 偏科不会写代码或画画的单人作者 | [烟火](profiles/firework-shiying-studio.md) / [文字游戏](profiles/word-game-team9.md) / [Buckshot Roulette](profiles/buckshot-roulette-mike-klubnika.md) | [Brigador](profiles/brigador-stellar-jockeys.md) / [Limit Theory](profiles/josh-parnell-limit-theory.md) | 选一周能上手的工具（RPG Maker/Godot）做最小完整闭环 |
 | 二人夫妻或同学核心 | [火山女儿](profiles/volcano-princess-egg-hatcher.md) / [Slay the Princess](profiles/slay-the-princess-black-tabby.md) / [Unpacking](profiles/unpacking-witch-beam.md) | [Playdead](profiles/playdead-jensen-patti.md) / [FW-004 Game Oven](../failure-workshop/FW-004-game-oven-closure-bounden.md) | 把角色分工和 IP 归属写进一页纸再开工 |
 | 商业公司缩编重组转型买断 | [苏丹的游戏](profiles/sultans-game-double-cross.md) / [帕斯亚](profiles/portia-sandrock-pathea.md) / [Croteam](profiles/croteam-talos-principle.md) | [NExT](research-notes/comparator-china-corporate-cells-2026-12-13.md) / [thatgamecompany](profiles/thatgamecompany-vc-sky.md) | 先盘点可迁移能力，换玩法与换工具分期拆开 |
 | Game Jam 原型转商业作 | [Baba](profiles/baba-is-you-hempuli.md) / [Loop Hero](profiles/loop-hero-four-quarters.md) / [Inscryption](profiles/inscryption-daniel-mullins.md) | [FW-003 FutureGrind](../failure-workshop/FW-003-futuregrind-milkbag-scope-drift.md) / [Hollow Knight](profiles/hollow-knight-team-cherry.md) | 先问：这个原型放大十倍还有没有核心乐趣 |
-| 纠结签发行商或上众筹 | [Unpacking](profiles/unpacking-witch-beam.md) / [Hades EA](profiles/hades-supergiant-ea.md) / [FTL](profiles/ftl.md) | [VIDEOBALL](profiles/videoball-action-button.md) / [Mighty No. 9](profiles/mighty-no-9-comcept.md) | 先算清总预算再决定要钱还是要验证 |
-| 首作爆红后纠结扩队做续作 | [Subset](profiles/into-the-breach-subset.md) / [House House](profiles/house-house-goose-game.md) / [Terraria](profiles/terraria-relogic.md) | [Earthblade](profiles/celeste-earthblade-exok.md) / [FEZ](profiles/fez-polytron-phil-fish.md) | 保留“不扩编不早官宣”的余地，私下先跑通核心循环 |
-| 初创小队谈合伙股权与 IP 归属 | [GRIS](profiles/nomada-gris-neva.md) / [Playdead](profiles/playdead-jensen-patti.md) / [Motion Twin](profiles/dead-cells-motion-twin.md) | [ZA/UM](profiles/disco-elysium-zaum.md) / [FW-004](../failure-workshop/FW-004-game-oven-closure-bounden.md) | 把 IP 归属、角色边界、退出条款先写进协议 |
+| 纠结签发行商或上众筹 | [Unpacking](profiles/unpacking-witch-beam.md) / [暗影火炬城](profiles/fist-tigames-china-hero.md) / [FTL](profiles/ftl.md) | [Mighty No. 9](profiles/mighty-no-9-comcept.md) / [Hyper Light Drifter](profiles/hyper-light-drifter-heart-machine.md) | 先算清总预算再决定要钱还是要验证 |
+| 首作爆红后纠结扩队做续作 | [Subset](profiles/into-the-breach-subset.md) / [Obra Dinn](profiles/obra-dinn-lucas-pope.md) / [Terraria](profiles/terraria-relogic.md) | [Earthblade](profiles/celeste-earthblade-exok.md) / [FEZ](profiles/fez-polytron-phil-fish.md) | 保留“不扩编不早官宣”的余地，私下先跑通核心循环 |
+| 初创小队谈合伙股权与 IP 归属 | [Golden Idol](profiles/golden-idol-color-gray.md) / [Playdead](profiles/playdead-jensen-patti.md) / [Motion Twin](profiles/dead-cells-motion-twin.md) | [ZA/UM](profiles/disco-elysium-zaum.md) / [FW-004](../failure-workshop/FW-004-game-oven-closure-bounden.md) | 把 IP 归属、角色边界、退出条款先写进协议 |
 | 面临 VC 融资或大厂并购对赌 | [Outer Wilds](profiles/outer-wilds-mobius.md) / [Klei→腾讯](profiles/dont-starve-klei-tencent.md) | [Subnautica→Krafton](profiles/subnautica-unknown-worlds-krafton.md) / [ZA/UM](profiles/disco-elysium-zaum.md) | 问清：Earn-out 指标由谁的产品节奏决定 |
-| 首作口碑尚可却商业失败考虑二次入场 | [Brigador](profiles/brigador-stellar-jockeys.md) / [Magic Circle](profiles/question-magic-circle-blackout-club.md) / [Darkwood](profiles/darkwood-acid-wizard.md) | [FW-001 VIDEOBALL](../failure-workshop/FW-001-videoball-action-button.md) / [FW-004](../failure-workshop/FW-004-game-oven-closure-bounden.md) | 先写清楚第一作是哪一环死了：产品、可读性还是渠道 |
+| 首作口碑尚可却商业失败考虑二次入场 | [Brigador](profiles/brigador-stellar-jockeys.md) / [Mini Metro](profiles/mini-metro-dinosaur-polo-club.md) / [Obra Dinn](profiles/obra-dinn-lucas-pope.md) | [FW-001 VIDEOBALL](../failure-workshop/FW-001-videoball-action-button.md) / [FW-004](../failure-workshop/FW-004-game-oven-closure-bounden.md) | 先写清楚第一作是哪一环死了：产品、可读性还是渠道 |
 
 ---
 
 ## 使用说明与口径
 
-1. **身份边界口径**：本表把 110 案分为「独立英雄」「谱系案」「警示/失败对照」「企业小核/大厂对照（NON-INDIE）」「3A 过渡对照」「骨架 SKELETON」六类；标注 NON-INDIE 与 SKELETON 的条目不进入独立英雄谱，只作对照与防坑。
+1. **身份边界口径**：本表把 120 案分为「独立英雄」「谱系案」「警示/失败对照」「企业小核/大厂对照（NON-INDIE）」「3A 过渡对照」「骨架 SKELETON」六类；标注 NON-INDIE 与 SKELETON 的条目不进入独立英雄谱，只作对照与防坑。
 2. **链接口径**：人物卷链接指向 `book/profiles/`；对照稿指向 `book/research-notes/`；骨架与行业范式案指向 `cases/` 后台档案；Failure Workshop 档案指向 `failure-workshop/`。
 3. **UNKNOWN 口径**：凡公开一手来源未披露的资金、合同、分成、个人财务字段，一律不填数字，不编造。
 
 ---
 
-*本矩阵为 Fusion 增订产物，2026-12-13 生成；与 `metadata/cases.json` v42 保持同步。*
+*本矩阵为 Fusion 增订产物，2026-12-13 生成；与 `metadata/cases.json` v43 保持同步。*

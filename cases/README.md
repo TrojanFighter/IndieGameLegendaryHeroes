@@ -122,6 +122,16 @@
 | CASE-108 | 赤烛游戏 / Red Candle | **EXTERNAL PLATFORM SHOCK**：返校爆红→还愿下架→转道朋克动作《九日》众筹 24h 达标 | RESEARCHING |
 | CASE-109 | 失落城堡 / Hunter Studio | **SCHOLARSHIP RUNWAY**：奖学金+实习薪启动；测试版先卖 13 万；三年沉潜 3→8 人 | RESEARCHING |
 | CASE-110 | Buckshot Roulette / Klubnika | **ENGINE-SWITCH PIVOT**：Unity Runtime Fee 弃坑转 Godot；TTS 纸测玩法；itch $1 出圈 | RESEARCHING |
+| CASE-111 | 文字游戏 / Team9 | **PURE-LANGUAGE COMPRESSION**：非科班五人组+免编程编辑器；中文拆字=美术成本+文化护城河 | RESEARCHING |
+| CASE-112 | 中国式家长 / 墨鱼玩 | **PUBLISHER ITERATIVE EVAL**：两人家中 11 月（程序自学两月）；椰岛“有梗不好玩”→两月改版签约 | RESEARCHING |
+| CASE-113 | Obra Dinn / Lucas Pope | **COMPLEXITY ALBATROSS**：视觉先行 4.5 年；60 船员逻辑网“没胆量砍” | RESEARCHING |
+| CASE-114 | Rain World→Downpour / Videocult | **PUBLISHER COLLAPSE RECOVERY**：失权→社区火种→律师夺回→Mod 作者转正 DLC 翻红 | RESEARCHING |
+| CASE-115 | TUNIC / Shouldice & Finji | **SOLO-MYTH CORRECTION**：七年马拉松；“背后有一整支团队”；说明书最后 4–6 月突击 | RESEARCHING |
+| CASE-116 | Mini Metro / Curry 兄弟 | **PARENTING TIME-BOX**：七年零发售→儿子出生倒逼极简；程序化杠杆+外围补短板 | RESEARCHING |
+| CASE-117 | Hyper Light Drifter / Preston | **HEALTH HUMAN COST**：$27k 目标暴筹 $645k 被迫扩版；重病+病床办公（不浪漫化） | RESEARCHING |
+| CASE-118 | 暗影火炬城 / 钛核 | **PLATFORM LADDER**：6–7 原型预选；UOD→中国之星→MegaGrants→B 站；拒 EA 完整交付 | RESEARCHING |
+| CASE-119 | Coffee Talk / Toge | **ECOSYSTEM SAFETY NET**：Flash 惨败→立足→反手建 $10k 东南亚种子基金 | RESEARCHING |
+| CASE-120 | Golden Idol / Color Gray | **SCOUTED RESCUE**：三分之一工时盲测；UniCon 惨败→GameWave 被 Playstack 星探签约 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 
