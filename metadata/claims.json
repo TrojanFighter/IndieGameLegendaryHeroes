@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "last_updated": "2026-12-13",
   "claims": [
     {
@@ -90,7 +90,15 @@
         "CASE-116",
         "CASE-117",
         "CASE-118",
-        "CASE-119"
+        "CASE-119",
+        "CASE-122",
+        "CASE-126",
+        "CASE-129",
+        "CASE-130",
+        "CASE-121",
+        "CASE-123",
+        "CASE-124",
+        "CASE-127"
       ],
       "evidence_ids": [
         "CASE-001:E004",
@@ -209,7 +217,23 @@
         "CASE-118:E002",
         "CASE-119:E001",
         "CASE-119:E002",
-        "CASE-119:E003"
+        "CASE-119:E003",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-130:E001",
+        "CASE-130:E002",
+        "CASE-121:E001",
+        "CASE-121:E002",
+        "CASE-123:E001",
+        "CASE-123:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-127:E001",
+        "CASE-127:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -293,7 +317,12 @@
         "CASE-115",
         "CASE-116",
         "CASE-119",
-        "CASE-120"
+        "CASE-120",
+        "CASE-126",
+        "CASE-129",
+        "CASE-124",
+        "CASE-125",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-001:E003",
@@ -443,7 +472,17 @@
         "CASE-119:E002",
         "CASE-119:E003",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-125:E001",
+        "CASE-125:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -552,7 +591,17 @@
         "CASE-117",
         "CASE-118",
         "CASE-119",
-        "CASE-120"
+        "CASE-120",
+        "CASE-122",
+        "CASE-126",
+        "CASE-129",
+        "CASE-130",
+        "CASE-121",
+        "CASE-123",
+        "CASE-124",
+        "CASE-125",
+        "CASE-127",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-002:E001",
@@ -780,7 +829,27 @@
         "CASE-119:E002",
         "CASE-119:E003",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-130:E001",
+        "CASE-130:E002",
+        "CASE-121:E001",
+        "CASE-121:E002",
+        "CASE-123:E001",
+        "CASE-123:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-125:E001",
+        "CASE-125:E002",
+        "CASE-127:E001",
+        "CASE-127:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -850,7 +919,11 @@
         "CASE-095",
         "CASE-097",
         "CASE-111",
-        "CASE-118"
+        "CASE-118",
+        "CASE-122",
+        "CASE-126",
+        "CASE-129",
+        "CASE-124"
       ],
       "evidence_ids": [
         "CASE-001:E003",
@@ -894,7 +967,15 @@
         "CASE-111:E001",
         "CASE-111:E002",
         "CASE-118:E001",
-        "CASE-118:E002"
+        "CASE-118:E002",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-124:E001",
+        "CASE-124:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -974,7 +1055,17 @@
         "CASE-114",
         "CASE-116",
         "CASE-119",
-        "CASE-120"
+        "CASE-120",
+        "CASE-122",
+        "CASE-126",
+        "CASE-129",
+        "CASE-130",
+        "CASE-121",
+        "CASE-123",
+        "CASE-124",
+        "CASE-125",
+        "CASE-127",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-003:E001",
@@ -1126,7 +1217,27 @@
         "CASE-119:E002",
         "CASE-119:E003",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-130:E001",
+        "CASE-130:E002",
+        "CASE-121:E001",
+        "CASE-121:E002",
+        "CASE-123:E001",
+        "CASE-123:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-125:E001",
+        "CASE-125:E002",
+        "CASE-127:E001",
+        "CASE-127:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -1297,7 +1408,16 @@
         "CASE-117",
         "CASE-118",
         "CASE-119",
-        "CASE-120"
+        "CASE-120",
+        "CASE-122",
+        "CASE-126",
+        "CASE-130",
+        "CASE-121",
+        "CASE-123",
+        "CASE-124",
+        "CASE-125",
+        "CASE-127",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-003:E002",
@@ -1481,7 +1601,25 @@
         "CASE-119:E002",
         "CASE-119:E003",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-130:E001",
+        "CASE-130:E002",
+        "CASE-121:E001",
+        "CASE-121:E002",
+        "CASE-123:E001",
+        "CASE-123:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-125:E001",
+        "CASE-125:E002",
+        "CASE-127:E001",
+        "CASE-127:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -1569,7 +1707,12 @@
         "CASE-115",
         "CASE-116",
         "CASE-119",
-        "CASE-120"
+        "CASE-120",
+        "CASE-126",
+        "CASE-124",
+        "CASE-125",
+        "CASE-127",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-001:E003",
@@ -1736,7 +1879,17 @@
         "CASE-119:E002",
         "CASE-119:E003",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-126:E001",
+        "CASE-126:E002",
+        "CASE-124:E001",
+        "CASE-124:E002",
+        "CASE-125:E001",
+        "CASE-125:E002",
+        "CASE-127:E001",
+        "CASE-127:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -1838,7 +1991,10 @@
         "CASE-110",
         "CASE-114",
         "CASE-117",
-        "CASE-118"
+        "CASE-118",
+        "CASE-122",
+        "CASE-121",
+        "CASE-127"
       ],
       "evidence_ids": [
         "CASE-029:E009",
@@ -1919,7 +2075,13 @@
         "CASE-117:E001",
         "CASE-117:E002",
         "CASE-118:E001",
-        "CASE-118:E002"
+        "CASE-118:E002",
+        "CASE-122:E001",
+        "CASE-122:E002",
+        "CASE-121:E001",
+        "CASE-121:E002",
+        "CASE-127:E001",
+        "CASE-127:E002"
       ],
       "last_reviewed": "2026-10-07"
     },
@@ -1974,7 +2136,11 @@
         "CASE-112",
         "CASE-113",
         "CASE-116",
-        "CASE-120"
+        "CASE-120",
+        "CASE-129",
+        "CASE-130",
+        "CASE-123",
+        "CASE-128"
       ],
       "evidence_ids": [
         "CASE-007:E004",
@@ -2100,7 +2266,15 @@
         "CASE-116:E001",
         "CASE-116:E002",
         "CASE-120:E001",
-        "CASE-120:E002"
+        "CASE-120:E002",
+        "CASE-129:E001",
+        "CASE-129:E002",
+        "CASE-130:E001",
+        "CASE-130:E002",
+        "CASE-123:E001",
+        "CASE-123:E002",
+        "CASE-128:E001",
+        "CASE-128:E002"
       ],
       "last_reviewed": "2026-10-07"
     }

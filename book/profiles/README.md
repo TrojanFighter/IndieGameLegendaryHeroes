@@ -190,4 +190,17 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 112 篇。配套总导航：[《全书 120 案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+### 超满贯终局增补（CASE-121 ~ CASE-130）
+
+- [皮克皮 /《风来之国》：一张九龙寨城怪兽图，点燃了一支十人团队的六年](eastward-pixpil.md)
+- [廖秋钥 / GSQ《了不起的修仙模拟器》：6.9 万、3 人、200 次更新翻盘](amazing-cultivation-simulator-gsq.md)
+- [Sukeban Games /《VA-11 HALL-A》：在停电的国家里，做一杯不会断线的酒](va11-halla-sukeban-games.md)
+- [2D Boy /《World of Goo》：咖啡馆两年，和一张逐项到美元的账单](world-of-goo-2d-boy.md)
+- [Justin Stander /《Katana ZERO》：十年免费短篇攒下的手感，和一次刹不住的叙事](katana-zero-askiisoft.md)
+- [Billy Basso /《ANIMAL WELL》：一次失败的 3D 引擎，换来七年的铁约束](animal-well-billy-basso-bigmode.md)
+- [Hopoo Games /《Risk of Rain》：$100 的宿舍项目，卖到把 IP 交给 Gearbox](risk-of-rain-hopoo-games.md)
+- [Ryan Clark /《Crypt of the NecroDancer》：把选题从玄学变成筛选器的人](crypt-of-the-necrodancer-brace-yourself.md)
+- [Gareth Damian Martin /《Citizen Sleeper》：戏剧设计师用桌游骰子做了一部 RPG](citizen-sleeper-gareth-damian-martin.md)
+- [Miro Haverinen /《Fear & Hunger》：不太懂编程的人，用毕业论文做出了全球邪典](fear-and-hunger-miro-haverinen.md)
+
+**边界：** 以上 122 篇。配套总导航：[《全书 130 案超满贯超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

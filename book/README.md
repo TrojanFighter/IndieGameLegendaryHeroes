@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 98 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 108 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -239,6 +239,19 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [钛核网络 /《暗影火炬城》：六七次原型试错，四层平台阶梯](profiles/fist-tigames-china-hero.md)
 - [Toge /《Coffee Talk》：输了比赛辞了职，赢了之后建安全网](profiles/coffee-talk-toge-productions.md)
 - [Kļaviņš 兄弟 /《Golden Idol》：一个画了三十年讽刺漫画，一个把公司开到破产](profiles/golden-idol-color-gray.md)
+
+**超满贯终局增补（CASE-121 ~ CASE-130，10 篇人物卷）**
+
+- [皮克皮 /《风来之国》：一张九龙寨城怪兽图，点燃了一支十人团队的六年](profiles/eastward-pixpil.md)
+- [廖秋钥 / GSQ《了不起的修仙模拟器》：6.9 万、3 人、200 次更新翻盘](profiles/amazing-cultivation-simulator-gsq.md)
+- [Sukeban Games /《VA-11 HALL-A》：在停电的国家里，做一杯不会断线的酒](profiles/va11-halla-sukeban-games.md)
+- [2D Boy /《World of Goo》：咖啡馆两年，和一张逐项到美元的账单](profiles/world-of-goo-2d-boy.md)
+- [Justin Stander /《Katana ZERO》：十年免费短篇攒下的手感，和一次刹不住的叙事](profiles/katana-zero-askiisoft.md)
+- [Billy Basso /《ANIMAL WELL》：一次失败的 3D 引擎，换来七年的铁约束](profiles/animal-well-billy-basso-bigmode.md)
+- [Hopoo Games /《Risk of Rain》：$100 的宿舍项目，卖到把 IP 交给 Gearbox](profiles/risk-of-rain-hopoo-games.md)
+- [Ryan Clark /《Crypt of the NecroDancer》：把选题从玄学变成筛选器的人](profiles/crypt-of-the-necrodancer-brace-yourself.md)
+- [Gareth Damian Martin /《Citizen Sleeper》：戏剧设计师用桌游骰子做了一部 RPG](profiles/citizen-sleeper-gareth-damian-martin.md)
+- [Miro Haverinen /《Fear & Hunger》：不太懂编程的人，用毕业论文做出了全球邪典](profiles/fear-and-hunger-miro-haverinen.md)
 
 
 

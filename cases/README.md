@@ -4,7 +4,7 @@
 
 **Case 编号不自动等于“indie eligibility 通过”。** 为了保留已经形成的研究谱系，少量公司内部项目或其他非独立对象可以作为 `NON-INDIE COMPARATOR` 或 `LINEAGE / TRANSITION CASE` 保留编号，但必须在案例正文中显式标记，且不能在 reader layer 被包装成“独立游戏英雄”。小团队、买断制、Steam `Indie` 标签、作者自主性都不能单独替代所有权 / 雇佣 / runway / publisher / market-access 审计。
 
-编号也不代表证据成熟：当前 63 个档案中，61 个为 RESEARCHING，2 个为 SKELETON；骨架中的研究问题不能作为已证实结论。
+编号也不代表证据成熟：当前 130 个档案中，129 个为 RESEARCHING，1 个为 SKELETON；骨架中的研究问题不能作为已证实结论。
 
 除了正式编号 Case，本项目另设 [`Failure Workshop`](../failure-workshop/README.md) 失败生产史栏目：优先保存开发者公开复盘的设计、生产、市场、发行、组织、技术与 human-cost 失败，不要求每个失败对象都立即服务某个 Claim 或获得 Case ID。该栏目用于降低成功者偏差；其中证据成熟、解释价值足够的对象再升级正式 Case。
 
@@ -132,6 +132,16 @@
 | CASE-118 | 暗影火炬城 / 钛核 | **PLATFORM LADDER**：6–7 原型预选；UOD→中国之星→MegaGrants→B 站；拒 EA 完整交付 | RESEARCHING |
 | CASE-119 | Coffee Talk / Toge | **ECOSYSTEM SAFETY NET**：Flash 惨败→立足→反手建 $10k 东南亚种子基金 | RESEARCHING |
 | CASE-120 | Golden Idol / Color Gray | **SCOUTED RESCUE**：三分之一工时盲测；UniCon 惨败→GameWave 被 Playstack 星探签约 | RESEARCHING |
+| CASE-121 | 风来之国 / 皮克皮 | 上海十人新团队；九龙寨城美学点燃+自研 Maoi 引擎；六年周期+内置游戏扩成《大地之子》 | RESEARCHING |
+| CASE-122 | 了不起的修仙模拟器 / GSQ | 西山居三人离职组；¥6.9 万全开销+一年 EA 登顶；差评至 30% 后沉默两年 200+ 更拉回 86% | RESEARCHING |
+| CASE-123 | VA-11 HALL-A / Sukeban | 委内瑞拉极限约束（停电/外汇/签证）；对话框成本压缩；Ysbryd 跨境生命线 | RESEARCHING |
+| CASE-124 | World of Goo / 2D Boy | 负 $30k 起步+咖啡馆两年；$116k 逐项透明账本；“不是开公司是做游戏” | RESEARCHING |
+| CASE-125 | Katana ZERO / Askiisoft | 十余年免费短篇手感前史；2 年纯玩法→叙事注入滚成 6 年；首周 Switch 10 万份 | RESEARCHING |
+| CASE-126 | ANIMAL WELL / Basso & Bigmode | 3D 引擎失败换铁约束；7 年侧项目从零写 C++（Tab 内嵌编辑器）；Dunkey Bigmode 开山首发 | RESEARCHING |
+| CASE-127 | Risk of Rain / Hopoo | 大二宿舍 $100 起步；$7k KS 4 天达标→Chucklefish；IP 和平售 Gearbox | RESEARCHING |
+| CASE-128 | NecroDancer / Brace Yourself | 2004 起老兵 12 作 10 盈利；Hook 双要素方法论；撬动任天堂授权 | RESEARCHING |
+| CASE-129 | Citizen Sleeper / G.D. Martin | 非传统作者；桌游骰子池=表达+降本双解；Singelin/Roddy 跨国精锐外围 | RESEARCHING |
+| CASE-130 | Fear & Hunger / Miro Haverinen | 毕业论文原型+不会编程靠插件榨 RPG Maker；两年烧社交与钱包；YouTube 长尾邪典 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 

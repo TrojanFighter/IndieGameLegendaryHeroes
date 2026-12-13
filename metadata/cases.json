@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -3632,6 +3632,284 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-120-golden-idol-color-gray-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-121",
+      "file": "cases/CASE-121-eastward-pixpil.md",
+      "subject": "《风来之国》/ 皮克皮工作室 (Eastward · Pixpil，上海)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "six-year-high-craft-pixel",
+        "custom-engine-scope-challenge"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-121-eastward-pixpil-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-122",
+      "file": "cases/CASE-122-amazing-cultivation-simulator-gsq.md",
+      "subject": "《了不起的修仙模拟器》/ GSQ 吉艾斯球工作室 (Amazing Cultivation Simulator)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "ultra-low-cost-three-person",
+        "silent-update-crisis-reversal"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-122-amazing-cultivation-simulator-gsq-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-123",
+      "file": "cases/CASE-123-va11-halla-sukeban-games.md",
+      "subject": "VA-11 HALL-A / Sukeban Games (Venezuela · Extreme Infrastructure Constraint)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "global-south-extreme-constraint",
+        "dialogue-cost-compression",
+        "cross-border-publisher-lifeline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-123-va11-halla-sukeban-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-124",
+      "file": "cases/CASE-124-world-of-goo-2d-boy.md",
+      "subject": "World of Goo / 2D Boy (Kyle Gabler & Ron Carmel · $116k Transparent Ledger)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "historical-watershed",
+        "coffee-shop-lean-dev",
+        "transparent-cost-ledger"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-124-world-of-goo-2d-boy-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-125",
+      "file": "cases/CASE-125-katana-zero-askiisoft.md",
+      "subject": "Katana ZERO / Askiisoft (Justin Stander · 6-Year Solo Expansion)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "ten-year-freeware-prehistory",
+        "two-to-six-year-narrative-expansion",
+        "devolver-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-125-katana-zero-askiisoft-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-126",
+      "file": "cases/CASE-126-animal-well-billy-basso-bigmode.md",
+      "subject": "ANIMAL WELL / Billy Basso & Bigmode (7-Year Scratch C++ Engine)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "self-written-engine-constraints",
+        "side-project-7-year",
+        "creator-led-publisher"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-126-animal-well-billy-basso-bigmode-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-127",
+      "file": "cases/CASE-127-risk-of-rain-hopoo-games.md",
+      "subject": "Risk of Rain → Risk of Rain 2 / Hopoo Games (Dorm $100 to IP Sale)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "student-dorm-to-3d-sequel",
+        "tiny-kickstarter-bridge",
+        "ip-sale-lifecycle"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-127-risk-of-rain-hopoo-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-128",
+      "file": "cases/CASE-128-crypt-of-the-necrodancer-brace-yourself.md",
+      "subject": "Crypt of the NecroDancer / Brace Yourself Games (Ryan Clark · Hook Method)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-indie-veteran",
+        "explicit-hook-design-method",
+        "ip-license-unlock"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-128-crypt-of-the-necrodancer-brace-yourself-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-129",
+      "file": "cases/CASE-129-citizen-sleeper-gareth-damian-martin.md",
+      "subject": "Citizen Sleeper / Gareth Damian Martin (Jump Over the Age · TTRPG Solo + Targeted Art)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C015"
+      ],
+      "tags": [
+        "non-traditional-auteur",
+        "tabletop-mechanics-cost-compression",
+        "precision-art-audio-collab"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-129-citizen-sleeper-gareth-damian-martin-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-130",
+      "file": "cases/CASE-130-fear-and-hunger-miro-haverinen.md",
+      "subject": "Fear & Hunger / Miro Haverinen (Finland · RPG Maker Solo Cult Revival)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "zero-budget-rpg-maker",
+        "thesis-prototype-to-cult-hit",
+        "youtube-long-tail"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-130-fear-and-hunger-miro-haverinen-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,
