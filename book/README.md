@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前14篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前112篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,8 +106,166 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
+以下 108 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+
+**中国本土镜子（4 篇）**
+
+- [双头龙工作室 /《苏丹的游戏》：先翻了翻“冰箱里有什么”，再拿十四个月去熬网状差分](profiles/sultans-game-double-cross.md)
+- [柚子猫工作室 /《戴森球计划》：辞职前先验几个月，上线前现金还是见了底](profiles/dyson-sphere-program-youthcat.md)
+- [柳叶刀工作室 /《边境》：首日卖了十万份的游戏，为什么一年后还是停服了？](profiles/boundary-surgical-scalpels.md)
+- [648 工作室 /《中国式网游》：模拟一座庞大的商业产业，而不必真的养起一家网游公司](profiles/chinese-online-game-648.md)
+
+**破除小团队与单人神话（7 篇）**
+
+- [Sandfall Interactive /《光与影：33号远征队》：不到三十人的核心，和四百三十八人的制作名单](profiles/expedition33-sandfall.md)
+- [Slavic Magic /《庄园领主》：“单人开发”是真的，但整条生产链远不止一个人](profiles/manor-lords-slavic-magic.md)
+- [Lucas Pope：一只没人知道有什么用的百叶窗开关](profiles/lucas-pope-papers-please.md)
+- [Brendan Greene：先在别人的游戏里试出一套规则，再交给商业公司放大](profiles/brendan-greene-pubg.md)
+- [Supergiant Games /《堡垒》：从 EA 走出来的七个人，为什么先借了父亲家的客厅？](profiles/supergiant-bastion.md)
+- [TVGS /《Schedule I》：2025 年的单人爆款，到底把哪些组织外移了？](profiles/schedule-i-tvgs.md)
+- [Maestro Cinetik /《白日升》：把扎实的历史研究，直接编成极小核心的大战略生产资料](profiles/rise-of-the-white-sun-maestro-cinetik.md)
+
+**高频试错、品味与选型（8 篇）**
+
+- [Mega Crit /《杀戮尖塔》：进过亚马逊，不等于把出题权留在公司门口](profiles/slay-the-spire-mega-crit.md)
+- [Peter Whalen /《Dream Quest》：画得让人皱眉的游戏，怎么改写了整个卡牌品类的历史](profiles/dream-quest-peter-whalen.md)
+- [Tynan Sylvester /《环世界》：一句“故事生成器”，怎么帮一个人挡住一万个诱人功能](profiles/rimworld-tynan-sylvester.md)
+- [Zeekerss /《致命公司》：二十一岁一鸣惊人的背后，是第十九次和前十八次](profiles/lethal-company-zeekerss.md)
+- [Jonas Tyroller：跨过三人、单人和双人之后，他为什么劝人别迷信“套路”？](profiles/jonas-tyroller-grizzly.md)
+- [Kenny Sun：能力不是出身标签，而是一条走了十年的楼梯](profiles/kenny-sun-ball-x-pit.md)
+- [semiwork /《R.E.P.O.》：熬完六年不够安全的前作，才学会了“干脆快点失败”](profiles/repo-semiwork.md)
+- [Sector D2 /《僚机计划》：把项目本身当成训练场，靠公开试玩与专业外围攻进成熟品类](profiles/project-wingman-sector-d2.md)
+
+**经典 OPC、工程止损与生存账本（6 篇）**
+
+- [Bay 12 Games /《矮人要塞》：用字符省下画面，用二十年捐赠买出一座世界](profiles/dwarf-fortress-bay12.md)
+- [Chris Sawyer /《过山车大亨》：99% 汇编不是炫技，拒绝画面升级才是真本事](profiles/rollercoaster-tycoon-chris-sawyer.md)
+- [Wube Software /《异星工厂》：把冷场众筹改成月度造血，再学会对技术说“够了”](profiles/factorio-wube.md)
+- [Stellar Jockeys /《Brigador》：把难事全做成以后，为什么首发还是砸了？](profiles/brigador-stellar-jockeys.md)
+- [Acid Wizard Studio /《阴暗森林》：众筹超募 143% 之后，钱为什么不到一年就烧光了？](profiles/darkwood-acid-wizard.md)
+- [Landfall Games：把二十三个废案公开挂在货架上，才知道他们为什么老出爆款](profiles/landfall-games.md)
+
+**长尾运气、资本扩张与二次转型（7 篇）**
+
+- [Innersloth /《Among Us》：团队宣布“已经做完”半年后，游戏突然火遍了全球](profiles/among-us-innersloth.md)
+- [Battlestate Games /《逃离塔科夫》前传：先做一款能养活自己的商业射击游戏，再拿本钱去赌最硬核的原创](profiles/escape-from-tarkov-battlestate.md)
+- [Mobius Digital /《星际拓荒》：靠外部资本把团队扩到追上愿景，代价是什么？](profiles/outer-wilds-mobius.md)
+- [Jeff Vogel / Spiderweb Software：帮你活下来三十年的手艺，换赛道时有多贵？](profiles/spiderweb-jeff-vogel.md)
+- [Croteam：不必把家底全推倒，也能走出做了十年的老路](profiles/croteam-talos-principle.md)
+- [Garry Newman：连做两款全球神作之后，为什么到了 2026 年照样得重新买答案？](profiles/garry-newman-facepunch.md)
+- [Markus Persson /《我的世界》：“一个周末写出来”之后，怎样把未完成品做成研发经费](profiles/minecraft-markus-persson.md)
+**外部资本、平台生态与合伙治理（11 篇）**
+
+- [Subset Games /《Into the Breach》：FTL 的第一桶金，为什么先买的是“不扩人”的权利？](profiles/into-the-breach-subset.md)
+- [Roblox 创作者群像：平台把学徒、实习和创业压进同一套 UGC 梯子](profiles/roblox-creator-cluster.md)
+- [Julián Cordero 与 Sebastián Valbuena /《despelote》：一年估成七年，靠一条资金阶梯走到 Panic](profiles/despelote-cordero-valbuena.md)
+- [Tripwire Interactive：从 mod 到大赛、到公司，社区就是生产和验证的阶梯](profiles/tripwire-mod-lineage.md)
+- [David OReilly /《Everything》：让动物翻滚，把写实动画的成本译成作品语言](profiles/everything-david-oreilly.md)
+- [Jonathan Blow /《The Witness》：拿六百万美元买“不改题”的奢侈，这笔账普通人学得起吗？](profiles/the-witness-jonathan-blow.md)
+- [House House /《无题大鹅模拟》：政府资助买时间，发行商买外围，四年做出一只鹅](profiles/house-house-goose-game.md)
+- [Playdead / Arnt Jensen 与 Dino Patti：互补搭档做出两部神作，合伙治理却走到五千万克朗买断](profiles/playdead-jensen-patti.md)
+- [thatgamecompany / 陈星汉：拿 VC 自发行不是没有约束，是把控制面搬进了董事会](profiles/thatgamecompany-vc-sky.md)
+- [Red Hook /《暗黑地牢》：大厂老兵、九个月无薪与一笔币种不明的借款](profiles/red-hook-darkest-dungeon.md)
+- [Ivories Studios /《Shake the Baby!》：Game Jam 原型到 Steam 的一年，是谁在付账？](profiles/ivories-studios-ggj-to-steam.md)
+**第二波新增大案（CASE-064 ~ CASE-069，6 篇）**
+
+- [LocalThunk /《小丑牌》：一个人写的牌局，和一条专业的发行流水线](profiles/balatro-localthunk.md)
+- [Luca Galante /《吸血鬼幸存者》：一下午的原型，和三个“近零”的杠杆](profiles/vampire-survivors-poncle.md)
+- [EXOK / Maddy Thorson：做出《蔚蓝》的人，亲手取消了下一款](profiles/celeste-earthblade-exok.md)
+- [Tim Rogers /《VIDEOBALL》：一款 90% 好评的商业失败品](profiles/videoball-action-button.md)
+- [Tim Schafer /《Broken Age》：八倍超募，照样不够花](profiles/broken-age-double-fine.md)
+- [Artless / Artless Games：不画画的人，靠规则活到现在](profiles/artless-games-puzzle-lineage.md)
+**第二波 B 批大案（CASE-071 ~ CASE-075，5 篇；CASE-070 为非独立对照不入卷）**
+
+- [Moldenhauer 兄弟 /《茶杯头》：先看见回响，再走进银行](profiles/cuphead-studio-mdhr.md)
+- [沟部拓郎 / Pocketpair《幻兽帕鲁》：先用三个月 PV 问市场，再烧十亿日元](profiles/palworld-pocketpair.md)
+- [Four Quarters /《循环英雄》：十五个 Jam 原型，只配长大两个](profiles/loop-hero-four-quarters.md)
+- [Yacht Club /《铲子骑士》：三十二万八千块毛额，和五个月的零工资](profiles/shovel-knight-yacht-club.md)
+- [Zoi 与 Fry /《火山的女儿》：预期三万份，卖出了一百五十万](profiles/volcano-princess-egg-hatcher.md)
+**第二波 C 批收官大案（CASE-076 ~ CASE-082，7 篇）**
+
+- [茄子 / 螺舟《太吾绘卷》：建筑师自学写出的两百万份，和重写时没人接住的几十万行](profiles/scroll-of-taiwu-conchship.md)
+- [Daniel Mullins /《邪恶冥刻》：兼职买来全职，Jam 买来发行商](profiles/inscryption-daniel-mullins.md)
+- [Motion Twin /《死亡细胞》：一人一票的合作社，装不下千万销量的续命工程](profiles/dead-cells-motion-twin.md)
+- [Daniel Knight /《恐鬼症》：住父母家的五年，和一场不可复制的右尾](profiles/phasmophobia-kinetic-games.md)
+- [Wren Brier 与 Tim Dawson /《Unpacking》：一条 GIF 换来的发行合同](profiles/unpacking-witch-beam.md)
+- [帕斯亚 /《波西亚时光》：两千七百万人民币买来的出海教科书](profiles/portia-sandrock-pathea.md)
+- [rose-engine /《SIGNALIS》：八年里，真正全职的只有两年](profiles/signalis-rose-engine.md)
+**第二波 D 批终极加餐（CASE-083 ~ CASE-092，10 篇）**
+
+- [Supergiant /《Hades》：把抢先体验拍成连续剧](profiles/hades-supergiant-ea.md)
+- [Jonathan Blow /《时空幻境》：二十万美元买来的第一桶金](profiles/braid-jonathan-blow.md)
+- [Andrew Spinks /《Terraria》：四个月上架，十三年不熄](profiles/terraria-relogic.md)
+- [Sean Murray /《无人深空》：沉默两年的救赎](profiles/no-mans-sky-hello-games.md)
+- [Unknown Worlds /《深海迷航》：Earn-out 没到手之前不是钱](profiles/subnautica-unknown-worlds-krafton.md)
+- [ZA/UM /《极乐迪斯科》：写出杰作的人，不拥有杰作](profiles/disco-elysium-zaum.md)
+- [张三 /《鬼谷八荒》：两百一十五次更新，和一场差评海啸](profiles/tale-of-immortal-guigu.md)
+- [ZUN / 东方 Project：一个人守住边界，整个生态替他扩张](profiles/touhou-project-zun.md)
+- [Black Salt Games /《DREDGE》：首日回本的现代四人组](profiles/dredge-black-salt-games.md)
+- [Phil Fish /《FEZ》：巅峰处的离场](profiles/fez-polytron-phil-fish.md)
+**第二波 E 批冲百收官（CASE-093 ~ CASE-100，7 篇人物卷 + 1 份对照专稿）**
+
+- [Edmund McMillen /《以撒的结合》：用前作利润买来的三个月自由](profiles/binding-of-isaac-mcmillen-himsl.md)
+- [Arvi Teikari /《Baba Is You》：十四年熟悉度换来的规则革命](profiles/baba-is-you-hempuli.md)
+- [Jamie Cheng /《饥荒》：地下室三人，Jam 雪藏两年，腾讯多数股权](profiles/dont-starve-klei-tencent.md)
+- [Nikolay Dybowski /《Pathologic 2》：拆分不是投降，是财务自杀的替代方案](profiles/pathologic-2-ice-pick-lodge.md)
+- [月光蟑螂 /《烟火》：窗外十米坟头，一年做出十万份](profiles/firework-shiying-studio.md)
+- [Thomas Gervraud /《Brotato》：千万份之后，把长线交给专业的人](profiles/brotato-blobfish.md)
+- [Abby & Tony /《Slay the Princess》：七个月，两个人，五十万份](profiles/slay-the-princess-black-tabby.md)
+- 对照专稿（不入人物卷）：[游戏科学 /《黑神话：悟空》](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
+
+**第三波皇冠明珠（CASE-101 ~ CASE-110，10 篇人物卷）**
+
+- [Pixel /《洞窟物语》：上班族的五年与一份免费礼物](profiles/cave-story-pixel.md)
+- [Derek Yu /《Spelunky》：被《Braid》作者亲手引荐的免费版](profiles/spelunky-derek-yu.md)
+- [Team Meat /《Super Meat Boy》：三周原型、两年烧光、一台自研引擎](profiles/super-meat-boy-team-meat.md)
+- [Adam Robinson-Yu /《A Short Hike》：搁置大项目换来的三个月](profiles/a-short-hike-adam-robinson-yu.md)
+- [Iron Gate /《Valheim》：五个人、低多边形、五周五百七十万份](profiles/valheim-iron-gate.md)
+- [Dennaton /《Hotline Miami》：花光钱之后的商业化](profiles/hotline-miami-dennaton.md)
+- [Comcept /《Mighty No. 9》：四百万美元与十个平台的教训](profiles/mighty-no-9-comcept.md)
+- [赤烛游戏：下架之后，换个品类再做一次](profiles/red-candle-games-taiwan.md)
+- [Hunter Studio /《失落城堡》：奖学金跑道与三年沉潜](profiles/lost-castle-hunter-studio.md)
+- [Mike Klubnika /《Buckshot Roulette》：Unity 不收钱，我就换引擎](profiles/buckshot-roulette-mike-klubnika.md)
+
+**终极巅峰收官（CASE-111 ~ CASE-120，10 篇人物卷）**
+
+- [Team9 /《文字游戏》：五个外行，一款只有中文能玩的游戏](profiles/word-game-team9.md)
+- [墨鱼玩 /《中国式家长》：发行商说“有梗但不好玩”，然后呢？](profiles/chinese-parents-moyuwan.md)
+- [Lucas Pope 的第二作：一只他自己不敢砍的信天翁](profiles/obra-dinn-lucas-pope.md)
+- [Videocult /《Rain World》：版权丢了之后，火种藏在社区里](profiles/rain-world-videocult-downpour.md)
+- [Andrew Shouldice /《TUNIC》：七年、一摞纸笔记本和最后四个月的说明书](profiles/tunic-andrew-shouldice.md)
+- [Curry 兄弟 /《Mini Metro》：儿子出生那天，他们才学会做游戏](profiles/mini-metro-dinosaur-polo-club.md)
+- [Alex Preston /《Hyper Light Drifter》：两万七的计划，六十四万的承诺](profiles/hyper-light-drifter-heart-machine.md)
+- [钛核网络 /《暗影火炬城》：六七次原型试错，四层平台阶梯](profiles/fist-tigames-china-hero.md)
+- [Toge /《Coffee Talk》：输了比赛辞了职，赢了之后建安全网](profiles/coffee-talk-toge-productions.md)
+- [Kļaviņš 兄弟 /《Golden Idol》：一个画了二十年讽刺漫画，一个把公司开到破产](profiles/golden-idol-color-gray.md)
+
+**超满贯终局增补（CASE-121 ~ CASE-130，10 篇人物卷）**
+
+- [皮克皮 /《风来之国》：一张九龙寨城怪兽图，点燃了一支十人团队的六年](profiles/eastward-pixpil.md)
+- [廖秋钥 / GSQ《了不起的修仙模拟器》：6.9 万、3 人、200 次更新翻盘](profiles/amazing-cultivation-simulator-gsq.md)
+- [Sukeban Games /《VA-11 HALL-A》：在停电的国家里，做一杯不会断线的酒](profiles/va11-halla-sukeban-games.md)
+- [2D Boy /《World of Goo》：咖啡馆两年，和一张逐项到美元的账单](profiles/world-of-goo-2d-boy.md)
+- [Justin Stander /《Katana ZERO》：十年免费短篇攒下的手感，和一次刹不住的叙事](profiles/katana-zero-askiisoft.md)
+- [Billy Basso /《ANIMAL WELL》：一次失败的 3D 引擎，换来七年的铁约束](profiles/animal-well-billy-basso-bigmode.md)
+- [Hopoo Games /《Risk of Rain》：$100 的宿舍项目，卖到把 IP 交给 Gearbox](profiles/risk-of-rain-hopoo-games.md)
+- [Ryan Clark /《Crypt of the NecroDancer》：把选题从玄学变成筛选器的人](profiles/crypt-of-the-necrodancer-brace-yourself.md)
+- [Gareth Damian Martin /《Citizen Sleeper》：戏剧设计师用桌游骰子做了一部 RPG](profiles/citizen-sleeper-gareth-damian-martin.md)
+- [Miro Haverinen /《Fear & Hunger》：不太懂编程的人，用毕业论文做出了全球邪典](profiles/fear-and-hunger-miro-haverinen.md)
+
+
+
+
+
+
 
 也可以从 [《第一次来，先从这里读》](START-HERE.md) 按你现在真正遇到的问题选择文章。
+
+增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md) 与 [Dave the Diver / MINTROCKET 跨国企业小核对照稿（NON-INDIE）](research-notes/comparator-dave-the-diver-mintrocket-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
+- 对照专稿：[游戏科学 /《黑神话：悟空》——AAA 工业体对照](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
+- **[《全书 130 案超级故事矩阵与决策对照大表》](STORY-MATRIX.md)**：130 案全景总表 + 资金阶梯 + 发行外围 + 失败压测 + 中国/东亚/全球南方 29 案横截面 + 十三种处境路由表
+- **[Failure Workshop 失败生产史档案](../failure-workshop/README.md)**：FW-001 ~ FW-005 深档索引
+- **全书架构与产品设计蓝图（`AUTHOR_REVIEW_PENDING`）**：[三卷双版本出版总蓝图与第八章尾声章纲](research-notes/blueprint-book-architecture-and-editorial-design-2026-12-13.md)、[Life Routes 2.0、五维开工诊断系统、四张信息图与八讲工作坊大纲](research-notes/blueprint-life-routes-and-diagnostic-system-2026-12-13.md)、[130 案研究深化、Lane B 证据债总账与静态交互图谱浏览器 v2 规格](research-notes/blueprint-corpus-deepening-and-tooling-design-2026-12-13.md)
 
 ---
 

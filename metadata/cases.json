@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "last_updated": "2026-10-07",
+  "version": 44,
+  "last_updated": "2026-12-13",
   "cases": [
     {
       "case_id": "CASE-001",
@@ -2040,6 +2040,1876 @@
       ],
       "last_verified": "2026-10-07",
       "evidence_ledger": "evidence/CASE-063-ivories-ggj-to-steam-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-064",
+      "file": "cases/CASE-064-balatro-localthunk.md",
+      "subject": "Balatro / LocalThunk",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "modern-solo-core",
+        "publisher-marketing-periphery",
+        "demo-streamer-validation",
+        "friends-first-prototype",
+        "cold-start",
+        "market-access"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-064-balatro-localthunk-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-065",
+      "file": "cases/CASE-065-vampire-survivors-poncle.md",
+      "subject": "Vampire Survivors / Luca Galante (poncle)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "open-source-stack",
+        "asset-pack-leverage",
+        "low-price-disruption",
+        "free-itch-first",
+        "quit-after-signal",
+        "market-access"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-065-vampire-survivors-poncle-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-066",
+      "file": "cases/CASE-066-celeste-earthblade-exok.md",
+      "subject": "Celeste → Earthblade / Maddy Thorson & EXOK",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "jam-to-hit",
+        "post-success-scaling-failure",
+        "ip-governance-fracture",
+        "cancellation",
+        "pico-8",
+        "founder-dispute"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-066-celeste-earthblade-exok-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-067",
+      "file": "cases/CASE-067-videoball-action-button.md",
+      "subject": "VIDEOBALL / Action Button Entertainment (Tim Rogers)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C007",
+        "C010",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "failure-comparator",
+        "high-review-commercial-failure",
+        "network-threshold",
+        "publisher-collapse",
+        "taste-capital-counterexample",
+        "esports"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-067-videoball-action-button-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-068",
+      "file": "cases/CASE-068-broken-age-double-fine.md",
+      "subject": "Broken Age / Double Fine (Tim Schafer)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C009",
+        "C014"
+      ],
+      "tags": [
+        "crowdfunding-scope-pressure",
+        "headline-vs-real-budget",
+        "kickstarter",
+        "scope-inflation",
+        "established-studio",
+        "split-release"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-068-broken-age-double-fine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-069",
+      "file": "cases/CASE-069-artless-games-puzzle-lineage.md",
+      "subject": "Artless Games / minimal-art serial puzzle lineage",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "medium",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "minimal-art-cost",
+        "serial-puzzle-author",
+        "steam-direct-2017",
+        "survivor-bias-acknowledged",
+        "unknown-financials"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-069-artless-games-puzzle-lineage-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-070",
+      "file": "cases/CASE-070-dave-the-diver-mintrocket.md",
+      "subject": "Dave the Diver / MINTROCKET (Nexon)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C006",
+        "C013"
+      ],
+      "tags": [
+        "non-indie-comparator",
+        "corporate-sub-brand",
+        "small-core",
+        "indie-definition-boundary",
+        "nexon"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-070-dave-the-diver-mintrocket-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-071",
+      "file": "cases/CASE-071-cuphead-studio-mdhr.md",
+      "subject": "Cuphead / Studio MDHR (Chad & Jared Moldenhauer)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "high-craft-moat",
+        "staged-mortgage-risk",
+        "platform-exclusivity",
+        "signal-then-collateral",
+        "scope-expansion"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-071-cuphead-studio-mdhr-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-072",
+      "file": "cases/CASE-072-palworld-pocketpair.md",
+      "subject": "Palworld / Pocketpair (Takuro Mizobe)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "japan-recombination-route",
+        "prior-hit-reinvestment",
+        "trailer-first-validation",
+        "rough-budgeting",
+        "craftopia"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-072-palworld-pocketpair-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-073",
+      "file": "cases/CASE-073-loop-hero-four-quarters.md",
+      "subject": "Loop Hero / Four Quarters",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "slavic-micro-team",
+        "serial-jam-denominator",
+        "publisher-amplification",
+        "mechanics-inversion",
+        "ludum-dare"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-073-loop-hero-four-quarters-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-074",
+      "file": "cases/CASE-074-shovel-knight-yacht-club.md",
+      "subject": "Shovel Knight / Yacht Club Games",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "transparent-crowdfunding-ledger",
+        "veteran-micro-team",
+        "unpaid-runway-crunch",
+        "gross-vs-net-budget",
+        "crunch-cost"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-074-shovel-knight-yacht-club-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-075",
+      "file": "cases/CASE-075-volcano-princess-egg-hatcher.md",
+      "subject": "火山的女儿 / 养蛋人工作室 (Egg Hatcher Studio)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "two-person-core",
+        "emotional-sim-niche",
+        "publisher-periphery",
+        "serial-overturn"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-075-volcano-princess-egg-hatcher-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-076",
+      "file": "cases/CASE-076-scroll-of-taiwu-conchship.md",
+      "subject": "The Scroll of Taiwu / ConchShip (《太吾绘卷》/ 螺舟工作室)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "self-taught-architecture-debt",
+        "post-hit-rewrite-backlash",
+        "handoff-failure"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-076-scroll-of-taiwu-conchship-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-077",
+      "file": "cases/CASE-077-inscryption-daniel-mullins.md",
+      "subject": "Inscryption / Daniel Mullins",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-meta-auteur",
+        "part-time-ladder",
+        "jam-to-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-077-inscryption-daniel-mullins-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-078",
+      "file": "cases/CASE-078-dead-cells-motion-twin.md",
+      "subject": "Dead Cells / Motion Twin (SCOP → Evil Empire)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C005",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "worker-coop-governance",
+        "f2p-to-premium-pivot",
+        "post-hit-spinoff-friction",
+        "scop"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-078-dead-cells-motion-twin-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-079",
+      "file": "cases/CASE-079-phasmophobia-kinetic-games.md",
+      "subject": "Phasmophobia / Kinetic Games (Daniel Knight)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C001",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "asset-store-leverage",
+        "extreme-right-tail-luck",
+        "solo-to-team-tech-debt",
+        "parental-housing-subsidy"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-079-phasmophobia-kinetic-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-080",
+      "file": "cases/CASE-080-unpacking-witch-beam.md",
+      "subject": "Unpacking / Witch Beam (Wren Brier & Tim Dawson)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "non-combat-niche",
+        "accelerator-plus-grant-bridge",
+        "gif-legibility-to-publisher"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-080-unpacking-witch-beam-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-081",
+      "file": "cases/CASE-081-portia-sandrock-pathea.md",
+      "subject": "My Time at Portia → Sandrock / Pathea Games (帕斯亚科技)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-global-premium-studio",
+        "asset-reuse-pivot",
+        "english-first-export",
+        "prior-profit-snowball"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-081-portia-sandrock-pathea-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-082",
+      "file": "cases/CASE-082-signalis-rose-engine.md",
+      "subject": "SIGNALIS / rose-engine (Yuri Stern & Barbara Wittmann)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "long-part-time-bridge",
+        "student-to-publisher",
+        "retro-aesthetic-cost-control",
+        "vertical-slice-signing"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-082-signalis-rose-engine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-083",
+      "file": "cases/CASE-083-hades-supergiant-ea.md",
+      "subject": "Hades / Supergiant Games (Early Access & Epic Store Window)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "narrative-early-access",
+        "platform-exclusivity-launch",
+        "iterative-production"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-083-hades-supergiant-ea-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-084",
+      "file": "cases/CASE-084-braid-jonathan-blow.md",
+      "subject": "Braid / Jonathan Blow (Self-Funded XBLA Debut)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011"
+      ],
+      "tags": [
+        "self-funded-auteur",
+        "paid-art-collaborator",
+        "xbla-historical-window"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-084-braid-jonathan-blow-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-085",
+      "file": "cases/CASE-085-terraria-relogic.md",
+      "subject": "Terraria / Re-Logic (Andrew Spinks)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "fast-ship-sandbox",
+        "decade-long-free-updates",
+        "compact-core-to-58m"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-085-terraria-relogic-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-086",
+      "file": "cases/CASE-086-no-mans-sky-hello-games.md",
+      "subject": "No Man's Sky / Hello Games (Sean Murray)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C006",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "aaa-hype-backlash",
+        "disaster-launch",
+        "silent-long-term-redemption"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-086-no-mans-sky-hello-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-087",
+      "file": "cases/CASE-087-subnautica-unknown-worlds-krafton.md",
+      "subject": "Subnautica / Unknown Worlds → Krafton Acquisition & Earn-out Dispute",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "acquisition-governance",
+        "earnout-control-risk",
+        "post-exit-founder-removal"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-087-subnautica-unknown-worlds-krafton-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-088",
+      "file": "cases/CASE-088-disco-elysium-zaum.md",
+      "subject": "Disco Elysium / ZA/UM (Minority-Shareholder Authors & Control Dispute)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C015"
+      ],
+      "tags": [
+        "minority-equity-loss",
+        "ip-ownership-separation",
+        "post-hit-governance-war"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-088-disco-elysium-zaum-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-089",
+      "file": "cases/CASE-089-tale-of-immortal-guigu.md",
+      "subject": "《鬼谷八荒》/ 鬼谷工作室 (Tale of Immortal / Guigu Studio)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "xianxia-breakout",
+        "community-mod-governance-backlash"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-089-tale-of-immortal-guigu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-090",
+      "file": "cases/CASE-090-touhou-project-zun.md",
+      "subject": "Touhou Project / ZUN (Team Shanghai Alice)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "japan-doujin-solo",
+        "open-derivative-ecosystem",
+        "scope-self-limitation"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-090-touhou-project-zun-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-091",
+      "file": "cases/CASE-091-dredge-black-salt-games.md",
+      "subject": "DREDGE / Black Salt Games",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "modern-restrained-micro-team",
+        "fast-breakeven",
+        "publisher-multiplatform-launch"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-091-dredge-black-salt-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-092",
+      "file": "cases/CASE-092-fez-polytron-phil-fish.md",
+      "subject": "FEZ / Polytron (Phil Fish & Renaud Bédard)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "human-cost-pressure",
+        "protracted-dev",
+        "post-success-exit"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-092-fez-polytron-phil-fish-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-093",
+      "file": "cases/CASE-093-binding-of-isaac-mcmillen-himsl.md",
+      "subject": "The Binding of Isaac / Edmund McMillen & Florian Himsl",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "post-hit-low-cost-experiment",
+        "flash-three-month-side-project",
+        "system-combination-density"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-093-binding-of-isaac-mcmillen-himsl-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-094",
+      "file": "cases/CASE-094-baba-is-you-hempuli.md",
+      "subject": "Baba Is You / Arvi Teikari (Hempuli Oy)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "jam-to-puzzle-peak",
+        "familiar-legacy-tool",
+        "porting-outsourced-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-094-baba-is-you-hempuli-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-095",
+      "file": "cases/CASE-095-dont-starve-klei-tencent.md",
+      "subject": "Don't Starve / Klei Entertainment (Jamie Cheng → Tencent Majority Stake)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "multi-genre-studio-compounding",
+        "internal-jam-to-hit",
+        "majority-stake-acquisition"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-095-dont-starve-klei-tencent-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-096",
+      "file": "cases/CASE-096-pathologic-2-ice-pick-lodge.md",
+      "subject": "Pathologic 2 / Ice-Pick Lodge (Nikolay Dybowski)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "slavic-high-ambition-comparator",
+        "forced-episodic-split",
+        "external-producer-discipline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-096-pathologic-2-ice-pick-lodge-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-097",
+      "file": "cases/CASE-097-black-myth-wukong-game-science.md",
+      "subject": "Black Myth: Wukong / Game Science (《黑神话：悟空》/ 游戏科学)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C005",
+        "C006",
+        "C010",
+        "C011",
+        "C013"
+      ],
+      "tags": [
+        "lineage",
+        "aaa-transition-comparator",
+        "commercial-predecessor-staging",
+        "recruiting-pv-catalyst"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-097-black-myth-wukong-game-science-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-098",
+      "file": "cases/CASE-098-firework-shiying-studio.md",
+      "subject": "《烟火》/ 拾英工作室 (Firework / Shiying Studio · 月光蟑螂)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "non-programmer-solo-core",
+        "cultural-narrative-moat",
+        "selective-outsourcing"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-098-firework-shiying-studio-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-099",
+      "file": "cases/CASE-099-brotato-blobfish.md",
+      "subject": "Brotato / Blobfish (Thomas Gervraud)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-small-games",
+        "godot-solo-core",
+        "live-ops-handoff-to-specialist"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-099-brotato-blobfish-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-100",
+      "file": "cases/CASE-100-slay-the-princess-black-tabby.md",
+      "subject": "Slay the Princess / Black Tabby Games (Abby Howard & Tony Howard-Arias)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "couple-two-person-core",
+        "narrative-cost-compression",
+        "voice-and-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-100-slay-the-princess-black-tabby-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-101",
+      "file": "cases/CASE-101-cave-story-pixel.md",
+      "subject": "Cave Story / Daisuke 'Pixel' Amaya (洞窟物语)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011"
+      ],
+      "tags": [
+        "indie-origin-anchor",
+        "salaryman-five-year-freeware",
+        "commercial-port-partner"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-101-cave-story-pixel-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-102",
+      "file": "cases/CASE-102-spelunky-derek-yu.md",
+      "subject": "Spelunky / Derek Yu & Andy Hull (Mossmouth)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "freeware-to-hd-commercial",
+        "peer-network-bridge",
+        "gamemaker-precedent"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-102-spelunky-derek-yu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-103",
+      "file": "cases/CASE-103-super-meat-boy-team-meat.md",
+      "subject": "Super Meat Boy / Team Meat (Edmund McMillen & Tommy Refenes)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "flash-to-console",
+        "custom-engine-tradeoff",
+        "high-stress-first-hit"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-103-super-meat-boy-team-meat-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-104",
+      "file": "cases/CASE-104-a-short-hike-adam-robinson-yu.md",
+      "subject": "A Short Hike / Adam Robinson-Yu",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "strategic-scope-reset",
+        "timeboxed-publisher-commission",
+        "stretch-goal-discipline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-104-a-short-hike-adam-robinson-yu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-105",
+      "file": "cases/CASE-105-valheim-iron-gate.md",
+      "subject": "Valheim / Iron Gate Studio",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "nordic-five-person-core",
+        "low-poly-cost-compression",
+        "publisher-amplified-ea"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-105-valheim-iron-gate-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-106",
+      "file": "cases/CASE-106-hotline-miami-dennaton.md",
+      "subject": "Hotline Miami / Dennaton Games (Jonatan Söderström & Dennis Wedin)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "freeware-denominator",
+        "cash-necessity-commercialization",
+        "gamemaker-duo"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-106-hotline-miami-dennaton-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-107",
+      "file": "cases/CASE-107-mighty-no-9-comcept.md",
+      "subject": "Mighty No. 9 / Comcept (Keiji Inafune)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C009",
+        "C014"
+      ],
+      "tags": [
+        "failure-comparator",
+        "celebrity-crowdfunding-overpromise",
+        "ten-platform-complexity-trap"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-107-mighty-no-9-comcept-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-108",
+      "file": "cases/CASE-108-red-candle-games-taiwan.md",
+      "subject": "Red Candle Games / 赤烛游戏 (Detention → Devotion → Nine Sols)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "taiwan-indie",
+        "external-platform-shock",
+        "genre-pivot-crowdfunding-recovery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-108-red-candle-games-taiwan-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-109",
+      "file": "cases/CASE-109-lost-castle-hunter-studio.md",
+      "subject": "《失落城堡》/ Hunter Studio (Lost Castle · 何斌)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "china-indie",
+        "student-scholarship-runway",
+        "quiet-execution-to-multiplatform"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-109-lost-castle-hunter-studio-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-110",
+      "file": "cases/CASE-110-buckshot-roulette-mike-klubnika.md",
+      "subject": "Buckshot Roulette / Mike Klubnika",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "modern-solo-denominator",
+        "engine-switch-pivot",
+        "itch-one-dollar-test"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-110-buckshot-roulette-mike-klubnika-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-111",
+      "file": "cases/CASE-111-word-game-team9.md",
+      "subject": "《文字游戏》/ Team9 (Word Game · 台湾)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "taiwan-indie",
+        "pure-language-cost-compression",
+        "non-gamedev-team-plus-crowdfunding"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-111-word-game-team9-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-112",
+      "file": "cases/CASE-112-chinese-parents-moyuwan.md",
+      "subject": "《中国式家长》/ 墨鱼玩工作室 (Chinese Parents · Moyuwan)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "china-indie",
+        "two-person-home-dev",
+        "publisher-iterative-evaluation"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-112-chinese-parents-moyuwan-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-113",
+      "file": "cases/CASE-113-obra-dinn-lucas-pope.md",
+      "subject": "Return of the Obra Dinn / Lucas Pope (Post-Hit 4.5-Year Solo Experiment)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "post-hit-solo-optionality",
+        "visual-first-constraint",
+        "complexity-albatross"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-113-obra-dinn-lucas-pope-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-114",
+      "file": "cases/CASE-114-rain-world-videocult-downpour.md",
+      "subject": "Rain World → Downpour / Videocult (Publisher Collapse & Modder-Led Revival)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C004",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "publisher-disruption-recovery",
+        "long-tail-revival",
+        "modder-to-official-dlc"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-114-rain-world-videocult-downpour-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-115",
+      "file": "cases/CASE-115-tunic-andrew-shouldice.md",
+      "subject": "TUNIC / Andrew Shouldice & Finji (7-Year Development & Publisher Team)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "seven-year-marathon",
+        "solo-myth-correction",
+        "boutique-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-115-tunic-andrew-shouldice-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-116",
+      "file": "cases/CASE-116-mini-metro-dinosaur-polo-club.md",
+      "subject": "Mini Metro / Dinosaur Polo Club (Peter & Robert Curry)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "constraint-driven-breakthrough",
+        "parenting-time-box",
+        "minimalist-visual-redefinition"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-116-mini-metro-dinosaur-polo-club-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-117",
+      "file": "cases/CASE-117-hyper-light-drifter-heart-machine.md",
+      "subject": "Hyper Light Drifter / Heart Machine (Alex Preston)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "health-human-cost",
+        "extreme-crowdfunding-overscale",
+        "multi-platform-delay"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-117-hyper-light-drifter-heart-machine-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-118",
+      "file": "cases/CASE-118-fist-tigames-china-hero.md",
+      "subject": "《暗影火炬城》/ 钛核网络 (F.I.S.T. / TiGames · 中国之星计划)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "platform-incubator-ladder",
+        "multi-prototype-preselection"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-118-fist-tigames-china-hero-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-119",
+      "file": "cases/CASE-119-coffee-talk-toge-productions.md",
+      "subject": "Coffee Talk / Toge Productions (Indonesia · Flash to Ecosystem Builder)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "global-south-indie",
+        "flash-origin-to-publisher",
+        "ecosystem-safety-net-fund"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-119-coffee-talk-toge-productions-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-120",
+      "file": "cases/CASE-120-golden-idol-color-gray.md",
+      "subject": "The Case of the Golden Idol / Color Gray Games (Latvia · Brothers & Playstack)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "baltic-two-brother-core",
+        "still-frame-cost-redefinition",
+        "scouted-publisher-rescue"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-120-golden-idol-color-gray-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-121",
+      "file": "cases/CASE-121-eastward-pixpil.md",
+      "subject": "《风来之国》/ 皮克皮工作室 (Eastward · Pixpil，上海)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "six-year-high-craft-pixel",
+        "custom-engine-scope-challenge"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-121-eastward-pixpil-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-122",
+      "file": "cases/CASE-122-amazing-cultivation-simulator-gsq.md",
+      "subject": "《了不起的修仙模拟器》/ GSQ 吉艾斯球工作室 (Amazing Cultivation Simulator)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "ultra-low-cost-three-person",
+        "silent-update-crisis-reversal"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-122-amazing-cultivation-simulator-gsq-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-123",
+      "file": "cases/CASE-123-va11-halla-sukeban-games.md",
+      "subject": "VA-11 HALL-A / Sukeban Games (Venezuela · Extreme Infrastructure Constraint)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "global-south-extreme-constraint",
+        "dialogue-cost-compression",
+        "cross-border-publisher-lifeline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-123-va11-halla-sukeban-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-124",
+      "file": "cases/CASE-124-world-of-goo-2d-boy.md",
+      "subject": "World of Goo / 2D Boy (Kyle Gabler & Ron Carmel · $116k Transparent Ledger)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "historical-watershed",
+        "coffee-shop-lean-dev",
+        "transparent-cost-ledger"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-124-world-of-goo-2d-boy-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-125",
+      "file": "cases/CASE-125-katana-zero-askiisoft.md",
+      "subject": "Katana ZERO / Askiisoft (Justin Stander · 6-Year Solo Expansion)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "ten-year-freeware-prehistory",
+        "two-to-six-year-narrative-expansion",
+        "devolver-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-125-katana-zero-askiisoft-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-126",
+      "file": "cases/CASE-126-animal-well-billy-basso-bigmode.md",
+      "subject": "ANIMAL WELL / Billy Basso & Bigmode (7-Year Scratch C++ Engine)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "self-written-engine-constraints",
+        "side-project-7-year",
+        "creator-led-publisher"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-126-animal-well-billy-basso-bigmode-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-127",
+      "file": "cases/CASE-127-risk-of-rain-hopoo-games.md",
+      "subject": "Risk of Rain → Risk of Rain 2 / Hopoo Games (Dorm $100 to IP Sale)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "student-dorm-to-3d-sequel",
+        "tiny-kickstarter-bridge",
+        "ip-sale-lifecycle"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-127-risk-of-rain-hopoo-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-128",
+      "file": "cases/CASE-128-crypt-of-the-necrodancer-brace-yourself.md",
+      "subject": "Crypt of the NecroDancer / Brace Yourself Games (Ryan Clark · Hook Method)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-indie-veteran",
+        "explicit-hook-design-method",
+        "ip-license-unlock"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-128-crypt-of-the-necrodancer-brace-yourself-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-129",
+      "file": "cases/CASE-129-citizen-sleeper-gareth-damian-martin.md",
+      "subject": "Citizen Sleeper / Gareth Damian Martin (Jump Over the Age · TTRPG Solo + Targeted Art)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C007",
+        "C015"
+      ],
+      "tags": [
+        "non-traditional-auteur",
+        "tabletop-mechanics-cost-compression",
+        "precision-art-audio-collab"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-129-citizen-sleeper-gareth-damian-martin-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-130",
+      "file": "cases/CASE-130-fear-and-hunger-miro-haverinen.md",
+      "subject": "Fear & Hunger / Miro Haverinen (Finland · RPG Maker Solo Cult Revival)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "zero-budget-rpg-maker",
+        "thesis-prototype-to-cult-hit",
+        "youtube-long-tail"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-130-fear-and-hunger-miro-haverinen-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,
