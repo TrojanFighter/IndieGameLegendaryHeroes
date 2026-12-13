@@ -224,6 +224,8 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md) 与 [Dave the Diver / MINTROCKET 跨国企业小核对照稿（NON-INDIE）](research-notes/comparator-dave-the-diver-mintrocket-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
 - 对照专稿：[游戏科学 /《黑神话：悟空》——AAA 工业体对照](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
+- **[《全书百案超级故事矩阵与决策对照大表》](STORY-MATRIX.md)**：100 案全景总表 + 资金阶梯 + 发行外围 + 失败压测 + 中国 19 案横截面 + 十二种处境路由表
+- **[Failure Workshop 失败生产史档案](../failure-workshop/README.md)**：FW-001 ~ FW-005 深档索引
 
 ---
 

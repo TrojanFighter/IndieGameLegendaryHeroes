@@ -209,6 +209,8 @@
 | [CASE-099](cases/CASE-099-brotato-blobfish.md) | **Brotato / Blobfish** | 连续小品筛出土豆 IP；千万玩家后长线委托 Evil Empire；单人回研发新作 |
 | [CASE-100](cases/CASE-100-slay-the-princess-black-tabby.md) | **Slay the Princess / Black Tabby** | 夫妻双核 7 月冲刺；恐怖品类+主播窗口撞上偏好；Serenity Forge 外围+50 万份 |
 
+读者层总导航：[《全书百案超级故事矩阵与决策对照大表》](book/STORY-MATRIX.md) ｜ [Failure Workshop 失败生产史](failure-workshop/README.md) ｜ [92 篇独立人物传记](book/profiles/README.md) ｜ [跨国/3A 对照专稿](book/research-notes/)
+
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 
 ---
