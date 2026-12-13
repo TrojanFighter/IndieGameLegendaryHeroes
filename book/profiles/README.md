@@ -116,6 +116,16 @@
 - [Four Quarters /《循环英雄》](loop-hero-four-quarters.md)：十五个 Jam 原型，只配长大两个
 - [Yacht Club /《铲子骑士》](shovel-knight-yacht-club.md)：三十二万八千块毛额，和五个月的零工资
 - [Zoi 与 Fry /《火山的女儿》](volcano-princess-egg-hatcher.md)：预期三万份，卖出了一百五十万
+### 第二波 C 批收官大案（CASE-076 ~ CASE-082）
+
+- [茄子 / 螺舟《太吾绘卷》](scroll-of-taiwu-conchship.md)：建筑师自学写出的两百万份，和重写时没人接住的几十万行
+- [Daniel Mullins /《邪恶冥刻》](inscryption-daniel-mullins.md)：兼职买来全职，Jam 买来发行商
+- [Motion Twin /《死亡细胞》](dead-cells-motion-twin.md)：一人一票的合作社，装不下千万销量的续命工程
+- [Daniel Knight /《恐鬼症》](phasmophobia-kinetic-games.md)：住父母家的五年，和一场不可复制的右尾
+- [Wren Brier 与 Tim Dawson /《Unpacking》](unpacking-witch-beam.md)：一条 GIF 换来的发行合同
+- [帕斯亚 /《波西亚时光》](portia-sandrock-pathea.md)：两千七百万人民币买来的出海教科书
+- [rose-engine /《SIGNALIS》](signalis-rose-engine.md)：八年里，真正全职的只有两年
+
 
 
 
@@ -131,4 +141,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 68 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 75 篇是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

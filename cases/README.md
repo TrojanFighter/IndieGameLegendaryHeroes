@@ -87,6 +87,13 @@
 | CASE-073 | Loop Hero / Four Quarters | **JAM DENOMINATOR / MECHANICS-INVERSION**：四人俄核心六年 14 届 Ludum Dare、15 作仅商业化 2 作；倒置循环机制先于世界观；Devolver 外围放大 | RESEARCHING |
 | CASE-074 | Shovel Knight / Yacht Club | **TRANSPARENT CROWDFUNDING LEDGER**：$328,682 毛额为何仍提前五个月断粮——$10k↔$5k 人月成本差与 5 个月零薪+12–18h crunch 的真实代价 | RESEARCHING |
 | CASE-075 | 火山的女儿 / 养蛋人 | **CHINA TWO-PERSON CORE / EMOTIONAL-SIM NICHE**：毕业四年、主玩法推翻 4 版、预期三万份结果 150 万；Gamera+Colorful Palette 分层发行外围；生活来源全 UNKNOWN | RESEARCHING |
+| CASE-076 | 太吾绘卷 / 螺舟 | **SELF-TAUGHT ARCH DEBT / REWRITE BACKLASH**：建筑师自学三年编程扛出 200 万份 EA；闭关重写+主程离职交接断裂=2022 新版事故——单人紧耦合系统的双面性 | RESEARCHING |
+| CASE-077 | Inscryption / Daniel Mullins | **PART-TIME LADDER / META-AUTEUR**：Pony Island 兼职买全职→LD43 Jam 原型→Devolver 外围；亲口划定核心/外围边界 | RESEARCHING |
+| CASE-078 | Dead Cells / Motion Twin → Evil Empire | **WORKER COOP / SPINOFF FRICTION**：SCOP 一人一票容量上限逼出传统架构卫星；IP 终审集中致 2024 终止更新争议（中立不判） | RESEARCHING |
+| CASE-079 | Phasmophobia / Kinetic Games | **PARENTAL SUBSIDY / RIGHT-TAIL**：住父母家五年+Asset Store 杠杆+疫情万圣节大主播非策划右尾；爆后 8 月独撑再扩队 | RESEARCHING |
+| CASE-080 | Unpacking / Witch Beam | **NON-COMBAT NICHE / GIF-LEGIBILITY**：Stugan 切片+病毒 GIF 直通发行商；Screen Queensland 资助+Humble 外围分层 | RESEARCHING |
+| CASE-081 | 波西亚→沙石镇 / 帕斯亚 | **CHINA GLOBAL PREMIUM / ASSET-REUSE PIVOT**：2700 万投入级公司：前作滚雪球、美术资产倒逼品类、英文原生 $29.99 出海、腾讯投资 | RESEARCHING |
+| CASE-082 | SIGNALIS / rose-engine | **STUDENT-TO-PUBLISHER BRIDGE**：八年=六年在校兼职+两年 Humble 资助全职；2019 切片换签约+Game Pass 首发；复古美学即成本学 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 

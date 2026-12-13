@@ -2,7 +2,7 @@
 
 - Status: ACTIVE
 - Scope: public industry research only
-- Last updated: 2026-10-05
+- Last updated: 2026-12-13
 
 本栏目专门收集**开发者公开讲述“哪里失败了、为什么失败、后来怎样恢复或改写问题”**的一手/近一手材料。
 
@@ -106,6 +106,17 @@ Failure Workshop 条目不自动获得正式 Case ID。
 | 2020 | DualJoy; Quench; Love Is Dead; FutureGrind | premature spend、too-many-hats、mental health、6-month→4.5-year scope failure | priority cluster |
 | 2021 | Failure Workshop 2021 | exact project inventory 待恢复 | source recovery |
 | 2022 | SkyRider; jam→full-time mismatch; genre mismatch; success/failure beyond sales | sunk-cost persistence、jam translation、genre fit、failure definition | high priority |
+
+
+## Completed deep-dive files（2026-12-13）
+
+| File | Subject | Failure classes | Status |
+|---|---|---|---|
+| [FW-001](FW-001-videoball-action-button.md) | VIDEOBALL / Action Button | MARKET + PUBLISHING + SCOPE + TIMING | → CASE-067 |
+| [FW-002](FW-002-earthblade-exok-cancellation.md) | Earthblade / EXOK | ABANDONED + POST-SUCCESS + ORGANIZATION | → CASE-066 |
+| [FW-003](FW-003-futuregrind-milkbag-scope-drift.md) | FutureGrind / Milkbag | SCOPE / PRODUCTION | archived |
+| [FW-004](FW-004-game-oven-closure-bounden.md) | Game Oven closure | ORGANIZATION + PUBLISHING | archived |
+| [FW-005](FW-005-gdc2020-premature-spend-and-human-cost.md) | DualJoy / Quench / Love Is Dead | SCOPE + ORGANIZATION + HEALTH + POST-SUCCESS | archived |
 
 ## Existing corpus back-links
 

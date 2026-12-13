@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **75 个编号 Case 档案**，其中 74 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **75 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **82 个编号 Case 档案**，其中 81 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **82 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,9 +102,9 @@
 
 ---
 
-## 75 个编号案例档案
+## 82 个编号案例档案
 
-这些 Case 是研究后台的档案，74 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，81 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -183,6 +183,13 @@
 | [CASE-073](cases/CASE-073-loop-hero-four-quarters.md) | **Loop Hero / Four Quarters** | 六年 14 届 Ludum Dare、15 选 2 的分母纪律；倒置循环机制先于世界观；Devolver 外围放大 |
 | [CASE-074](cases/CASE-074-shovel-knight-yacht-club.md) | **Shovel Knight / Yacht Club** | 最透明众筹会计：毛额/净额/综合成本三层记账；5 个月零薪与 7×12–18h 的真实代价 |
 | [CASE-075](cases/CASE-075-volcano-princess-egg-hatcher.md) | **火山的女儿 / 养蛋人** | 中国二人核心+情绪养成品类；四年四版推翻；预期三万实际 150 万；国内外分层发行外围 |
+| [CASE-076](cases/CASE-076-scroll-of-taiwu-conchship.md) | **太吾绘卷 / 螺舟** | 建筑师自学编程扛出 200 万份 EA；重写+主程离职交接断裂=事故；单人紧耦合系统的双面性 |
+| [CASE-077](cases/CASE-077-inscryption-daniel-mullins.md) | **Inscryption / Daniel Mullins** | 兼职→全职→Jam→Devolver 外围三段阶梯；meta-auteur 连续复利；亲口划清核心/外围 |
+| [CASE-078](cases/CASE-078-dead-cells-motion-twin.md) | **Dead Cells / Motion Twin → Evil Empire** | 合作社容量上限逼出卫星公司；IP 终审集中=卫星脆弱；2024 终止争议中立 |
+| [CASE-079](cases/CASE-079-phasmophobia-kinetic-games.md) | **Phasmophobia / Kinetic Games** | 父母住房托底+Asset Store 杠杆+不可复制右尾；爆后八个月独撑 |
+| [CASE-080](cases/CASE-080-unpacking-witch-beam.md) | **Unpacking / Witch Beam** | Stugan 切片+GIF 可读性直通发行商；澳洲资助+外围分层；非战斗品类样板 |
+| [CASE-081](cases/CASE-081-portia-sandrock-pathea.md) | **波西亚→沙石镇 / 帕斯亚** | 2700 万级中国出海教科书：滚雪球、资产倒逼品类、英文原生定价、腾讯投资 |
+| [CASE-082](cases/CASE-082-signalis-rose-engine.md) | **SIGNALIS / rose-engine** | 八年=六年兼职+两年资助全职；切片换签约；复古美学=作者性+成本学 |
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

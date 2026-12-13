@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -2398,6 +2398,207 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-075-volcano-princess-egg-hatcher-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-076",
+      "file": "cases/CASE-076-scroll-of-taiwu-conchship.md",
+      "subject": "The Scroll of Taiwu / ConchShip (《太吾绘卷》/ 螺舟工作室)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "critical",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "china-indie",
+        "self-taught-architecture-debt",
+        "post-hit-rewrite-backlash",
+        "handoff-failure"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-076-scroll-of-taiwu-conchship-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-077",
+      "file": "cases/CASE-077-inscryption-daniel-mullins.md",
+      "subject": "Inscryption / Daniel Mullins",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "serial-meta-auteur",
+        "part-time-ladder",
+        "jam-to-publisher-periphery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-077-inscryption-daniel-mullins-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-078",
+      "file": "cases/CASE-078-dead-cells-motion-twin.md",
+      "subject": "Dead Cells / Motion Twin (SCOP → Evil Empire)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C005",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "worker-coop-governance",
+        "f2p-to-premium-pivot",
+        "post-hit-spinoff-friction",
+        "scop"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-078-dead-cells-motion-twin-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-079",
+      "file": "cases/CASE-079-phasmophobia-kinetic-games.md",
+      "subject": "Phasmophobia / Kinetic Games (Daniel Knight)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C001",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "asset-store-leverage",
+        "extreme-right-tail-luck",
+        "solo-to-team-tech-debt",
+        "parental-housing-subsidy"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-079-phasmophobia-kinetic-games-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-080",
+      "file": "cases/CASE-080-unpacking-witch-beam.md",
+      "subject": "Unpacking / Witch Beam (Wren Brier & Tim Dawson)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C015"
+      ],
+      "tags": [
+        "non-combat-niche",
+        "accelerator-plus-grant-bridge",
+        "gif-legibility-to-publisher"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-080-unpacking-witch-beam-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-081",
+      "file": "cases/CASE-081-portia-sandrock-pathea.md",
+      "subject": "My Time at Portia → Sandrock / Pathea Games (帕斯亚科技)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "critical",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "china-global-premium-studio",
+        "asset-reuse-pivot",
+        "english-first-export",
+        "prior-profit-snowball"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-081-portia-sandrock-pathea-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-082",
+      "file": "cases/CASE-082-signalis-rose-engine.md",
+      "subject": "SIGNALIS / rose-engine (Yuri Stern & Barbara Wittmann)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C015"
+      ],
+      "tags": [
+        "long-part-time-bridge",
+        "student-to-publisher",
+        "retro-aesthetic-cost-control",
+        "vertical-slice-signing"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-082-signalis-rose-engine-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

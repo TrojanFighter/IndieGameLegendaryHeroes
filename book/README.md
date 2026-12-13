@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前68篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前75篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 54 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 61 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -182,6 +182,16 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Four Quarters /《循环英雄》：十五个 Jam 原型，只配长大两个](profiles/loop-hero-four-quarters.md)
 - [Yacht Club /《铲子骑士》：三十二万八千块毛额，和五个月的零工资](profiles/shovel-knight-yacht-club.md)
 - [Zoi 与 Fry /《火山的女儿》：预期三万份，卖出了一百五十万](profiles/volcano-princess-egg-hatcher.md)
+**第二波 C 批收官大案（CASE-076 ~ CASE-082，7 篇）**
+
+- [茄子 / 螺舟《太吾绘卷》：建筑师自学写出的两百万份，和重写时没人接住的几十万行](profiles/scroll-of-taiwu-conchship.md)
+- [Daniel Mullins /《邪恶冥刻》：兼职买来全职，Jam 买来发行商](profiles/inscryption-daniel-mullins.md)
+- [Motion Twin /《死亡细胞》：一人一票的合作社，装不下千万销量的续命工程](profiles/dead-cells-motion-twin.md)
+- [Daniel Knight /《恐鬼症》：住父母家的五年，和一场不可复制的右尾](profiles/phasmophobia-kinetic-games.md)
+- [Wren Brier 与 Tim Dawson /《Unpacking》：一条 GIF 换来的发行合同](profiles/unpacking-witch-beam.md)
+- [帕斯亚 /《波西亚时光》：两千七百万人民币买来的出海教科书](profiles/portia-sandrock-pathea.md)
+- [rose-engine /《SIGNALIS》：八年里，真正全职的只有两年](profiles/signalis-rose-engine.md)
+
 
 
 
