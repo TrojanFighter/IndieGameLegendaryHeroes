@@ -6,7 +6,7 @@
 
 > **Fusion 增订版审阅说明（2026-12-13）**：本卷为 Fusion 增订候选合卷，底本是 Codex × 反重力合写《主线审阅本》（2026-12-13）。本轮**纯新增 10 节正文与对应校记**，并完整并入三份独立专卷/附编（附编一中国大厂体制对照、附编二五张自查表、附编三十二条真道理与四条路线图）；卷首《送行的人》与第七章末节《第二个玩家》完整保留；所有既有原稿均未覆盖。Status: **AUTHOR_REVIEW_PENDING**。
 >
-> **全库统计索引（2026-12-13 冲百更新）**：研究后台 **100 个编号 Case**（99 RESEARCHING + 1 SKELETON）+ 100 份 Evidence Ledger；读者层 **92 篇独立人物传记** + **5 组跨国企业/3A 对照专稿**（[中国体制内小核心](comparator-china-corporate-cells-2026-12-13.md)、[Dave the Diver](comparator-dave-the-diver-mintrocket-2026-12-13.md)、[黑神话：悟空](comparator-black-myth-wukong-game-science-2026-12-13.md) 等）+ **5 份 Failure Workshop 失败生产史档案**（[总目录](../../failure-workshop/README.md)）+ **六大超级故事矩阵**（[《全书百案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md)，含 100 案全景总表、资金阶梯、发行外围、失败压测、中国 19 案横截面、十二种处境路由表）。本卷末新增附编四（跨国企业与 3A 过渡补充对照）与附编五（并入超级故事矩阵全文）。
+> **全库统计索引（2026-12-13 百十案更新）**：研究后台 **110 个编号 Case**（109 RESEARCHING + 1 SKELETON）+ 110 份 Evidence Ledger；读者层 **102 篇独立人物传记** + **5 组跨国企业/3A 对照专稿**（[中国体制内小核心](comparator-china-corporate-cells-2026-12-13.md)、[Dave the Diver](comparator-dave-the-diver-mintrocket-2026-12-13.md)、[黑神话：悟空](comparator-black-myth-wukong-game-science-2026-12-13.md) 等）+ **5 份 Failure Workshop 失败生产史档案**（[总目录](../../failure-workshop/README.md)）+ **六大超级故事矩阵**（[《全书 110 案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md)，含 110 案全景总表、资金阶梯、发行外围、失败压测、中国东亚 22 案横截面、十二种处境路由表）。本卷末新增附编四（跨国企业与 3A 过渡补充对照）与附编五（并入超级故事矩阵全文）。
 >
 > 本轮新人物传记（32 篇，按五大教导专题）：
 >
@@ -80,7 +80,7 @@
 | 附编二　自查表 | [附编二 给中国独立游戏开发者的五张自查表](#附编二-给中国独立游戏开发者的五张自查表) | — |
 | 附编三　真道理 | [附编三 十二条真道理与四条路线图](#附编三-从六十三份生产史里淘出来的十二条真道理含-2026-中国独立开发者四条实操路线图) | — |
 | 附编四　跨国对照 | [附编四 跨国企业小核与 3A 过渡补充对照](#附编四-跨国企业小核与-3a-过渡补充对照dave-the-diver--黑神话悟空non-indie--transition-comparator) | — |
-| 附编五　百案矩阵 | [附编五 全书百案超级故事矩阵与决策对照大表](#附编五-全书百案超级故事矩阵与决策对照大表) | — |
+| 附编五　百十案矩阵 | [附编五 全书 110 案超级故事矩阵与决策对照大表](#附编五-全书-110-案超级故事矩阵与决策对照大表) | — |
 
 ---
 
@@ -2217,18 +2217,15 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 
 ---
 
-## 附编五 全书百案超级故事矩阵与决策对照大表
+## 附编五 全书 110 案超级故事矩阵与决策对照大表
 
-> 本附编完整并入 [`book/STORY-MATRIX.md`](../STORY-MATRIX.md) 全文（内部相对链接已按本文件位置重映射）：100 案全景总表 + Creator Capital Ladder + 发行外围能力矩阵 + 失败治理人体代价压测 + 中国东亚 19 案横截面 + 十二种处境路由表。
+> 本附编完整并入 [`book/STORY-MATRIX.md`](../STORY-MATRIX.md) 全文（内部相对链接已按本文件位置重映射）：110 案全景总表 + Creator Capital Ladder + 发行外围能力矩阵 + 失败治理人体代价压测 + 中国东亚 22 案横截面 + 十二种处境路由表。
 
-## 全书百案超级故事矩阵与决策对照大表
-
-
-> 本卷为 `book/` 读者层的总导航与决策对照矩阵：把研究后台 **100 个编号 Case**（99 个 RESEARCHING + 1 个 SKELETON）、92 篇独立人物传记、5 份 Failure Workshop 档案与全部 NON-INDIE / 3A 过渡对照专稿，压成六张可以直接查、可以直接对、可以直接路由的超级大表。所有链接均为仓库内真实相对路径；标记 UNKNOWN 的字段表示公开一手来源未披露，未做编造。
+> 本卷为 `book/` 读者层的总导航与决策对照矩阵：把研究后台 **110 个编号 Case**（109 个 RESEARCHING + 1 个 SKELETON）、102 篇独立人物传记、5 份 Failure Workshop 档案与全部 NON-INDIE / 3A 过渡对照专稿，压成六张可以直接查、可以直接对、可以直接路由的超级大表。所有链接均为仓库内真实相对路径；标记 UNKNOWN 的字段表示公开一手来源未披露，未做编造。
 
 ---
 
-### 矩阵一：全库 100 案全景总表
+### 矩阵一：全库 110 案全景总表
 
 | Case | 作品与主创 | 身份边界 | 地域与窗口 | 核心 vs 外围 | 钱从哪来（Runway） | 最硬可学机制 | 不可照抄红线 | 直达入口 |
 |---|---|---|---|---|---|---|---|---|
@@ -2332,6 +2329,16 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 | CASE-098 | 《烟火》/ 拾英工作室 (Firework / Shiying Studio · 月光蟑螂) | 独立英雄 | 中国 | 单人 85%+外包 | 外包+发售 | 文化护城河+选择性外包 | 拒投资是特定情境 | [人物卷](../profiles/firework-shiying-studio.md) |
 | CASE-099 | Brotato / Blobfish (Thomas Gervraud) | 独立英雄 | 法国 | 单人+Evil Empire 外围 | 发售+Game Pass | 长线外包给专业户 | 前提是握住 IP 终审 | [人物卷](../profiles/brotato-blobfish.md) |
 | CASE-100 | Slay the Princess / Black Tabby Games (Abby Howard & Tony Howard-Arias) | 独立英雄 | 美国 | 夫妻双核+外围 | 发售+Serenity Forge | 七月冲刺+免费终极版 | 窗口对齐非设计 | [人物卷](../profiles/slay-the-princess-black-tabby.md) |
+| CASE-101 | Cave Story / Pixel | 独立英雄（原点锚） | 日本 / 1999–2004 freeware | 单人+挑剔朋友 QA | 本职工资（零成本） | 五年业余磨一剑 | freeware/WiiWare 土壤不可回 | [人物卷](../profiles/cave-story-pixel.md) |
+| CASE-102 | Spelunky / Derek Yu & Andy Hull | 独立英雄 | 美国 / GameMaker 谱系 | 单人原型→Mossmouth 双人 | 免费版→XBLA 商业 | 同行背书桥接渠道 | Blow 引荐是网络运气 | [人物卷](../profiles/spelunky-derek-yu.md) |
+| CASE-103 | Super Meat Boy / Team Meat | 独立英雄 | 美国 / Flash→XBLA | 双人核心+自研引擎 | 两年烧光积蓄 | 先小作验合伙 | 自研引擎=高代价赌注 | [人物卷](../profiles/super-meat-boy-team-meat.md) |
+| CASE-104 | A Short Hike / Adam Robinson-Yu | 独立英雄 | 加拿大 / 2019 | 单人+Humble 外围 | Humble Original 完工基金 | 战略撤退+3–4 月死线聚焦 | Humble 委托窗口已收缩 | [人物卷](../profiles/a-short-hike-adam-robinson-yu.md) |
+| CASE-105 | Valheim / Iron Gate | 独立英雄 | 瑞典 / 2017–21 EA | 5 人核心+Coffee Stain 发行 | 兼职起步→自有资金 | 低多边形成本压缩 | 生存品类 2021 窗口已过 | [人物卷](../profiles/valheim-iron-gate.md) |
+| CASE-106 | Hotline Miami / Dennaton | 独立英雄 | 瑞典 / GameMaker 谱系 | 跨工种双人+Devolver | 花光钱才商业化 | 最大免费分母兑现 | 耗尽触发是幸存者样本 | [人物卷](../profiles/hotline-miami-dennaton.md) |
+| CASE-107 | Mighty No. 9 / Comcept | 失败对照 | 日本/美国 / 2013–16 | 名人工作室+外包 | Kickstarter $4M+ | （反面）60% 法则+平台砍数 | 十平台并发+预研公开=必败 | [人物卷](../profiles/mighty-no-9-comcept.md) |
+| CASE-108 | 赤烛游戏 / Red Candle | 独立英雄 | 中国台湾 / 2015– | 6 人核心 | 返校收入+众筹 | 下架冲击→品类转向翻身 | 平台政策属外生变量 | [人物卷](../profiles/red-candle-games-taiwan.md) |
+| CASE-109 | 失落城堡 / Hunter Studio | 独立英雄 | 中国 / 2015–19 | 三人小团队渐进扩编 | 奖学金+比赛奖金+实习薪 | 测试版先验证再上线 | 学生跑道需三人合力 | [人物卷](../profiles/lost-castle-hunter-studio.md) |
+| CASE-110 | Buckshot Roulette / Klubnika | 独立英雄 | 爱沙尼亚 / 2023 | 单人+itch 外围 | 打工+16 作分母 | 引擎切换+纸测+$1 定价 | Unity 事件是外生催化 | [人物卷](../profiles/buckshot-roulette-mike-klubnika.md) |
 
 ---
 
@@ -2341,7 +2348,7 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 
 | 资金类型 | 适用阶段 | 真正买到什么能力 | 控制权与治理代价 | 失败下行风险 | 正例代表 | 警示反例 |
 |---|---|---|---|---|---|---|
-| 个人储蓄 | 0→1 预研 | 零稀释的完全决策权 | 无外部约束，自律即治理 | 储蓄清零+时间沉没 | [CASE-027 戴森球](../profiles/dyson-sphere-program-youthcat.md)：辞职前先验几个月 | [CASE-054 Limit Theory](../profiles/josh-parnell-limit-theory.md)：储蓄+KS 双烧尽 |
+| 个人储蓄 | 0→1 预研 | 零稀释的完全决策权 | 无外部约束，自律即治理 | 储蓄清零+时间沉没 | [CASE-027 戴森球](../profiles/dyson-sphere-program-youthcat.md)：辞职前先验几个月；[CASE-109 失落城堡](../profiles/lost-castle-hunter-studio.md)：奖学金+比赛奖金+实习薪 | [CASE-054 Limit Theory](../profiles/josh-parnell-limit-theory.md)：储蓄+KS 双烧尽 |
 | 家庭与伴侣隐性托底 | 0→1 长开发 | 免房租+情绪缓冲的隐形工资 | 家庭关系负债化 | 关系透支、心理债 | [CASE-004 星露谷](../profiles/stardew-valley.md)；[CASE-079 Phasmophobia](../profiles/phasmophobia-kinetic-games.md) 父母家 | [CASE-062 Red Hook](../profiles/red-hook-darkest-dungeon.md)：背房贷+育儿+九个月无薪；[CASE-071 Cuphead](../profiles/cuphead-studio-mdhr.md)：获微软信号后抵押房产 |
 | 兼职与夜班工资 | 0→1 原型期 | 无限期 runway+辞职期权 | 时间被腰斩、进度慢 | 多年拖延未发售 | [CASE-012 Kenshi](../profiles/kenshi.md)；[CASE-007 Gunpoint](../profiles/gunpoint.md) 业余开发 | [CASE-077 Inscryption](../profiles/inscryption-daniel-mullins.md)：兼职只能买到“下一级”不是终点 |
 | 外包服务交叉补贴 | 工作室存续期 | 产能变现换研发预算 | 接单优先级挤压原创 | 沦为纯外包厂 | [CASE-002 Psyonix](../profiles/rocket-league.md)：外包养 Rocket League | [CASE-037 Darkwood](../profiles/darkwood-acid-wizard.md)：合同桥接撑不住时只能删范围 |
@@ -2349,7 +2356,7 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 | 公共基金与孵化器 | 0→1 切片期 | 非稀释现金+同行网络 | 申报成本、地域绑定 | 资金断档 | [CASE-052 House House](../profiles/house-house-goose-game.md)：Film Victoria+Panic | [CASE-080 Unpacking](../profiles/unpacking-witch-beam.md)：Stugan+Screen Queensland，非普适 |
 | 众筹与粉丝订阅 | 验证+首发 | 市场验证+首发现金流 | 支持者期待=隐形对赌 | 交付失败双重清算 | [CASE-001 FTL](../profiles/ftl.md)；[CASE-015 Hollow Knight](../profiles/hollow-knight-team-cherry.md) | [CASE-068 Broken Age](../profiles/broken-age-double-fine.md)：$3.3M 仍不够；[CASE-096 Pathologic 2](../profiles/pathologic-2-ice-pick-lodge.md) 只覆盖零头 |
 | 官网直售与抢先体验 | 验证→长线 | 无抽成现金流+迭代许可证 | 自担全部获客 | 无销量即零收入 | [CASE-014 Minecraft](../profiles/minecraft-markus-persson.md) 付费 alpha；[CASE-035 Factorio](../profiles/factorio-wube.md) | [CASE-022 Tarkov](../profiles/escape-from-tarkov-battlestate.md)：直售需存量受众前置 |
-| 发行商预付及外围 | 1→放大 | 现金+营销+QA+移植全包 | 分成+终审+排期让渡 | 发行倒闭连坐 | [CASE-073 Loop Hero](../profiles/loop-hero-four-quarters.md) Devolver；[CASE-080 Unpacking](../profiles/unpacking-witch-beam.md) Humble | [CASE-067 VIDEOBALL](../profiles/videoball-action-button.md)：发行商倒闭拖死游戏 |
+| 发行商预付及外围 | 1→放大 | 现金+营销+QA+移植全包 | 分成+终审+排期让渡 | 发行倒闭连坐 | [CASE-073 Loop Hero](../profiles/loop-hero-four-quarters.md) Devolver；[CASE-080 Unpacking](../profiles/unpacking-witch-beam.md) Humble；[CASE-104 A Short Hike](../profiles/a-short-hike-adam-robinson-yu.md) 3–4 月 Humble 完工基金 | [CASE-067 VIDEOBALL](../profiles/videoball-action-button.md)：发行商倒闭拖死游戏 |
 | 平台独占与订阅保底 | 首发窗口 | 保底现金+平台背书 | 平台锁定期、受众割裂 | 独占结束后冷启动 | [CASE-083 Hades](../profiles/hades-supergiant-ea.md) Epic EA；[CASE-099 Brotato](../profiles/brotato-blobfish.md) Game Pass | 保底金额普遍 UNKNOWN，勿当成可复制 |
 | VC 股权与大厂并购 | 扩张/退出 | 大额资本+组织加速器 | 董事会/Earn-out/IP 终审 | 失权、出局、诉讼 | [CASE-049 Outer Wilds](../profiles/outer-wilds-mobius.md) Fig+发行 | [CASE-057 thatgamecompany](../profiles/thatgamecompany-vc-sky.md)；[CASE-087 Subnautica→Krafton](../profiles/subnautica-unknown-worlds-krafton.md)；[CASE-088 ZA/UM](../profiles/disco-elysium-zaum.md) |
 
@@ -2363,7 +2370,7 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 |---|---|---|---|
 | Playstack × [CASE-064 Balatro](../profiles/balatro-localthunk.md) | 市场营销+渠道 | 创作/IP | 发行商 KPI 与品控冲突 |
 | Panic × [CASE-052 House House](../profiles/house-house-goose-game.md) | 发行融资+全案发行 | 创作/IP | 小品发行商档期有限 |
-| Devolver Digital × [CASE-073 Loop Hero](../profiles/loop-hero-four-quarters.md)、[CASE-077 Inscryption](../profiles/inscryption-daniel-mullins.md) | 全球发行+QA+主机移植+预告片 | 创作/IP | 喜剧化品牌调性绑定 |
+| Devolver Digital × [CASE-073 Loop Hero](../profiles/loop-hero-four-quarters.md)、[CASE-077 Inscryption](../profiles/inscryption-daniel-mullins.md)、[CASE-106 Hotline Miami](../profiles/hotline-miami-dennaton.md) | 全球发行+QA+主机移植+预告片 | 创作/IP | 喜剧化品牌调性绑定 |
 | Humble Games × [CASE-080 Unpacking](../profiles/unpacking-witch-beam.md)、[CASE-082 SIGNALIS](../profiles/signalis-rose-engine.md) | 多平台发行+全球营销+资助 | 创作 | 资助节奏决定全职起点 |
 | Team17 × [CASE-091 DREDGE](../profiles/dredge-black-salt-games.md) | 全平台同步发行外围 | 四人核心+IP | 合同条款 UNKNOWN |
 | Gamera Games × [CASE-075 火山女儿](../profiles/volcano-princess-egg-hatcher.md)、[CASE-098 烟火](../profiles/firework-shiying-studio.md) | 中国发行+本地化外围 | 创作/IP | 国内发行商档期集中 |
@@ -2375,6 +2382,8 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 | Evil Empire × [CASE-078 Dead Cells](../profiles/dead-cells-motion-twin.md)、[CASE-099 Brotato](../profiles/brotato-blobfish.md) | 爆款长线运维外包 | IP 终审（前提！） | 卫星公司≠拥有 IP |
 | 2P Games / Kepler / Hooded Horse（发行外围池参考） | 中型发行外围 | 创作/IP | 按品类匹配，勿盲签 |
 | Playdigious × [CASE-078 Dead Cells](../profiles/dead-cells-motion-twin.md) 手游移植 | 三个月原型验证再签约 | IP | 先验证后签约是纪律 |
+| Nicalis × [CASE-101 Cave Story](../profiles/cave-story-pixel.md) | 数月说服+主机移植重写 | 创作 | 免费作者转商业的中间人角色 |
+| Coffee Stain × [CASE-105 Valheim](../profiles/valheim-iron-gate.md) | EA 发行放大+外围 | 五人研发核心 | 爆红后 QA 缺口要自己扛 |
 | 原发行商倒闭 × [CASE-067 VIDEOBALL](../profiles/videoball-action-button.md) | 反面教材 | — | 发行商倒闭=连坐死亡 |
 | 自建发行反噬 × [CASE-057 thatgamecompany](../profiles/thatgamecompany-vc-sky.md) | 反面教材 | — | 自发行吃掉全部注意力 |
 
@@ -2412,10 +2421,14 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 | [CASE-044 Garry Newman s&box](../profiles/garry-newman-facepunch.md) | MARKET+TECH | 二次入场 | 44% 好评+AI 低质泛滥 | 新赛道重买答案 |
 | [CASE-074 Shovel Knight](../profiles/shovel-knight-yacht-club.md) | FUNDING+HUMAN | 发售前 | $328k 毛额仍断粮 5 个月 | 7×12–18h 透支不可学 |
 | [CASE-062 Red Hook](../profiles/red-hook-darkest-dungeon.md) | FUNDING+HUMAN | 开发期 | 背房贷+育儿+九个月无薪 | 下行风险写进家门 |
+| [CASE-107 Mighty No. 9](../profiles/mighty-no-9-comcept.md) | SCOPE+FUNDING | 开发期/发售时 | 名人众筹超承诺+十平台并发过载 | KS 账面按 60% 算；平台数砍到能交付 |
+| [CASE-108 赤烛](../profiles/red-candle-games-taiwan.md) | EXTERNAL SHOCK | 成功后 | 平台下架外生冲击 | 品类转向+众筹直达既有社群 |
+| [CASE-103 Team Meat](../profiles/super-meat-boy-team-meat.md) | FUNDING+HUMAN | 开发期 | 两年烧光积蓄+自研引擎赌注 | 幸存者账本；先小作验合伙 |
+| [CASE-110 Buckshot Roulette](../profiles/buckshot-roulette-mike-klubnika.md) | HUMAN COST | 成功后 | 出圈后数百万目光压力 | 500 下载的自由与爆红的负担并存 |
 
 ---
 
-### 矩阵五：中国与东亚创作者 19 案横截面专题矩阵
+### 矩阵五：中国与东亚创作者 22 案横截面专题矩阵
 
 | 样本 | 所有制与身份 | 核心破局动作 | 2026 中国开发者可借哪半句 | 绝不能照抄哪半句 |
 |---|---|---|---|---|
@@ -2438,6 +2451,9 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 | [幻兽帕鲁 / Pocketpair](../profiles/palworld-pocketpair.md) | 日本·独立(扩张中) | 前作留存+PV 验证 | 先用 PV 测市场 | 粗预算+IP 争议勿学 |
 | [东方 Project / ZUN](../profiles/touhou-project-zun.md) | 日本·同人单人 | 开放二创规则 | 一人可控边界铁律 | Comiket 土壤不可搬 |
 | [潜水员戴夫 / MINTROCKET](comparator-dave-the-diver-mintrocket-2026-12-13.md) | Nexon 子品牌·NON-INDIE | 小规模精品定位 | 美学小≠独立 | 总监亲口否认独立 |
+| [失落城堡 / Hunter Studio](../profiles/lost-castle-hunter-studio.md) | 学生白手·独立 | 奖学金跑道+先验证后上线 | 测试版先卖再正式发 | 三人合力+极低开销才成立 |
+| [赤烛游戏 / Red Candle](../profiles/red-candle-games-taiwan.md) | 台湾六人·独立 | 下架冲击后品类转向 | 外生冲击可控的是转向速度 | 平台政策风险不可控 |
+| [Cave Story / Pixel](../profiles/cave-story-pixel.md) | 日本·同人原点 | 上班族五年freeware | 业余长跑能磨出世界级 | 2004 freeware 土壤不可回 |
 
 ---
 
@@ -2447,14 +2463,14 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 
 | 你的当前处境 | 先读这 3 篇正例 | 必读这 2 篇防坑反例 | 开工前先做哪一件事 |
 |---|---|---|---|
-| 在校零履历 | [Undertale](../profiles/undertale-toby-fox.md) / [Lethal Company](../profiles/lethal-company-zeekerss.md) / [Ivories GGJ](../profiles/ivories-studios-ggj-to-steam.md) | [Limit Theory](../profiles/josh-parnell-limit-theory.md) / [FW-003](../../failure-workshop/FW-003-futuregrind-milkbag-scope-drift.md) | 两周到两月交出一件可发 itch/Steam 免费页的完整小作 |
-| 大厂高薪老兵犹豫辞职 | [Slay the Spire](../profiles/slay-the-spire-mega-crit.md) / [Gunpoint](../profiles/gunpoint.md) / [Lucas Pope](../profiles/lucas-pope-papers-please.md) | [FW-005](../../failure-workshop/FW-005-gdc2020-premature-spend-and-human-cost.md) / [Brigador](../profiles/brigador-stellar-jockeys.md) | 核清业余开发与 IP 条款，先养平行作者线程 |
+| 在校零履历 | [Undertale](../profiles/undertale-toby-fox.md) / [Lethal Company](../profiles/lethal-company-zeekerss.md) / [Buckshot Roulette](../profiles/buckshot-roulette-mike-klubnika.md) | [Limit Theory](../profiles/josh-parnell-limit-theory.md) / [FW-003](../../failure-workshop/FW-003-futuregrind-milkbag-scope-drift.md) | 两周到两月交出一件可发 itch/Steam 免费页的完整小作 |
+| 大厂高薪老兵犹豫辞职 | [Slay the Spire](../profiles/slay-the-spire-mega-crit.md) / [Gunpoint](../profiles/gunpoint.md) / [A Short Hike](../profiles/a-short-hike-adam-robinson-yu.md) | [FW-005](../../failure-workshop/FW-005-gdc2020-premature-spend-and-human-cost.md) / [Brigador](../profiles/brigador-stellar-jockeys.md) | 核清业余开发与 IP 条款，先养平行作者线程 |
 | 背房贷育儿中年创作者 | [First Tree](../profiles/david-wehle-first-tree.md) / [Stardew](../profiles/stardew-valley.md) / [Baba](../profiles/baba-is-you-hempuli.md) | [Red Hook](../profiles/red-hook-darkest-dungeon.md) / [FW-005](../../failure-workshop/FW-005-gdc2020-premature-spend-and-human-cost.md) | 按净储蓄÷真实月耗画死 6–9 个月上限并跟家人摊账 |
 | 偏科不会写代码或画画的单人作者 | [烟火](../profiles/firework-shiying-studio.md) / [Baba](../profiles/baba-is-you-hempuli.md) / [Dream Quest](../profiles/dream-quest-peter-whalen.md) | [Brigador](../profiles/brigador-stellar-jockeys.md) / [Limit Theory](../profiles/josh-parnell-limit-theory.md) | 选一周能上手的工具（RPG Maker/Godot）做最小完整闭环 |
 | 二人夫妻或同学核心 | [火山女儿](../profiles/volcano-princess-egg-hatcher.md) / [Slay the Princess](../profiles/slay-the-princess-black-tabby.md) / [Unpacking](../profiles/unpacking-witch-beam.md) | [Playdead](../profiles/playdead-jensen-patti.md) / [FW-004 Game Oven](../../failure-workshop/FW-004-game-oven-closure-bounden.md) | 把角色分工和 IP 归属写进一页纸再开工 |
 | 商业公司缩编重组转型买断 | [苏丹的游戏](../profiles/sultans-game-double-cross.md) / [帕斯亚](../profiles/portia-sandrock-pathea.md) / [Croteam](../profiles/croteam-talos-principle.md) | [NExT](comparator-china-corporate-cells-2026-12-13.md) / [thatgamecompany](../profiles/thatgamecompany-vc-sky.md) | 先盘点可迁移能力，换玩法与换工具分期拆开 |
 | Game Jam 原型转商业作 | [Baba](../profiles/baba-is-you-hempuli.md) / [Loop Hero](../profiles/loop-hero-four-quarters.md) / [Inscryption](../profiles/inscryption-daniel-mullins.md) | [FW-003 FutureGrind](../../failure-workshop/FW-003-futuregrind-milkbag-scope-drift.md) / [Hollow Knight](../profiles/hollow-knight-team-cherry.md) | 先问：这个原型放大十倍还有没有核心乐趣 |
-| 纠结签发行商或上众筹 | [Unpacking](../profiles/unpacking-witch-beam.md) / [Hades EA](../profiles/hades-supergiant-ea.md) / [FTL](../profiles/ftl.md) | [VIDEOBALL](../profiles/videoball-action-button.md) / [Broken Age](../profiles/broken-age-double-fine.md) | 先算清总预算再决定要钱还是要验证 |
+| 纠结签发行商或上众筹 | [Unpacking](../profiles/unpacking-witch-beam.md) / [Hades EA](../profiles/hades-supergiant-ea.md) / [FTL](../profiles/ftl.md) | [VIDEOBALL](../profiles/videoball-action-button.md) / [Mighty No. 9](../profiles/mighty-no-9-comcept.md) | 先算清总预算再决定要钱还是要验证 |
 | 首作爆红后纠结扩队做续作 | [Subset](../profiles/into-the-breach-subset.md) / [House House](../profiles/house-house-goose-game.md) / [Terraria](../profiles/terraria-relogic.md) | [Earthblade](../profiles/celeste-earthblade-exok.md) / [FEZ](../profiles/fez-polytron-phil-fish.md) | 保留“不扩编不早官宣”的余地，私下先跑通核心循环 |
 | 初创小队谈合伙股权与 IP 归属 | [GRIS](../profiles/nomada-gris-neva.md) / [Playdead](../profiles/playdead-jensen-patti.md) / [Motion Twin](../profiles/dead-cells-motion-twin.md) | [ZA/UM](../profiles/disco-elysium-zaum.md) / [FW-004](../../failure-workshop/FW-004-game-oven-closure-bounden.md) | 把 IP 归属、角色边界、退出条款先写进协议 |
 | 面临 VC 融资或大厂并购对赌 | [Outer Wilds](../profiles/outer-wilds-mobius.md) / [Klei→腾讯](../profiles/dont-starve-klei-tencent.md) | [Subnautica→Krafton](../profiles/subnautica-unknown-worlds-krafton.md) / [ZA/UM](../profiles/disco-elysium-zaum.md) | 问清：Earn-out 指标由谁的产品节奏决定 |
@@ -2464,11 +2480,10 @@ MINTROCKET 是 Nexon 内部定位做“小规模精品”的子品牌，团队 5
 
 ### 使用说明与口径
 
-1. **身份边界口径**：本表把 100 案分为「独立英雄」「谱系案」「警示/失败对照」「企业小核/大厂对照（NON-INDIE）」「3A 过渡对照」「骨架 SKELETON」六类；标注 NON-INDIE 与 SKELETON 的条目不进入独立英雄谱，只作对照与防坑。
+1. **身份边界口径**：本表把 110 案分为「独立英雄」「谱系案」「警示/失败对照」「企业小核/大厂对照（NON-INDIE）」「3A 过渡对照」「骨架 SKELETON」六类；标注 NON-INDIE 与 SKELETON 的条目不进入独立英雄谱，只作对照与防坑。
 2. **链接口径**：人物卷链接指向 `book/profiles/`；对照稿指向 `book/research-notes/`；骨架与行业范式案指向 `cases/` 后台档案；Failure Workshop 档案指向 `failure-workshop/`。
 3. **UNKNOWN 口径**：凡公开一手来源未披露的资金、合同、分成、个人财务字段，一律不填数字，不编造。
 
 ---
 
-*本矩阵为 Fusion 增订产物，2026-12-13 生成；与 `metadata/cases.json` v41 保持同步。*
-
+*本矩阵为 Fusion 增订产物，2026-12-13 生成；与 `metadata/cases.json` v42 保持同步。*

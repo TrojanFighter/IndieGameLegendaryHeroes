@@ -90,7 +90,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 ## 想直接读人物
 
-想跟随一个人或团队的经历，可以进入[人物传记目录（当前92篇）](profiles/README.md)，或直接从下面选一篇：
+想跟随一个人或团队的经历，可以进入[人物传记目录（当前102篇）](profiles/README.md)，或直接从下面选一篇：
 
 - [early id / DOOM：游戏少年怎样把兴趣变成工具、公司和一个新行业](profiles/early-id-doom.md)
 - [Kenshi：夜班保安如何把时间变成一间工作室](profiles/kenshi.md)
@@ -106,7 +106,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Zach Barth / Zachtronics：做出擅长的游戏以后，为什么选择结束工作室](profiles/zach-barth-zachtronics.md)
 - [Josh Parnell / Limit Theory：六年工程进展为何没能交付完整游戏](profiles/josh-parnell-limit-theory.md)
 - [Question / The Magic Circle → The Blackout Club：首作卖不够，团队为何继续并改变选题](profiles/question-magic-circle-blackout-club.md)
-以下 78 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
+以下 88 篇为 2026-12-13 Fusion 增订新收录，按六大教导专题分组：
 
 **中国本土镜子（4 篇）**
 
@@ -214,6 +214,19 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 - [Abby & Tony /《Slay the Princess》：七个月，两个人，五十万份](profiles/slay-the-princess-black-tabby.md)
 - 对照专稿（不入人物卷）：[游戏科学 /《黑神话：悟空》](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
 
+**第三波皇冠明珠（CASE-101 ~ CASE-110，10 篇人物卷）**
+
+- [Pixel /《洞窟物语》：上班族的五年与一份免费礼物](profiles/cave-story-pixel.md)
+- [Derek Yu /《Spelunky》：被《Braid》作者亲手引荐的免费版](profiles/spelunky-derek-yu.md)
+- [Team Meat /《Super Meat Boy》：三周原型、两年烧光、一台自研引擎](profiles/super-meat-boy-team-meat.md)
+- [Adam Robinson-Yu /《A Short Hike》：搁置大项目换来的三个月](profiles/a-short-hike-adam-robinson-yu.md)
+- [Iron Gate /《Valheim》：五个人、低多边形、五周五百七十万份](profiles/valheim-iron-gate.md)
+- [Dennaton /《Hotline Miami》：花光钱之后的商业化](profiles/hotline-miami-dennaton.md)
+- [Comcept /《Mighty No. 9》：四百万美元与十个平台的教训](profiles/mighty-no-9-comcept.md)
+- [赤烛游戏：下架之后，换个品类再做一次](profiles/red-candle-games-taiwan.md)
+- [Hunter Studio /《失落城堡》：奖学金跑道与三年沉潜](profiles/lost-castle-hunter-studio.md)
+- [Mike Klubnika /《Buckshot Roulette》：Unity 不收钱，我就换引擎](profiles/buckshot-roulette-mike-klubnika.md)
+
 
 
 
@@ -224,7 +237,7 @@ Subset为不同作品留出探索时间，thatgamecompany接过发行与服务�
 
 增订材料：完整审阅见 [Fusion 增订审阅合卷](research-notes/manuscript-fusion-review-2026-12-13.md)；另附 [中国大厂体制对照专卷（NON-INDIE）](research-notes/comparator-china-corporate-cells-2026-12-13.md) 与 [Dave the Diver / MINTROCKET 跨国企业小核对照稿（NON-INDIE）](research-notes/comparator-dave-the-diver-mintrocket-2026-12-13.md)、[给中国独立游戏开发者的五张自查表](research-notes/appendix-china-indie-playbook-2026-12-13.md) 与 [十二条真道理与四条路线图](research-notes/appendix-three-durable-lessons-2026-12-13.md)。
 - 对照专稿：[游戏科学 /《黑神话：悟空》——AAA 工业体对照](research-notes/comparator-black-myth-wukong-game-science-2026-12-13.md)
-- **[《全书百案超级故事矩阵与决策对照大表》](STORY-MATRIX.md)**：100 案全景总表 + 资金阶梯 + 发行外围 + 失败压测 + 中国 19 案横截面 + 十二种处境路由表
+- **[《全书 110 案超级故事矩阵与决策对照大表》](STORY-MATRIX.md)**：110 案全景总表 + 资金阶梯 + 发行外围 + 失败压测 + 中国 19 案横截面 + 十二种处境路由表
 - **[Failure Workshop 失败生产史档案](../failure-workshop/README.md)**：FW-001 ~ FW-005 深档索引
 
 ---

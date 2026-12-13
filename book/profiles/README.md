@@ -147,6 +147,19 @@
 - [Thomas Gervraud /《Brotato》](brotato-blobfish.md)：千万份之后，把长线交给专业的人
 - [Abby & Tony /《Slay the Princess》](slay-the-princess-black-tabby.md)：七个月，两个人，五十万份
 
+### 第三波皇冠明珠（CASE-101 ~ CASE-110）
+
+- [Pixel /《洞窟物语》](cave-story-pixel.md)：上班族的五年与一份免费礼物
+- [Derek Yu /《Spelunky》](spelunky-derek-yu.md)：被《Braid》作者亲手引荐的免费版
+- [Team Meat /《Super Meat Boy》](super-meat-boy-team-meat.md)：三周原型、两年烧光、一台自研引擎
+- [Adam Robinson-Yu /《A Short Hike》](a-short-hike-adam-robinson-yu.md)：搁置大项目换来的三个月
+- [Iron Gate /《Valheim》](valheim-iron-gate.md)：五个人、低多边形、五周五百七十万份
+- [Dennaton /《Hotline Miami》](hotline-miami-dennaton.md)：花光钱之后的商业化
+- [Comcept /《Mighty No. 9》](mighty-no-9-comcept.md)：四百万美元与十个平台的教训
+- [赤烛游戏](red-candle-games-taiwan.md)：下架之后，换个品类再做一次
+- [Hunter Studio /《失落城堡》](lost-castle-hunter-studio.md)：奖学金跑道与三年沉潜
+- [Mike Klubnika /《Buckshot Roulette》](buckshot-roulette-mike-klubnika.md)：Unity 不收钱，我就换引擎
+
 
 
 
@@ -164,4 +177,4 @@
 - “工作、家庭与创业风险怎样衡量？” → [LR-002 受薪开发者](../life-routes/salaried-creator-staged-commitment-002.md) + [LR-003 家庭支出](../life-routes/household-high-burn-creator-003.md) + [机会成本比较研究](../research-notes/creator-life-cost-exit-comparison-2026-10-07.md)。
 - “成功后仍然要不要继续做最擅长的类型？” → [Zach Barth](zach-barth-zachtronics.md) 与 [Zachtronics 原始 Case](../../cases/CASE-051-zachtronics.md)。
 
-**边界：** 以上 92 篇。配套总导航：[《全书百案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。
+**边界：** 以上 102 篇。配套总导航：[《全书 110 案超级故事矩阵与决策对照大表》](../STORY-MATRIX.md) · [Failure Workshop 失败生产史](../../failure-workshop/README.md)是已有研究基础上整理的人物传记，不是 14 个可复制的人生模板；家庭支持、总投入工时和个人净收入等尚未核实部分均需标 UNKNOWN。

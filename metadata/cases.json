@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "last_updated": "2026-12-13",
   "cases": [
     {
@@ -3086,6 +3086,279 @@
       ],
       "last_verified": "2026-12-13",
       "evidence_ledger": "evidence/CASE-100-slay-the-princess-black-tabby-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-101",
+      "file": "cases/CASE-101-cave-story-pixel.md",
+      "subject": "Cave Story / Daisuke 'Pixel' Amaya (洞窟物语)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C011"
+      ],
+      "tags": [
+        "indie-origin-anchor",
+        "salaryman-five-year-freeware",
+        "commercial-port-partner"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-101-cave-story-pixel-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-102",
+      "file": "cases/CASE-102-spelunky-derek-yu.md",
+      "subject": "Spelunky / Derek Yu & Andy Hull (Mossmouth)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "freeware-to-hd-commercial",
+        "peer-network-bridge",
+        "gamemaker-precedent"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-102-spelunky-derek-yu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-103",
+      "file": "cases/CASE-103-super-meat-boy-team-meat.md",
+      "subject": "Super Meat Boy / Team Meat (Edmund McMillen & Tommy Refenes)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "flash-to-console",
+        "custom-engine-tradeoff",
+        "high-stress-first-hit"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-103-super-meat-boy-team-meat-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-104",
+      "file": "cases/CASE-104-a-short-hike-adam-robinson-yu.md",
+      "subject": "A Short Hike / Adam Robinson-Yu",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C007",
+        "C014",
+        "C015"
+      ],
+      "tags": [
+        "strategic-scope-reset",
+        "timeboxed-publisher-commission",
+        "stretch-goal-discipline"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-104-a-short-hike-adam-robinson-yu-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-105",
+      "file": "cases/CASE-105-valheim-iron-gate.md",
+      "subject": "Valheim / Iron Gate Studio",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "nordic-five-person-core",
+        "low-poly-cost-compression",
+        "publisher-amplified-ea"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-105-valheim-iron-gate-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-106",
+      "file": "cases/CASE-106-hotline-miami-dennaton.md",
+      "subject": "Hotline Miami / Dennaton Games (Jonatan Söderström & Dennis Wedin)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "freeware-denominator",
+        "cash-necessity-commercialization",
+        "gamemaker-duo"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-106-hotline-miami-dennaton-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-107",
+      "file": "cases/CASE-107-mighty-no-9-comcept.md",
+      "subject": "Mighty No. 9 / Comcept (Keiji Inafune)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C009",
+        "C014"
+      ],
+      "tags": [
+        "failure-comparator",
+        "celebrity-crowdfunding-overpromise",
+        "ten-platform-complexity-trap"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-107-mighty-no-9-comcept-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-108",
+      "file": "cases/CASE-108-red-candle-games-taiwan.md",
+      "subject": "Red Candle Games / 赤烛游戏 (Detention → Devotion → Nine Sols)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C004",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "taiwan-indie",
+        "external-platform-shock",
+        "genre-pivot-crowdfunding-recovery"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-108-red-candle-games-taiwan-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-109",
+      "file": "cases/CASE-109-lost-castle-hunter-studio.md",
+      "subject": "《失落城堡》/ Hunter Studio (Lost Castle · 何斌)",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C002",
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011"
+      ],
+      "tags": [
+        "china-indie",
+        "student-scholarship-runway",
+        "quiet-execution-to-multiplatform"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-109-lost-castle-hunter-studio-source-ledger.md",
+      "contributor_audit": "partial",
+      "market_access_audit": "partial",
+      "schema_version": 2,
+      "context_audit": "partial"
+    },
+    {
+      "case_id": "CASE-110",
+      "file": "cases/CASE-110-buckshot-roulette-mike-klubnika.md",
+      "subject": "Buckshot Roulette / Mike Klubnika",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "high",
+      "explanatory_importance": "high",
+      "narrative_value": "high",
+      "related_claims": [
+        "C003",
+        "C004",
+        "C007",
+        "C010",
+        "C011",
+        "C014"
+      ],
+      "tags": [
+        "modern-solo-denominator",
+        "engine-switch-pivot",
+        "itch-one-dollar-test"
+      ],
+      "last_verified": "2026-12-13",
+      "evidence_ledger": "evidence/CASE-110-buckshot-roulette-mike-klubnika-source-ledger.md",
       "contributor_audit": "partial",
       "market_access_audit": "partial",
       "schema_version": 2,

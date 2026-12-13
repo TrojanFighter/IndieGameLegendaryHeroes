@@ -53,8 +53,8 @@
 
 当前仓库已经形成：
 
-- **100 个编号 Case 档案**，其中 99 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
-- **100 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
+- **110 个编号 Case 档案**，其中 109 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **110 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
 - 正在建立的 [`book/`](book/) **读者层 / 成品叙事层**，让研究档案真正长成可连续阅读的《英雄传说》；
@@ -102,7 +102,7 @@
 
 ---
 
-## 100 个编号案例档案
+## 110 个编号案例档案
 
 这些 Case 是研究后台的档案，99 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
@@ -208,8 +208,18 @@
 | [CASE-098](cases/CASE-098-firework-shiying-studio.md) | **烟火 / 拾英工作室** | 非科班不会编程+RPG Maker；85% 个人核心+选择性外包；拒绝投资保自由 |
 | [CASE-099](cases/CASE-099-brotato-blobfish.md) | **Brotato / Blobfish** | 连续小品筛出土豆 IP；千万玩家后长线委托 Evil Empire；单人回研发新作 |
 | [CASE-100](cases/CASE-100-slay-the-princess-black-tabby.md) | **Slay the Princess / Black Tabby** | 夫妻双核 7 月冲刺；恐怖品类+主播窗口撞上偏好；Serenity Forge 外围+50 万份 |
+| [CASE-101](cases/CASE-101-cave-story-pixel.md) | **Cave Story / Pixel** | 上班族五年业余→freeware→Nicalis 说服商业移植；独立原点锚 |
+| [CASE-102](cases/CASE-102-spelunky-derek-yu.md) | **Spelunky / Derek Yu & Andy Hull** | 免费版→Blow 亲荐 XBLA；Mossmouth 双人 HD；谱系接棒者 |
+| [CASE-103](cases/CASE-103-super-meat-boy-team-meat.md) | **Super Meat Boy / Team Meat** | 三周 Flash→Grey Matter 验合伙→自研引擎两年烧光；以撒利润前传 |
+| [CASE-104](cases/CASE-104-a-short-hike-adam-robinson-yu.md) | **A Short Hike / Robinson-Yu** | 大 RPG 卡壳→搁置换小作；Humble 3–4 月死线；核心版 vs 伸展目标 |
+| [CASE-105](cases/CASE-105-valheim-iron-gate.md) | **Valheim / Iron Gate** | 5 人低多边形压成本；公开迭代非空降；五周 570 万先招 QA |
+| [CASE-106](cases/CASE-106-hotline-miami-dennaton.md) | **Hotline Miami / Dennaton** | 最大免费分母；花光钱才商业化；跨工种搭档；Devolver 外围 |
+| [CASE-107](cases/CASE-107-mighty-no-9-comcept.md) | **Mighty No. 9 / Comcept** | 失败对照：名人众筹 60% 法则+预研期公开+十平台并发崩盘 |
+| [CASE-108](cases/CASE-108-red-candle-games-taiwan.md) | **赤烛游戏 / Red Candle** | 返校爆红→还愿下架外生冲击→转品类《九日》众筹 24h 达标 |
+| [CASE-109](cases/CASE-109-lost-castle-hunter-studio.md) | **失落城堡 / Hunter Studio** | 奖学金跑道；测试版先验 13 万；三年沉潜补平台 3→8 人 |
+| [CASE-110](cases/CASE-110-buckshot-roulette-mike-klubnika.md) | **Buckshot Roulette / Klubnika** | 16 作分母+Unity 事件转 Godot+纸测玩法+itch $1 出圈 |
 
-读者层总导航：[《全书百案超级故事矩阵与决策对照大表》](book/STORY-MATRIX.md) ｜ [Failure Workshop 失败生产史](failure-workshop/README.md) ｜ [92 篇独立人物传记](book/profiles/README.md) ｜ [跨国/3A 对照专稿](book/research-notes/)
+读者层总导航：[《全书 110 案超级故事矩阵与决策对照大表》](book/STORY-MATRIX.md) ｜ [Failure Workshop 失败生产史](failure-workshop/README.md) ｜ [102 篇独立人物传记](book/profiles/README.md) ｜ [跨国/3A 对照专稿](book/research-notes/)
 
 完整候选池、comparators 与下一批优先级见 [`cases/BACKLOG.md`](cases/BACKLOG.md)。后续新 Case 按证据与解释价值升级。`Sultan's Game` 已升级为 CASE-038，但工作室所有权、旧投资关系和 publisher financing 仍待继续审计；Artless Games 保留为中国创作路径候选。
 

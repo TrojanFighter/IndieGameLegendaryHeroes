@@ -112,6 +112,16 @@
 | CASE-098 | 烟火 / 拾英工作室（月光蟑螂） | **NON-PROGRAMMER SOLO CORE**：编辑出版专业+RPG Maker 一周上手；85% 个人内容+外包外围；拒绝投资方保创作自由 | RESEARCHING |
 | CASE-099 | Brotato / Blobfish | **LIVE-OPS HANDOFF**：连续小品筛出土豆 IP→千万玩家后把跨平台长线委托 Evil Empire，自己回研发 | RESEARCHING |
 | CASE-100 | Slay the Princess / Black Tabby | **COUPLE TWO-PERSON CORE**：夫妻双核 7 月冲刺；Serenity Forge 全平台外围+外部配音；免费 Pristine Cut 一年补完美 | RESEARCHING |
+| CASE-101 | Cave Story / Pixel | **INDIE ORIGIN ANCHOR**：上班族五年业余独力→freeware→Nicalis 数月说服商业移植 | RESEARCHING |
+| CASE-102 | Spelunky / Derek Yu & Andy Hull | **PEER-NETWORK BRIDGE**：免费版→Blow 上瘾亲荐 XBLA；Mossmouth 双人 HD 版 | RESEARCHING |
+| CASE-103 | Super Meat Boy / Team Meat | **HIGH-STRESS FIRST HIT**：三周 Flash→先小作验合伙→自研引擎两年烧光积蓄 | RESEARCHING |
+| CASE-104 | A Short Hike / Adam Robinson-Yu | **STRATEGIC SCOPE RESET**：大 RPG 卡壳一年→搁置换脑子；Humble 3–4 月硬死线 | RESEARCHING |
+| CASE-105 | Valheim / Iron Gate | **FIVE-PERSON LOW-POLY**：公开迭代四年非空降；5 人五周 570 万；先招 QA 经理 | RESEARCHING |
+| CASE-106 | Hotline Miami / Dennaton | **CASH-NECESSITY**：最大免费分母；花光钱才商业化；跨工种搭档职责更清晰 | RESEARCHING |
+| CASE-107 | Mighty No. 9 / Comcept | **FAILURE COMPARATOR**：名人众筹 $4M（按 60% 算）+预研期公开+十平台并发=崩盘 | RESEARCHING |
+| CASE-108 | 赤烛游戏 / Red Candle | **EXTERNAL PLATFORM SHOCK**：返校爆红→还愿下架→转道朋克动作《九日》众筹 24h 达标 | RESEARCHING |
+| CASE-109 | 失落城堡 / Hunter Studio | **SCHOLARSHIP RUNWAY**：奖学金+实习薪启动；测试版先卖 13 万；三年沉潜 3→8 人 | RESEARCHING |
+| CASE-110 | Buckshot Roulette / Klubnika | **ENGINE-SWITCH PIVOT**：Unity Runtime Fee 弃坑转 Godot；TTS 纸测玩法；itch $1 出圈 | RESEARCHING |
 
 ## Creator Life / Decision Audit
 
