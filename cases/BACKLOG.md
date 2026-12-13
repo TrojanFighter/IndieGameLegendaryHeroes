@@ -45,7 +45,7 @@
 | CASE-027 | Dyson Sphere Program / Youthcat Studio | CHAT-RESEARCH + COMPARATOR | SKELETON；平台身份已核，人数、自筹、前史和独立资格待补原始来源 |
 | CASE-028 | Chinese Online Game / 648 Studio | CHAT-RESEARCH + EXTERNAL-VERIFIED | 官方单人业余约五年自述已核，职业前史、完整协作者与财务口径待核 |
 | CASE-029 | Boundary / Surgical Scalpels Studio | CHAT-RESEARCH + COMPARATOR | SKELETON；平台与发行方停服公告已核，组织、融资与争议归责待核 |
-| CASE-030 | Outpost: Infinity Siege / Team Ranger | CHAT-RESEARCH + COMPARATOR | SKELETON；团队归属、职业前史与生产制度解释待原文证据 |
+| CASE-030 | Outpost: Infinity Siege / Team Ranger | CHAT-RESEARCH + EXTERNAL-VERIFIED + COMPARATOR | **NON-INDIE COMPARATOR / INTERNAL VENTURE**：已恢复 2022/2023/2024/2025 多轮一手访谈与业绩会记录；检验商业手游留存/时长评价惯性如何侵入买断制单机、以及 6→30 人扩编与宣发错位；单项目预算与完整 credits 待核 |
 | CASE-031 | Jonas Tyroller / ISLANDERS → Will You Snail? → Thronefall | CHAT-RESEARCH + EXTERNAL-VERIFIED | 同一开发者跨三人协作、solo-core、两人团队的纵向样本；检验原型筛选、fantasy compression、能力积累、市场接入与方法自我修正 |
 | CASE-032 | PLAYERUNKNOWN / Brendan Greene | CHAT-RESEARCH + EXTERNAL-VERIFIED + CROSSOVER | DayZ/Arma mod → H1Z1 顾问/授权 → PUBG 公司化生产；观察作者能力、模式原型与组织边界如何逐级变化 |
 | CASE-033 | 《征途》 / 史玉柱 | CHAT-RESEARCH + EXTERNAL-VERIFIED + COMPARATOR | 中国商业制度转折样本；市场研究、F2P 与财富加权需求如何重写设计与产业能力树 |

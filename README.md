@@ -53,7 +53,7 @@
 
 当前仓库已经形成：
 
-- **63 个编号 Case 档案**，其中 62 个 RESEARCHING、1 个 SKELETON；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
+- **63 个编号 Case 档案**，当前 63 个 RESEARCHING（0 个 SKELETON）；中国研究组包括《戴森球计划》《中国式网游》《边境》《重装前哨》《苏丹的游戏》《枪火重生》与 NExT→SYNCED 等正反 comparator，另以《征途》作为中国产业制度转折样本，编号不代表其生产史与独立资格已全部核实；
 - **63 份对应 Evidence Ledger**，把流行故事拆回可核验来源；
 - **15 个跨案例 Claim**，检验 runway、能力资本、能力反向立项、solo/OPC、服务业务交叉补贴、市场接入、失败成本等命题；
 - 姊妹研究 **《斯拉夫游戏英雄传说》**，追踪 GSC→4A、Wargaming、Gaijin 等组织与产业谱系；
@@ -83,7 +83,7 @@
 | **发行商、孵化器和 grant 什么时候真正有用？** | [House House / Untitled Goose Game](cases/CASE-052-house-house-goose-game.md) · [Outer Wilds](cases/CASE-049-outer-wilds.md) · [despelote](cases/CASE-023-despelote.md) · [Hollow Knight](cases/CASE-015-hollow-knight.md) · [Manor Lords](cases/CASE-036-manor-lords.md) |
 | **为什么有的游戏发行时没爆，后来却突然爆了？** | [Among Us](cases/CASE-017-among-us.md) · [Brigador](cases/CASE-026-brigador.md) |
 | **小团队怎样挑战成熟大厂品类？** | [Project Wingman](cases/CASE-009-project-wingman.md) · [Escape from Tarkov](cases/CASE-022-escape-from-tarkov-lineage.md) · [Dyson Sphere Program（待核）](cases/CASE-027-dyson-sphere-program.md) |
-| **“小团队”就一定是独立游戏吗？** | [Escape from Duckov](cases/CASE-024-escape-from-duckov.md) · [Boundary（待核）](cases/CASE-029-boundary.md) · [Outpost: Infinity Siege（待核）](cases/CASE-030-outpost-infinity-siege.md) |
+| **“小团队”就一定是独立游戏吗？** | [Escape from Duckov](cases/CASE-024-escape-from-duckov.md) · [Boundary（待核）](cases/CASE-029-boundary.md) · [Outpost: Infinity Siege](cases/CASE-030-outpost-infinity-siege.md) |
 | **中国商业开发者的职业前史怎样影响个人或小团队创作？** | [Sultan's Game](cases/CASE-038-sultans-game.md) · [商业游戏训练反转 / Role-Origin Audit](book/research-notes/china-commercial-game-training-role-origin-audit-005.md) · [Dyson Sphere Program](cases/CASE-027-dyson-sphere-program.md) · [Boundary](cases/CASE-029-boundary.md) · [Outpost: Infinity Siege](cases/CASE-030-outpost-infinity-siege.md) · [中国式网游](cases/CASE-028-chinese-online-game.md) |
 | **大厂/AAA 能力转到作者项目时，哪些真的能带走？** | [Papers, Please](cases/CASE-003-papers-please.md) · [Nomada / GRIS](cases/CASE-050-nomada-gris-neva.md) · [Clair Obscur / Sandfall](cases/CASE-046-sandfall-expedition33.md) · [Sultan's Game](cases/CASE-038-sultans-game.md) · [C013](claims/C013-capability-capital-objective-function-specialization.md) |
 | **为什么中国可以同时拥有更好的小团队生产条件和旧产业路径依赖？** | [中国独立游戏“双层环境”](book/research-notes/china-indie-dual-environment-capability-transfer-004.md) · [Sultan's Game](cases/CASE-038-sultans-game.md) · [渠道/市场接口制度](book/research-notes/china-indie-distribution-regime-001.md) |
@@ -95,7 +95,7 @@
 | **找到最适合自己的类型以后，会不会反而被它锁住，甚至成功转型？** | [Zachtronics / 锁定](cases/CASE-051-zachtronics.md) · [Spiderweb / 转型压力](cases/CASE-058-spiderweb-fit-lock-in.md) · [Into the Breach / 早期预防](cases/CASE-020-into-the-breach.md) · [Croteam / 成熟逃逸](cases/CASE-060-croteam-staged-lockin-escape.md) · [Capability–Project Fit Audit](schemas/capability-project-fit-audit.md) |
 | **不会完整做游戏的艺术家，能不能让团队围绕作品重新组成？** | [Nomada / GRIS](cases/CASE-050-nomada-gris-neva.md) · [The First Tree](cases/CASE-042-the-first-tree.md) · [Everything](cases/CASE-043-everything-david-oreilly.md) |
 | **找一个互补共同创始人，就能免费补齐能力吗？** | [Nomada / GRIS](cases/CASE-050-nomada-gris-neva.md) · [Playdead / LIMBO → INSIDE](cases/CASE-056-playdead-founder-governance.md) · [C015 能力反向立项](claims/C015-capability-shaped-project-formation.md) · [Capability–Project Fit Audit](schemas/capability-project-fit-audit.md) |
-| **错误的平台经验会不会反过来害你？** | [Bills Must Be Paid](cases/CASE-025-bills-must-be-paid.md) · [Sultan's Game](cases/CASE-038-sultans-game.md) · [Outpost: Infinity Siege（待核）](cases/CASE-030-outpost-infinity-siege.md) · [跨案例 Claim C009](claims/README.md) |
+| **错误的平台经验会不会反过来害你？** | [Bills Must Be Paid](cases/CASE-025-bills-must-be-paid.md) · [Sultan's Game](cases/CASE-038-sultans-game.md) · [Outpost: Infinity Siege](cases/CASE-030-outpost-infinity-siege.md) · [跨案例 Claim C009](claims/README.md) |
 | **所谓“纯靠天才 / 纯靠运气 / 零营销”哪里不对？** | [跨案例综合](claims/CROSS-CASE-READINGS.md) · [Claims Index](claims/README.md) |
 
 想先读“故事版”而不是研究档案：进入 **[`book/`](book/)**。当前样板包括 [`Kenshi`](book/profiles/kenshi.md)、[`Rocket League`](book/profiles/rocket-league.md)、[`Bills Must Be Paid`](book/profiles/bills-must-be-paid.md)、[`品味决定命运：Gunpoint 的 Tom Francis`](book/profiles/gunpoint.md) 与 [`FTL`](book/profiles/ftl.md)。
@@ -104,7 +104,7 @@
 
 ## 63 个编号案例档案
 
-这些 Case 是研究后台的档案，62 个为 RESEARCHING，1 个为 SKELETON。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
+这些 Case 是研究后台的档案，当前 63 个 RESEARCHING（0 个 SKELETON）。Case ID 用于审计，不代表证据成熟度或推荐阅读顺序；少量 `NON-INDIE COMPARATOR` / `LINEAGE / TRANSITION CASE` / `BUSINESS-MODEL COMPARATOR` 保留编号用于比较生产制度或追踪原创能力的跨组织迁移，但不得因此被包装成“独立英雄”。
 
 | Case | Subject | 它主要让我们看见什么 |
 |---|---|---|
@@ -137,7 +137,7 @@
 | [CASE-027](cases/CASE-027-dyson-sphere-program.md) | **Dyson Sphere Program / Youthcat Studio** | RESEARCHING：已核5人核心、主创前史、prototype-before-quit、创始人储蓄runway与发行外围；合同/household/完整contributors仍待核 |
 | [CASE-028](cases/CASE-028-chinese-online-game.md) | **中国式网游 / 648工作室** | 官方自述单人业余约五年；模拟网游体验的表现成本解释为 H，职业前史仍 UNKNOWN |
 | [CASE-029](cases/CASE-029-boundary.md) | **Boundary / Surgical Scalpels Studio** | 已恢复制作人 / 创始人资料与首发商业信号；检验强 novelty / acquisition 已成立时的长周期 error persistence 与 multiplayer ecosystem obligation |
-| [CASE-030](cases/CASE-030-outpost-infinity-siege.md) | **Outpost: Infinity Siege / Team Ranger** | SKELETON：团队归属、职业前史与产品范围待核，不预设企业负例 |
+| [CASE-030](cases/CASE-030-outpost-infinity-siege.md) | **Outpost: Infinity Siege / Team Ranger** | `NON-INDIE COMPARATOR`：已核吉比特/雷霆内部创业归属、6→30人扩编、沿用商业手游留存指标导致“思路变形”与宣发错位；单项目预算与完整 credits 待核 |
 | [CASE-031](cases/CASE-031-jonas-tyroller.md) | **Jonas Tyroller / ISLANDERS → Will You Snail? → Thronefall** | 同一开发者跨三人、solo-core、两人团队的纵向方法审计：原型筛选、范围压缩、公开沟通与运气 |
 | [CASE-032](cases/CASE-032-pubg-brendan-greene.md) | **PLAYERUNKNOWN / Brendan Greene: DayZ Battle Royale → H1Z1 → PUBG** | `LINEAGE / TRANSITION CASE`：mod 规则发明与社区验证怎样先于商业职位，再被 SOE / Bluehole 放大成大型公司产品 |
 | [CASE-033](cases/CASE-033-zhengtu-shi-yuzhu.md) | **Zhengtu / Shi Yuzhu** | `CHINA INDUSTRY TRANSITION / BUSINESS-MODEL COMPARATOR`：市场调研、F2P、虚拟商品、县乡地推与 live ops 怎样组成新商业函数，并改变后续行业能力树 |
@@ -235,10 +235,10 @@
 
 截至 2026-10-07：
 
-- 63 个编号 Case 已建档，其中 62 个 RESEARCHING、1 个 SKELETON；
+- 63 个编号 Case 已建档，当前 63 个 RESEARCHING（0 个 SKELETON）；
 - 63 个对应 Case Evidence Ledger 已建立；
 - 15 个核心 Claims 中，C002 / C003 / C004 / C005 / C006 / C007 / C010 / C011 / C014 / C015 当前为 `SUPPORTED`；C013 当前为 `WEAK`；
-- CASE-027–030 构成“中国生产制度候选组”；《戴森球计划》与《中国式网游》已恢复关键一手/准一手生产证据，Boundary已有部分制作与商业信号，《重装前哨》仍需继续source recovery；不把候选解释视为已证正反例；
+- CASE-027–030 构成“中国生产制度候选组”；《戴森球计划》《中国式网游》《边境》及《重装前哨》均已恢复关键一手/准一手生产证据并进入 RESEARCHING，单项目财务与完整协作者边界继续按档案口径保留 UNKNOWN，不把候选解释视为已证定论；
 - CASE-031 将 Jonas Tyroller 作为 longitudinal practitioner，持续检验同一开发者跨项目的方法复现、方法修正、市场接入与运气边界；
 - CASE-032 将 Brendan Greene / PLAYERUNKNOWN 作为 `LINEAGE / TRANSITION CASE`，区分 DayZ/Arma mod 的规则发明与社区验证、H1Z1 商业合作、Bluehole/PUBG 公司化放大；
 - CASE-033 将《征途》/史玉柱作为 `CHINA INDUSTRY TRANSITION / BUSINESS-MODEL COMPARATOR`，检验市场调研、F2P、虚拟商品、县乡地推和快速运营如何组成高回报商业函数并塑造产业路径；
@@ -267,7 +267,7 @@
 
 这里同样拒绝“某一个民族天生更会做某类游戏”之类的简化解释，而是追踪人才、技术、资本、组织与市场路径。
 
-本篇 [证据索引](sister-projects/slavic/evidence/README.md) 包含 8 个编号专题及 2 份保留的并行矩阵稿；专题不等同正式 Case，不计入上面的 38 个独立篇 Case。本篇 [书稿入口](sister-projects/slavic/book/README.md) 当前没有正式 Profile。两篇共享方法论与工具，分别维护资料索引与阅读入口；不按开发者国籍机械搬动独立篇案例。
+本篇 [证据索引](sister-projects/slavic/evidence/README.md) 包含 8 个编号专题及 2 份保留的并行矩阵稿；专题不等同正式 Case，不计入上面的 63 个独立篇 Case。本篇 [书稿入口](sister-projects/slavic/book/README.md) 当前没有正式 Profile。两篇共享方法论与工具，分别维护资料索引与阅读入口；不按开发者国籍机械搬动独立篇案例。
 
 ---
 

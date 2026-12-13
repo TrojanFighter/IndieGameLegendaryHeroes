@@ -922,23 +922,26 @@
       "case_id": "CASE-030",
       "file": "cases/CASE-030-outpost-infinity-siege.md",
       "subject": "Outpost: Infinity Siege / Team Ranger",
-      "research_status": "SKELETON",
-      "evidence_strength": "low",
+      "research_status": "RESEARCHING",
+      "evidence_strength": "medium",
       "explanatory_importance": "critical",
       "narrative_value": "high",
-      "related_claims": [],
+      "related_claims": [
+        "C013"
+      ],
       "tags": [
         "china-comparator",
-        "source-recovery",
-        "eligibility-unverified",
-        "scope-hypothesis"
+        "non-indie-comparator",
+        "corporate-internal-venture",
+        "objective-function-mismatch",
+        "source-recovery"
       ],
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-09",
       "evidence_ledger": "evidence/CASE-030-outpost-infinity-siege-source-ledger.md",
       "contributor_audit": "pending",
       "market_access_audit": "pending",
       "schema_version": 2,
-      "context_audit": "pending"
+      "context_audit": "partial"
     },
     {
       "case_id": "CASE-031",

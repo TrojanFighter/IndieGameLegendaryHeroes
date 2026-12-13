@@ -7,8 +7,8 @@
       "target": "translations/en/README.md",
       "doc_id": "PROJECT-ENTRY",
       "kind": "entry",
-      "source_sha256": "561e0f3f15b1ab37574d4ed1a382f7be49783cad8af14da1ff2472bd6464d145",
-      "status": "STALE",
+      "source_sha256": "533dd0d95a29658a213c9c7906dc5164f5f380c62cc499e3e90cde1acf2554d2",
+      "status": "DRAFT",
       "reviewer": null,
       "reviewed_target_sha256": null
     },
@@ -17,8 +17,8 @@
       "target": "translations/en/CONTRIBUTING.md",
       "doc_id": "CONTRIBUTING",
       "kind": "translation",
-      "source_sha256": "2d5151bc3bebf76f2712d713be29ab34fe676d726ff85fbe3e7c533e6795ed4e",
-      "status": "STALE",
+      "source_sha256": "473208f2320fd4c9ee8ee4abc7e3bef4ae84dc1a2cc0a5d8dcdbb18b7dd43903",
+      "status": "DRAFT",
       "reviewer": null,
       "reviewed_target_sha256": null
     },
@@ -27,8 +27,8 @@
       "target": "translations/en/cases/CASE-001-ftl.md",
       "doc_id": "CASE-001",
       "kind": "case-translation",
-      "source_sha256": "dd7a5dc3d1dc06a50b01bfe4097739e2758a2d81321efd5df78f999e42a5f99e",
-      "status": "STALE",
+      "source_sha256": "ba67e9fd8464ef47eae75c9b355d82cc4444e0d4490676c9859cad4a196730b5",
+      "status": "DRAFT",
       "reviewer": null,
       "reviewed_target_sha256": null
     }

@@ -220,7 +220,7 @@
     {
       "case_id": "CASE-030",
       "file": "cases/CASE-030-outpost-infinity-siege.md",
-      "audit_status": "pending",
+      "audit_status": "partial",
       "audit_scope": "individual",
       "has_audit_section": true
     },

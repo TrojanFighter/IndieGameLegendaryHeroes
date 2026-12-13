@@ -10,23 +10,26 @@ This project asks how an unusual developer or unusually small team acquires the 
 
 It does not treat successful games as proof that hard work guarantees success. The research separates popular myths from evidence and examines support, failed predecessors and conditions that cannot easily be copied.
 
-## Read the research
+## Two entry points: read lives, or audit evidence
 
-- [Cases](../../cases/README.md): auditable developer, team and project dossiers (Chinese).
-- [Claims](../../claims/README.md): propositions with supporting and opposing evidence (Chinese).
-- [Evidence](../../evidence/): source ledgers; English translations link to these shared records.
-- [Research constitution](../../AGENTS.md): evidence grades, claim states and research boundaries (Chinese).
-- [Workflow](../../WORKFLOW.md) and [bilingual maintenance](../../docs/bilingual-maintenance.md) (Chinese).
-- [Glossary](../../docs/glossary.md): Chinese–English research terminology.
-- [Slavic Game Legendary Heroes](../../sister-projects/slavic/README.md): a separate sister program with its own [evidence index](../../sister-projects/slavic/evidence/README.md) and [manuscript entry](../../sister-projects/slavic/book/README.md), currently in Chinese. Its eight numbered research topics and two retained matrix variants are separate from this program's Case counts; no formal Slavic Cases, Claims or Profiles have been created yet.
+- **Reader layer (`book/`):** For readers who want to start from lived dilemmas, read [START-HERE](../../book/START-HERE.md), the seven cross-character [book chapters](../../book/chapters/README.md), the fourteen [hero profiles](../../book/profiles/README.md), the [Author-Project Decision Router](../../book/DECISION-ROUTER.md), [Life Risk Routes](../../book/life-routes/README.md), [Reader Archetypes](../../book/READER-ARCHETYPES.md) and the [Temporal Validity Gate](../../book/TEMPORAL-VALIDITY.md) (Chinese).
+- **Research backend:**
+  - [Cases](../../cases/README.md): 63 numbered developer, team and project dossiers (Chinese; all 63 currently `RESEARCHING`, 0 `SKELETON`).
+  - [Evidence](../../evidence/): 63 corresponding Case source ledgers; English translations link to these shared records.
+  - [Claims](../../claims/README.md): 15 falsifiable propositions with supporting and opposing evidence (Chinese; 10 `SUPPORTED`, 4 `UNVERIFIED`, 1 `WEAK`).
+  - [Research Program Map](../../PROGRAM-MAP.md): links the four research tracks across independent games, the Slavic sister program, China country studies and cross-industry innovation / [Industrial Revolutions Comparative Lab](../../cross-industry/industrial-revolutions/README.md) (Chinese).
+  - [Research constitution](../../AGENTS.md): evidence grades, claim states and research boundaries (Chinese).
+  - [Workflow](../../WORKFLOW.md) and [bilingual maintenance](../../docs/bilingual-maintenance.md) (Chinese).
+  - [Glossary](../../docs/glossary.md): Chinese–English research terminology.
+  - [Slavic Game Legendary Heroes](../../sister-projects/slavic/README.md): a separate sister program with its own [evidence index](../../sister-projects/slavic/evidence/README.md) and [manuscript entry](../../sister-projects/slavic/book/README.md), currently in Chinese. Its eight numbered research topics and two retained matrix variants are separate from this program's 63 Case counts; no formal Slavic Cases, Claims or Profiles have been created yet.
 
-The first English full-case pilot is [CASE-001 — FTL / Subset Games](cases/CASE-001-ftl.md). Its status remains RESEARCHING — FIRST EVIDENCE PASS. Untranslated cases remain available through the Chinese index; their absence here says nothing about their research maturity.
+The first English full-case pilot is [CASE-001 — FTL / Subset Games](cases/CASE-001-ftl.md). Its status remains `RESEARCHING — FIRST EVIDENCE PASS`. Untranslated cases remain available through the Chinese index; their absence here says nothing about their research maturity.
 
-As of 2026-10-05, the main program indexes 30 Cases: 27 RESEARCHING and three SKELETON. Duckov is a corporate, non-indie comparator. The new Chinese candidate group includes Dyson Sphere Program, Chinese Online Game, Boundary and Outpost: Infinity Siege. Chinese Online Game has a verified official account of solo, spare-time development; the other three remain skeletons awaiting source recovery. Their archived drafts are unverified leads, not evidence for conclusions. Artless Games is a backlog candidate for research into public statements, products and sustainable creative work; no survival or income claim has been verified yet.
+As of 2026-12-09, the main program indexes 63 formal Cases (all 63 `RESEARCHING`, 0 `SKELETON`), 63 Evidence Ledgers and 15 Claims (`C002`–`C007`, `C010`, `C011`, `C014`, `C015` `SUPPORTED`; `C013` `WEAK`; `C001`, `C008`, `C009`, `C012` `UNVERIFIED`). A small number of `NON-INDIE COMPARATOR`, `LINEAGE / TRANSITION CASE` and `BUSINESS-MODEL COMPARATOR` dossiers—including Chinese comparators `Dyson Sphere Program`, `Chinese Online Game`, `Boundary` and `Outpost: Infinity Siege`—retain Case IDs for institutional comparison without being framed as independent-game heroes. Backlog candidates such as Artless Games remain unnumbered until source recovery and eligibility auditing justify promotion.
 
 ## Research structure
 
-A Case tracks myth, origin, prior capabilities, runway, production, scope, failure, market access, environment, luck, verdict, transferable decisions and context-specific conditions. A Claim states a falsifiable proposition, its scope, supporting and opposing evidence, current status and limits on extrapolation.
+A Case tracks myth, origin, prior capabilities, runway, production, scope, failure, market access, environment, luck, verdict, transferable decisions and context-specific conditions, alongside Context–Situation–Action and Creator Life / Decision audits. A Claim states a falsifiable proposition, its scope, supporting and opposing evidence, current status and limits on extrapolation.
 
 Facts must trace to public sources. P0 means contemporaneous primary evidence; P1 means retrospective primary evidence; S1 and S2 distinguish stronger and weaker secondary sources; H marks our hypotheses. Unknown details remain UNKNOWN. A successful team's choices alone do not establish causation.
 

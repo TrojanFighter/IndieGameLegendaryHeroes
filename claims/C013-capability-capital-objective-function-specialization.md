@@ -4,8 +4,8 @@
 - Statement: 商业游戏训练会积累可迁移的生产能力，同时也会使个人与组织专业化于特定 objective function；跨 production regime 的表现取决于能力与新目标的适配、decision rights 与 deliberate unlearning，而不能由“大厂经验/岗位名称”单独预测。
 - Scope: **主要经验对象仍是中国商业游戏 → premium / small-team 转换。** 海外 AAA→authorial 案例只作为 mechanism control / boundary comparator，用来检验“能力迁移 vs objective-function 重写”是否具有跨地区可观察结构；不得用海外样本推断中国行业中的发生率。
 - Status: WEAK
-- Last reviewed: 2026-10-06
-- Related Cases: CASE-038, CASE-039, CASE-041, CASE-048, CASE-050
+- Last reviewed: 2026-12-09
+- Related Cases: CASE-030, CASE-038, CASE-039, CASE-041, CASE-046, CASE-048, CASE-050
 
 ## Falsification Test
 
@@ -25,6 +25,8 @@
 
 | Evidence ID | Source class | Case | Summary | Weight |
 |---|---|---|---|---|
+| CASE-030:E010 | P1 | Outpost: Infinity Siege | 内部创业团队在缺乏公司级买断制考核标准时，主观沿用商业手游留存与在线时长验证，扩大生存占比并拉长循环导致产品变肝 | high |
+| CASE-030:E012 | P1/S1 | Outpost: Infinity Siege / G-bits | 董事长复盘公司“放养”下仅以 4/2/1 留存兜底作为唯一客观标准，导致制作人为求项目安全而只关心留存、忽略核心趣味 | medium-high |
 | CASE-038:E002 | P1/S1 | Sultan's Game | 商业手游团队在组织收缩后保留多年专业能力，但改写 scope、组织和产品目标 | high |
 | CASE-038:E007 | P1 | Sultan's Game | 制作人强调从现有能力和资源反推项目，而非继承旧规格 | high |
 | CASE-039:E001 | S1 | Gunfire Reborn | T9 同时署名 Producer & Director / Game Designer / Level Designer，显示高 ownership span | medium |
@@ -50,6 +52,7 @@
 - NExT 早期 portfolio 本身证明大型公司内部并非不能生产有效 0→1。
 - Sultan's Game 是危机后幸存样本，不能说明所有商业手游团队都能通过 unlearning 成功转型。
 - Gunfire 的 T9 formative history 尚未闭环；不能把其方法简单归因为某种职业来源。
+- Outpost: Infinity Siege（CASE-030）显示“放养”体制下母公司并未强制单机做长留，且公司事后保留了约 90% 团队继续支持续作；客观标准缺失与制作人主观沿用旧习惯、宣发预期错位和 30 人扩编管理滞后交织在一起，不能把失败全部归因于“商业手游训练本身”。
 
 ## Current Reading
 

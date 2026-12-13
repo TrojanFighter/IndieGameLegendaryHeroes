@@ -825,6 +825,7 @@
       "explanatory_importance": "critical",
       "narrative_value": "high",
       "related_cases": [
+        "CASE-030",
         "CASE-038",
         "CASE-039",
         "CASE-041",
@@ -833,6 +834,8 @@
         "CASE-050"
       ],
       "evidence_ids": [
+        "CASE-030:E010",
+        "CASE-030:E012",
         "CASE-038:E002",
         "CASE-038:E007",
         "CASE-039:E001",
@@ -846,7 +849,7 @@
         "CASE-050:E002",
         "CASE-050:E007"
       ],
-      "last_reviewed": "2026-10-07"
+      "last_reviewed": "2026-12-09"
     },
     {
       "claim_id": "C014",

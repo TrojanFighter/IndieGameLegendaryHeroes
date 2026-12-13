@@ -296,3 +296,20 @@ See the shared [CASE-001 source ledger](../../../evidence/CASE-001-ftl-source-le
 8. Which representation decisions directly lowered asset-production costs?
 9. Would they still have released if Kickstarter had raised only USD 10,000?
 10. Were they prepared to return to studio employment if competition feedback had been unenthusiastic?
+
+## Creator Life / Decision Audit
+
+- **Audit status:** PARTIAL
+- **Life stage:** Both core developers already had professional game-development experience; FTL began as a small / résumé project between jobs rather than an all-in bet on an entire career identity.
+- **Household:** Partner, marriage/children, housing and family financial transfers all remain `UNKNOWN`; the Kickstarter location confirms Shanghai, but low living costs cannot be inferred from that alone.
+- **Runway:** Personal savings before leaving employment covered “a few months” on a small project; China IGF / IGF / media feedback preceded Kickstarter; only after 2012 Kickstarter ($200,542 pledged / 9,818 backers) did commitment scale substantially.
+- **Household burn:** `UNKNOWN`; Shanghai rent, healthcare, family obligations and monthly burn remain unclosed.
+- **Exit / recovery:** **MEDIUM EXIT OPTIONALITY** — both already had 2K Shanghai track records and initially treated the project as a résumé / transitional project; concrete re-employment terms and family safety nets remain unknown.
+- **Capability vector:** Davis leaned programming; Ma leaned art / design / scripting; shared design; external music and other specialist contributions.
+- **Problem ownership:** **HIGH** — core thesis and scope were controlled directly by the two founders rather than commissioned by a publisher or employer.
+- **Validation architecture:** small prototype → China IGF finalist → IGF / media interest → Kickstarter → commercial release.
+- **Reality adjudication:** **STRONG / staged** — the team kept commitment low before external interest appeared and expanded investment step by step as evidence accumulated; which specific designs were cut after playtesting still needs additional evidence.
+- **Capability capture risk:** **LOW / UNKNOWN** — current sources better support capability-shaped representation; there is no strong evidence that a specialist frontier absorbed product closure.
+- **Market sufficiency / legibility:** **STRONG pre-launch signal** — competitions, media and Kickstarter already demonstrated strong demand signals; Kickstarter must not be treated as the first validation.
+- **Capability scaling:** Expanded from a two-person core to external music and publishing periphery; full contributor and post-launch scaling audits remain partial.
+- **Major unknowns:** household economics, exact savings / monthly burn, Shanghai living costs, net Kickstarter proceeds, and partner / family support.

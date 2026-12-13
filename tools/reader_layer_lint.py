@@ -100,7 +100,11 @@ for item in cases:
         err(f"{case_id}: missing Evidence Ledger {ledger}")
 
 profiles_dir = ROOT / "book/profiles"
-profiles = sorted(profiles_dir.glob("*.md")) if profiles_dir.exists() else []
+profiles = (
+    sorted(p for p in profiles_dir.glob("*.md") if p.name != "README.md")
+    if profiles_dir.exists()
+    else []
+)
 case_link_re = re.compile(r"\(\.\./\.\./cases/(CASE-\d{3}[^)]*\.md)\)")
 ledger_link_re = re.compile(r"\(\.\./\.\./evidence/(CASE-\d{3}[^)]*\.md)\)")
 

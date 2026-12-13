@@ -2,8 +2,7 @@
   "cases": {
     "evidence_strength": {
       "high": 23,
-      "low": 1,
-      "medium": 39
+      "medium": 40
     },
     "explanatory_importance": {
       "critical": 52,
@@ -15,8 +14,7 @@
       "high": 26
     },
     "status": {
-      "RESEARCHING": 62,
-      "SKELETON": 1
+      "RESEARCHING": 63
     },
     "total": 63
   },
